@@ -125,7 +125,9 @@ const WHY='qcm-anatomie-uir-pourquoi';
 const LET=['A','B','C','D','E'];
 const allowed=(q,x)=>Object.hasOwn(q.options,x);
 /* null : the PDF gives no answer, so the question is never right nor wrong */
-const grade=(q,a)=>q.correctes.length?a.slice().sort().join()===q.correctes.join():null;
+/* q.tout : letter of a keyed "all answers are right" option, so the options before it are true too */
+const isTrue=(q,L)=>L<q.tout||q.correctes.includes(L);
+const grade=(q,a)=>q.correctes.length?a.slice().sort().join()===q.correctes.join()||(!!q.tout&&a.slice().sort().join()===Object.keys(q.options).filter(L=>isTrue(q,L)).join()):null;
 const jump=n=>{const q=D.questions[n-1];if(!q)return;V.cours=q.cours;V.mode='all';V.list=ofCours(q.cours);V.idx=V.list.indexOf(q);question()};
 function finder(){const n=D.questions.length;return `<form class="jump" id="finder"><label for="num">Aller à la question</label><input id="num" type="number" placeholder="1–${n}" inputmode="numeric" min="1" max="${n}" style="width:72px" required><button class="link">Ouvrir ${AR}</button></form>`}
 function bindFinder(){const f=document.querySelector('#finder');if(f)f.onsubmit=e=>{e.preventDefault();jump(+document.querySelector('#num').value)}}
@@ -279,7 +281,7 @@ function start(c, mode){
 /* On a false proposition the wrong words are struck and corrected; a marked word without a
    correction is struck only when the row has no correction at all. */
 function markOpt(q, L){
-  const txt = q.options[L], marks = (q.hl && q.hl[L]) || [], right = q.correctes.includes(L), fixed = marks.some(m => m.fix);
+  const txt = q.options[L], marks = (q.hl && q.hl[L]) || [], right = isTrue(q,L), fixed = marks.some(m => m.fix);
   let out = '', pos = 0;
   for (const m of marks){ const i = txt.indexOf(m.t, pos); if (i < 0) continue;
     out += esc(txt.slice(pos, i));
@@ -302,7 +304,7 @@ function question(){
      : `<div class="slot" role="status"><p class="verdict ${a.ok?'ok':'ko'}">${a.ok?'Juste':'Faux'}</p>${a.ok?'':`<p class="small coche">Tu avais coché ${a.sel.join(', ')}. Réponse : ${q.correctes.join(', ')}.</p>`}</div>`;
   h += `<p class="stem"><b>${esc(q.enonce)}</b></p><div>`;
   for (const L of Object.keys(q.options)){
-    const right = q.correctes.includes(L), on = a ? a.sel.includes(L) : sel.has(L), shown = a && !nokey;
+    const right = isTrue(q,L), on = a ? a.sel.includes(L) : sel.has(L), shown = a && !nokey;
     const white = esc(q.options[L]);
     const reason = q.expl && q.expl[L];
     h += `<button class="opt ${a ? 'locked ' + (nokey ? (on?'on':'') : right?'true':'false') : on ? 'on' : ''}" data-l="${L}" role="checkbox" aria-checked="${on}" ${a?'aria-disabled="true"':''}><span class="ring"></span><span class="lt">${L}</span><span class="tx"><span class="w${a?' ghost':''}">${white}</span><span class="d${a?'':' ghost'}">${markOpt(q, L)}</span></span>${shown?`<span class="sr">${right?'vrai':'faux'}</span>`:''}${shown&&reason?`<span class="why">${right?'Vrai':'Faux'} : ${esc(reason)}</span>`:''}</button>`;

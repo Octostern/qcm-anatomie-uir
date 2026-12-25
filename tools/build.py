@@ -37,9 +37,14 @@ def warning(v):
     return None
 
 
+ALL_TRUE = re.compile(r'\btou(s|te|tes|t)\b.*\b(réponse|proposition)s?\b.*\b(juste|vraie?|correcte?|exacte?)s?\b', re.I)
+
+
 def question(q, verdicts, expl):
     d = {k: q[k] for k in ('id', 'n', 'enonce', 'options', 'correctes', 'page')}
     d['cours'] = str(q['chapitre'])
+    if tout := next((L for L in q['correctes'] if ALL_TRUE.search(q['options'][L])), None):
+        d['tout'] = tout  # "all answers are right" is keyed: the propositions before it are shown as true
     if w := warning(verdicts.get(q['id'])):
         d['warn'] = w
     if e := expl.get(q['id']):
@@ -47,6 +52,11 @@ def question(q, verdicts, expl):
         if q['correctes']:  # without a PDF answer, no proposition can be called true or false
             d['expl'] = {L: x['t'] for L, x in e['expl'].items()}
             d['hl'] = e.get('hl') or {}
+            if tout := d.get('tout'):  # before it, the reasons and corrections argue that a true proposition is false
+                d['expl'] = {L: t for L, t in d['expl'].items() if L >= tout or L in q['correctes']}
+                d['hl'] = {L: [m for m in marks if L >= tout or 'fix' not in m] for L, marks in d['hl'].items()}
+                if 'fauss' in d.get('doute', ''):
+                    del d['doute']
     return d
 
 
