@@ -1,0 +1,587 @@
+[
+ {
+  "id": "U-118",
+  "chapitre": "Les Glandes exocrines",
+  "enonce": "Les glandes salivaires principales permettent la sécrétion de salive :",
+  "options": {
+   "A": "lors de la digestion",
+   "B": "lors de la mastication",
+   "C": "lors de la déglutition",
+   "D": "lors de l’humidification de la bouche",
+   "E": "toutes les propositions sont fausses"
+  },
+  "cle_pdf": [
+   "B"
+  ],
+  "avis_relecteur": "Physiologiquement la sécrétion accompagne aussi digestion et déglutition (A, C). La clé suit probablement la phrase du cours : principales = mastication, accessoires = humidification permanente."
+ },
+ {
+  "id": "U-119",
+  "chapitre": "Les Glandes exocrines",
+  "enonce": "Les glandes salivaires accessoires sont :",
+  "options": {
+   "A": "Dispersées dans l’ensemble de la cavité orale",
+   "B": "Dispersées niveau des faces internes des joues",
+   "C": "Dispersées niveau des faces internes des lèvres",
+   "D": "Permettent l’humidification permanente de la cavité orale",
+   "E": "Toutes les propositions sont justes"
+  },
+  "cle_pdf": [
+   "E"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-120",
+  "chapitre": "Les Glandes exocrines",
+  "enonce": "La glande parotide :",
+  "options": {
+   "A": "La plus volumineuse",
+   "B": "La moins volumineuse",
+   "C": "A une forme triangulaire",
+   "D": "Située entre la mastoïde en arrière et le Ramus en avant",
+   "E": "Située entre la mastoïde en avant et le Ramus en arrière"
+  },
+  "cle_pdf": [
+   "A",
+   "C",
+   "D"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-121",
+  "chapitre": "Les Glandes exocrines",
+  "enonce": "La glande sub-mandibulaire :",
+  "options": {
+   "A": "Située dans une fossette contre la face médiale du corps de la mandibule",
+   "B": "En dessous de la ligne mylo-hyoïdien",
+   "C": "Au dessus de la ligne mylo-hyoïdien",
+   "D": "Située dans une fossette contre la face latérale du corps de la mandibule",
+   "E": "A une forme ovoïde"
+  },
+  "cle_pdf": [
+   "A",
+   "B",
+   "E"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-122",
+  "chapitre": "Les Glandes exocrines",
+  "enonce": "La glande sublinguale :",
+  "options": {
+   "A": "A la forme d’une olive",
+   "B": "Située contre la face latérale du corps de la mandibule",
+   "C": "Situé au-dessus de la ligne mylo-hyoïdienne",
+   "D": "Ne possède pas de canal excréteur unique",
+   "E": "Se prolonge en avant par le conduit mandibulaire"
+  },
+  "cle_pdf": [
+   "A",
+   "C",
+   "D"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-124",
+  "chapitre": "Les Glandes exocrines",
+  "enonce": "La parotide remplit toute la loge parotidienne, en avant:",
+  "options": {
+   "A": "Le Ramus",
+   "B": "Les muscles masséters",
+   "C": "Les muscles ptérygoïdiens médiaux",
+   "D": "Les muscles ptérygoïdiens latéraux",
+   "E": "Le cou"
+  },
+  "cle_pdf": [
+   "A",
+   "B",
+   "C"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-125",
+  "chapitre": "Les Glandes exocrines",
+  "enonce": "La parotide entre en rapport avec 4 éléments, de la profondeur à la superficie on retrouve :",
+  "options": {
+   "A": "L’artère carotide externe",
+   "B": "L’artère carotide interne",
+   "C": "La veine jugulaire externe",
+   "D": "Le groupe parotidien",
+   "E": "Le nerf VII"
+  },
+  "cle_pdf": [
+   "A",
+   "C",
+   "D",
+   "E"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-126",
+  "chapitre": "Les Glandes exocrines",
+  "enonce": "Quel muscle fait partie du rideau stylien en arrière du contenant de la glande parotide ?",
+  "options": {
+   "A": "Muscle masséter",
+   "B": "Muscle sterno-cléido-mastoïdien",
+   "C": "Muscle digastrique",
+   "D": "Muscle ptérygoïdien médial",
+   "E": "M stylo-pharyngien"
+  },
+  "cle_pdf": [
+   "B",
+   "C",
+   "E"
+  ],
+  "avis_relecteur": "Le rideau stylien strict comprend les muscles styliens (stylo-pharyngien E), souvent complétés par le digastrique. Le SCM appartient à la paroi postérieure ; la clé vise peut-être toute cette paroi."
+ },
+ {
+  "id": "U-127",
+  "chapitre": "Les Glandes exocrines",
+  "enonce": "Qu'est-ce qui constitue la partie inférieure du contenant de la glande parotide ?",
+  "options": {
+   "A": "La langue",
+   "B": "L'articulation temporo-mandibulaire",
+   "C": "Les muscles ptérygoïdiens médiaux",
+   "D": "Le cou",
+   "E": "Le ramus"
+  },
+  "cle_pdf": [
+   "D"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-129",
+  "chapitre": "Les Glandes exocrines",
+  "enonce": "Comment les rameaux du nerf facial (VII) coupent-ils la parotide?",
+  "options": {
+   "A": "En formant des boucles",
+   "B": "En se dirigeant vers le bas",
+   "C": "En se distribuant dans la région génienne",
+   "D": "En coupant la parotide en deux lobes",
+   "E": "Aucunes propositions n’est juste"
+  },
+  "cle_pdf": [
+   "D"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-131",
+  "chapitre": "Les Glandes exocrines",
+  "enonce": "Les rapports de la parotide dans la loge parotidienne sont:",
+  "options": {
+   "A": "l’artère carotide externe",
+   "B": "la veine jugulaires externe",
+   "C": "le nerf VII",
+   "D": "le nerf V",
+   "E": "le nerf X"
+  },
+  "cle_pdf": [
+   "A",
+   "B",
+   "C"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-132",
+  "chapitre": "Les Glandes exocrines",
+  "enonce": "La glande sub-mandibulaire:",
+  "options": {
+   "A": "A la forme d’une olive",
+   "B": "A une forme ovoïde",
+   "C": "Se prolonge en avant par le conduit mandibulaire",
+   "D": "Est située au niveau des joues",
+   "E": "A la forme d’une poire"
+  },
+  "cle_pdf": [
+   "B",
+   "C"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-133",
+  "chapitre": "Les Glandes exocrines",
+  "enonce": "La glande parotidienne:",
+  "options": {
+   "A": "Remplit toute la loge parotidienne",
+   "B": "Remplit 1/2 de la loge parotidienne",
+   "C": "Remplit les 2/3 de la loge parotidienne",
+   "D": "Remplit les 4/5 de la lohe parotidienne",
+   "E": "Ne remplit pas la loge parotidienne"
+  },
+  "cle_pdf": [
+   "A"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-134",
+  "chapitre": "Les Glandes exocrines",
+  "enonce": "Les glandes salivaires accessoires se situent surtout au niveau:",
+  "options": {
+   "A": "Des joues",
+   "B": "De la langue",
+   "C": "Des dents",
+   "D": "Des Lèvres",
+   "E": "De la gensive"
+  },
+  "cle_pdf": [
+   "A",
+   "D"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-135",
+  "chapitre": "Les Glandes exocrines",
+  "enonce": "La glande sublingual:",
+  "options": {
+   "A": "A la forme d’une olive",
+   "B": "A une forme ovoïde",
+   "C": "Ne possède pas de canal excréteur unique",
+   "D": "Est située au niveau des joues",
+   "E": "A la forme d’une poire"
+  },
+  "cle_pdf": [
+   "A",
+   "C"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-136",
+  "chapitre": "Les muscles du cou",
+  "enonce": "Sélectionner les réponses justes parmi les propositions suivantes:",
+  "options": {
+   "A": "Les muscles scalènes font partie des muscles latéraux superficiels",
+   "B": "Le muscle peaucier du cou recouvre en partie le muscle sterno-cléido-mastoïdien",
+   "C": "La protection de l’axe vasculaire de cou fait partie des actions du muscle sterno-cléido-mastoïdien",
+   "D": "Les muscles scalènes sont tendus entre les processus transverses des vertèbres cervicales et les 3 premières côtes",
+   "E": "La face antérieure du thorax représente l’origine du muscle peaucier du cou"
+  },
+  "cle_pdf": [
+   "B",
+   "C",
+   "E"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-137",
+  "chapitre": "Les muscles du cou",
+  "enonce": "Les muscles latéraux superficiels:",
+  "options": {
+   "A": "Le muscle sterno-cléido-mastoïdien possède un chef sternal et un chef claviculaire",
+   "B": "Le muscle sterno-cléido-mastoïdien se termine sur le ramus de l’os mandibulaire",
+   "C": "Le muscle sterno-cléido-mastoïdien possède un corps, par rapport au muscle peaucier du cou qui n’en a pas",
+   "D": "Le muscle peaucier du cou se termine sur le corps de la mandibule",
+   "E": "Le muscle peaucier du cou tend la peau du cou et plisse la peau de la partie inférieure de la face"
+  },
+  "cle_pdf": [
+   "A",
+   "D",
+   "E"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-138",
+  "chapitre": "Les muscles du cou",
+  "enonce": "Parmi les muscles latéraux profonds on retrouve :",
+  "options": {
+   "A": "Le muscle sterno-hyoïdien",
+   "B": "muscle thyro-hyoïdien",
+   "C": "Le muscle digastrique",
+   "D": "Le muscle scalène supérieur",
+   "E": "Le muscle scalène antérieur"
+  },
+  "cle_pdf": [
+   "E"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-139",
+  "chapitre": "Les muscles du cou",
+  "enonce": "Les muscles antérieurs du cou :",
+  "options": {
+   "A": "Ils sont répartis en muscles infra-hyoïdiens et supra-hyoïdiens",
+   "B": "Le muscle digastrique fait partie des muscles infra-hyoïdiens profonds",
+   "C": "Le muscle omo-hyoïdien fait partie des muscles infra-hyoïdiens superficiels",
+   "D": "Le muscle sterno-thyroïdien fait partie des muscles supra-hyoïdiens",
+   "E": "Le muscle mylo-hyoïdien fait partie des muscles supra-hyoïdiens"
+  },
+  "cle_pdf": [
+   "A",
+   "C",
+   "E"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-140",
+  "chapitre": "Les muscles du cou",
+  "enonce": "Les muscles superficiels infra-hyoïdiens :",
+  "options": {
+   "A": "Le bord supérieur de l’omoplate représente l’origine du muscle omo-hyoïdien",
+   "B": "Le muscle sterno-hyoïdien possède un corps appelé ruban charnu",
+   "C": "Les deux muscles sterno-hyoïdien et omo-hyoïdien possèdent la même terminaison",
+   "D": "Ces deux muscles superficiels ne sont pas innervés par les mêmes nerfs",
+   "E": "Parmi leurs actions, l’élévation de l’os hyoïde"
+  },
+  "cle_pdf": [
+   "A",
+   "B",
+   "C"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-141",
+  "chapitre": "Les muscles du cou",
+  "enonce": "Les muscles profonds infra-hyoïdiens :",
+  "options": {
+   "A": "Le cartilage thyroïde du larynx représente l’origine du muscle sterno-thyroïdien",
+   "B": "Le cartilage thyroïde du larynx représente la terminaison du muscle sterno-thyroïdien",
+   "C": "Ces deux muscles ont pour action la protection de l’axe viscéral du cou",
+   "D": "Ils sont innervés par les nerfs rachidiens spinaux cervicaux C4–C5",
+   "E": "Ils ne possèdent pas de corps"
+  },
+  "cle_pdf": [
+   "B",
+   "C"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-143",
+  "chapitre": "Les muscles du cou",
+  "enonce": "Les muscles supra-hyoïdiens :",
+  "options": {
+   "A": "Le processus styloïde de l’os temporal représente l’origine du muscle génio-hyoïdien",
+   "B": "Le muscle génio-hyoïdien est le seul muscle qui se termine sur le bord supérieur du corps de l’os hyoïde",
+   "C": "Les corps des deux muscles stylo-hyoïdien et génio-hyoïdien sont piriformes",
+   "D": "Le muscle digastrique a pour action l’élévation de l’os hyoïde",
+   "E": "Le muscle mylo-hyoïdien a pour origine la ligne mylo-hyoïdienne au niveau de la face médiale du corps de la mandibule"
+  },
+  "cle_pdf": [
+   "D",
+   "E"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-144",
+  "chapitre": "Les muscles du cou",
+  "enonce": "Les muscles supra-hyoïdiens :",
+  "options": {
+   "A": "Les quatre muscles supra-hyoïdiens possèdent le même fascia",
+   "B": "Les quatre muscles supra-hyoïdiens possèdent la même innervation",
+   "C": "Le feuillet profond de l’aponévrose cervicale moyenne représente le fascia du muscle digastrique",
+   "D": "Le feuillet superficiel de l’aponévrose cervicale moyenne représente le fascia du muscle génio-hyoïdien",
+   "E": "Toutes les réponses sont fausses"
+  },
+  "cle_pdf": [
+   "E"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-145",
+  "chapitre": "Les muscles du cou",
+  "enonce": "Le muscle peaucier du cou:",
+  "options": {
+   "A": "prend origine au niveau du manubrium sternal",
+   "B": "prend origine au niveau de la face antérieure du thorax",
+   "C": "se termine sur le corps de la mandibule",
+   "D": "se termine sur le processus mastoïde",
+   "E": "commence sur le processus mastoide"
+  },
+  "cle_pdf": [
+   "B",
+   "C"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-146",
+  "chapitre": "Les muscles du cou",
+  "enonce": "Les muscles scalènes:",
+  "options": {
+   "A": "sont les muscles antéro-latéraux profonds du cou",
+   "B": "sont au nombre de 3: antérieur, moyen et postérieur",
+   "C": "sont tendus entre les processus transverses des vertèbres cervicales les 2 premières côtes",
+   "D": "sont tendus entre les processus transverses des vertèbres cervicales les 3 premières côtes",
+   "E": "sont les muscles antéro-médiaux profonds du cou"
+  },
+  "cle_pdf": [
+   "B",
+   "C"
+  ],
+  "avis_relecteur": "Les scalènes sont latéraux profonds ; « antéro-latéraux profonds » (A) est anatomiquement acceptable. Dépend du classement du cours (latéraux contre antérieurs). B et C vraies."
+ },
+ {
+  "id": "U-147",
+  "chapitre": "Les muscles du cou",
+  "enonce": "Le muscle Sterno-hyoïdien",
+  "options": {
+   "A": "Sa triple origine lui permet de stabiliser l'os hyoïde",
+   "B": "Prend origine au niveau du manubrium sternal uniquement",
+   "C": "Prend origine au niveau du manubrium sternal et de l’extrémité sternale clavicule",
+   "D": "Se projette sur le bord inférieur de l’hyoïde",
+   "E": "Se projette sur le bord supérieur de l’hyoïde"
+  },
+  "cle_pdf": [
+   "C",
+   "D"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-148",
+  "chapitre": "Les muscles du cou",
+  "enonce": "Le Muscle Omohyoïdien:",
+  "options": {
+   "A": "Est un muscle digastrique: fait de 2 morceaux liés par un tendon",
+   "B": "S’insère au niveau du bord supérieur de l’omoplate",
+   "C": "S’insère au niveau du bord latéral de l’omoplate",
+   "D": "Présente un ventre inférieur et un ventre supérieur séparés par un tendon intermédiaire",
+   "E": "Présente un ventre antérieur et un ventre postérieur séparés par un tendon intermédiaire"
+  },
+  "cle_pdf": [
+   "A",
+   "B",
+   "D"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-149",
+  "chapitre": "Les muscles du cou",
+  "enonce": "Le muscle SternoThyroïdien:",
+  "options": {
+   "A": "Muscle prenant origine au niveau du manubrium sternal et de la clavicule",
+   "B": "Muscle prenant origine exclusivement au niveau du manubrium sternal",
+   "C": "Muscle rubané reliant le sternum et la thyroïde",
+   "D": "Muscle rubané reliant le sternum au cartilage thyroïdien",
+   "E": "Muscle prenant origine au niveau de la clavicule"
+  },
+  "cle_pdf": [
+   "B",
+   "D"
+  ],
+  "avis_relecteur": "Le sterno-thyroïdien naît du manubrium et du 1er cartilage costal : « exclusivement » (B) est faux au sens strict, juste face à la clavicule. D vraie."
+ },
+ {
+  "id": "U-150",
+  "chapitre": "Les muscles du cou",
+  "enonce": "Le Muscle digastrique",
+  "options": {
+   "A": "C’est un muscle avec 1 seule origine: le processus mastoïde de l’os temporal",
+   "B": "C’est un muscle avec une origine double: le processus mastoïde de l’os temporal et le processus styloïde de l’os temporal",
+   "C": "Son tendon intermédiaire relie ses 2 ventres",
+   "D": "Son tendon intermédiaire se réfléchit sur le corps de l’os hyoïde",
+   "E": "Aucune de ces propositions n’est justes"
+  },
+  "cle_pdf": [
+   "A",
+   "C",
+   "D"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-151",
+  "chapitre": "Les muscles du cou",
+  "enonce": "Le Muscle Stylo-hyoïdien",
+  "options": {
+   "A": "est le rail de la chirurgie cervicale",
+   "B": "s’insère sur le rocher de l’os temporal",
+   "C": "son corps fusiforme se termine par 2 faisceaux sur l’os hyoïde",
+   "D": "son corps fusiforme se termine par 3 faisceaux sur l’os hyoide",
+   "E": "assure l’élévation de l’os hyoïde et l’abaissement de la mandibule"
+  },
+  "cle_pdf": [
+   "C"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-152",
+  "chapitre": "Les muscles du cou",
+  "enonce": "Le Muscle Génio-Hyoïdien",
+  "options": {
+   "A": "est un muscle antéro-latéral superficiel du cou",
+   "B": "est un muscle fusiforme innervé par le XII",
+   "C": "est un muscle pair du cou qui forme le plancher de la cavité buccale",
+   "D": "est un muscle abaisseur de la mandibule et élévateur de l’os hyoïde",
+   "E": "est un muscle antéro-médial superficiel du cou"
+  },
+  "cle_pdf": [
+   "B",
+   "D"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-153",
+  "chapitre": "Les muscles du cou",
+  "enonce": "Concernant les actions des muscles, indiquez la ou les proposition(s) juste(s) :",
+  "options": {
+   "A": "Le muscle sterno- cléido-mastoïdien protège l'axe vasculaire du cou.",
+   "B": "Les muscles infra-hyoïdiens protègent l'axe viscéral du cou.",
+   "C": "Les muscles infra-hyoïdiens protègent l'axe vasculaire du cou",
+   "D": "Le muscle sterno- cléido-mastoïdien protège l'axe viscéral du cou.",
+   "E": "Le muscle digastrique abaisse la mandibulE-"
+  },
+  "cle_pdf": [
+   "A",
+   "B",
+   "E"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-154",
+  "chapitre": "Les muscles du cou",
+  "enonce": "Concernant la disposition des muscles :",
+  "options": {
+   "A": "Les muscles du cou sont classés selon leur position par rapport à la colonne vertébrale cervicalE-",
+   "B": "Au niveau des muscles latéraux du cou on distingue : 2 muscles profonds et 3 superficiels.",
+   "C": "Les muscles scalènes sont des muscles antérieurs du cou.",
+   "D": "Les muscles antérieurs du cou sont classés selon leur situation par rapport à l'os hyoïdE-",
+   "E": "Les muscles scalènes sont des muscles postérieurs du cou"
+  },
+  "cle_pdf": [
+   "A",
+   "D"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-155",
+  "chapitre": "Les muscles du cou",
+  "enonce": "L'aponévrose cervicale moyenne représente le fascia des muscles :",
+  "options": {
+   "A": "Muscle sterno-cléido- mastoïdien",
+   "B": "Muscle sterno -hyoïdien",
+   "C": "Muscle thyro- hyoïdien",
+   "D": "Muscle peaucier du cou",
+   "E": "Muscle scalène"
+  },
+  "cle_pdf": [
+   "B",
+   "C"
+  ],
+  "avis_relecteur": null
+ }
+]

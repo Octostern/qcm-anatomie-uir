@@ -1,0 +1,1929 @@
+{
+ "U-118": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "selon le cours, la sécrétion des glandes principales est rattachée à la mastication, non à la digestion."
+   },
+   "B": {
+    "v": true,
+    "t": "selon le cours, les glandes principales (parotide, sub-mandibulaire, sublinguale) sécrètent surtout au moment de la mastication."
+   },
+   "C": {
+    "v": false,
+    "t": "selon le cours, la déglutition n'est pas le moment retenu ; la sécrétion des glandes principales est liée à la mastication."
+   },
+   "D": {
+    "v": false,
+    "t": "l'humidification permanente de la bouche est attribuée aux glandes salivaires accessoires, non aux glandes principales."
+   },
+   "E": {
+    "v": false,
+    "t": "la proposition B est juste."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "la digestion",
+     "fix": "la mastication"
+    }
+   ],
+   "B": [
+    {
+     "t": "la mastication"
+    }
+   ],
+   "C": [
+    {
+     "t": "la déglutition",
+     "fix": "la mastication"
+    }
+   ],
+   "D": [
+    {
+     "t": "l’humidification de la bouche",
+     "fix": "la mastication"
+    }
+   ]
+  },
+  "retenir": "Glandes principales : salive à la mastication ; glandes accessoires : humidification permanente.",
+  "nota": "Les trois paires de glandes principales déversent leur salive dans la cavité orale par des conduits. Le cours les oppose aux petites glandes accessoires, disséminées dans la muqueuse, qui assurent une sécrétion continue.",
+  "doute": "Physiologiquement, la sécrétion accompagne aussi la digestion et la déglutition (A, C). La clé suit probablement la phrase du cours : principales = mastication, accessoires = humidification permanente."
+ },
+ "U-119": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "les petites glandes salivaires sont disséminées dans la muqueuse de toute la cavité orale."
+   },
+   "B": {
+    "v": false,
+    "t": "la muqueuse de la face interne des joues contient les glandes buccales."
+   },
+   "C": {
+    "v": false,
+    "t": "la muqueuse de la face interne des lèvres contient les glandes labiales."
+   },
+   "D": {
+    "v": false,
+    "t": "leur sécrétion continue maintient la muqueuse humide en dehors des repas."
+   },
+   "E": {
+    "v": true,
+    "t": "les propositions A, B, C et D sont toutes exactes."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "l’ensemble de la cavité orale"
+    }
+   ],
+   "B": [
+    {
+     "t": "faces internes des joues"
+    }
+   ],
+   "C": [
+    {
+     "t": "faces internes des lèvres"
+    }
+   ],
+   "D": [
+    {
+     "t": "humidification permanente"
+    }
+   ]
+  },
+  "retenir": "Glandes accessoires : disséminées dans la muqueuse orale (joues, lèvres), humidification permanente.",
+  "nota": "Contrairement aux trois glandes principales, les glandes accessoires sont de petits amas situés dans la muqueuse même. Elles s'ouvrent directement à sa surface, notamment sur les joues et les lèvres, et lubrifient la bouche en continu.",
+  "doute": null
+ },
+ "U-120": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "la parotide est la plus grosse des glandes salivaires."
+   },
+   "B": {
+    "v": false,
+    "t": "c'est l'inverse : la parotide est la plus volumineuse des glandes salivaires."
+   },
+   "C": {
+    "v": true,
+    "t": "sa forme est décrite comme triangulaire (prismatique triangulaire)."
+   },
+   "D": {
+    "v": true,
+    "t": "elle occupe la loge située derrière le ramus mandibulaire et devant le processus mastoïde."
+   },
+   "E": {
+    "v": false,
+    "t": "les rapports sont inversés : la mastoïde est en arrière et le ramus en avant."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "La plus volumineuse"
+    }
+   ],
+   "B": [
+    {
+     "t": "La moins",
+     "fix": "La plus"
+    }
+   ],
+   "C": [
+    {
+     "t": "forme triangulaire"
+    }
+   ],
+   "D": [
+    {
+     "t": "la mastoïde en arrière"
+    },
+    {
+     "t": "Ramus en avant"
+    }
+   ],
+   "E": [
+    {
+     "t": "en avant",
+     "fix": "en arrière"
+    },
+    {
+     "t": "en arrière",
+     "fix": "en avant"
+    }
+   ]
+  },
+  "retenir": "Parotide : la plus volumineuse, triangulaire, entre mastoïde (arrière) et ramus (avant).",
+  "nota": "La parotide se loge dans l'espace compris entre le ramus de la mandibule et la région mastoïdienne, sous l'oreille. Son volume et sa forme prismatique triangulaire répondent aux parois de cette loge.",
+  "doute": null
+ },
+ "U-121": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "elle se loge dans la fossette sub-mandibulaire, creusée sur la face médiale du corps de la mandibule."
+   },
+   "B": {
+    "v": true,
+    "t": "la fossette sub-mandibulaire se trouve sous la ligne mylo-hyoïdienne."
+   },
+   "C": {
+    "v": false,
+    "t": "la sub-mandibulaire est sous la ligne mylo-hyoïdienne ; c'est la sublinguale qui est située au-dessus."
+   },
+   "D": {
+    "v": false,
+    "t": "la fossette qui la reçoit est sur la face médiale (interne) de la mandibule, non sur la face latérale."
+   },
+   "E": {
+    "v": true,
+    "t": "le cours la décrit comme une glande de forme ovoïde."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "face médiale"
+    }
+   ],
+   "B": [
+    {
+     "t": "En dessous"
+    }
+   ],
+   "C": [
+    {
+     "t": "Au dessus",
+     "fix": "En dessous"
+    }
+   ],
+   "D": [
+    {
+     "t": "latérale",
+     "fix": "médiale"
+    }
+   ],
+   "E": [
+    {
+     "t": "forme ovoïde"
+    }
+   ]
+  },
+  "retenir": "Sub-mandibulaire : ovoïde, face médiale de la mandibule, sous la ligne mylo-hyoïdienne.",
+  "nota": "La ligne mylo-hyoïdienne, sur la face médiale de la mandibule, sépare deux fossettes glandulaires : la sublinguale au-dessus et en avant, la sub-mandibulaire au-dessous et en arrière.",
+  "doute": null
+ },
+ "U-122": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "sa forme allongée est classiquement comparée à une olive."
+   },
+   "B": {
+    "v": false,
+    "t": "elle répond à la face médiale (interne) du corps de la mandibule, dans la fossette sublinguale."
+   },
+   "C": {
+    "v": true,
+    "t": "elle repose au-dessus du muscle mylo-hyoïdien, sous la muqueuse du plancher buccal."
+   },
+   "D": {
+    "v": true,
+    "t": "elle s'ouvre par plusieurs petits conduits excréteurs, et non par un canal unique."
+   },
+   "E": {
+    "v": false,
+    "t": "le conduit sub-mandibulaire (de Wharton), appelé ici conduit mandibulaire, appartient à la glande sub-mandibulaire."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "forme d’une olive"
+    }
+   ],
+   "B": [
+    {
+     "t": "latérale",
+     "fix": "médiale"
+    }
+   ],
+   "C": [
+    {
+     "t": "au-dessus de la ligne mylo-hyoïdienne"
+    }
+   ],
+   "D": [
+    {
+     "t": "pas de canal excréteur unique"
+    }
+   ],
+   "E": [
+    {
+     "t": "le conduit mandibulaire"
+    }
+   ]
+  },
+  "retenir": "Sublinguale : en olive, au-dessus de la ligne mylo-hyoïdienne, plusieurs conduits excréteurs.",
+  "nota": "La sublinguale est située dans le plancher buccal, contre la face médiale de la mandibule, au-dessus du mylo-hyoïdien. Sa sécrétion sort par plusieurs conduits, alors que la sub-mandibulaire est drainée par un conduit principal.",
+  "doute": null
+ },
+ "U-124": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "le ramus de la mandibule constitue la limite antérieure osseuse de la loge."
+   },
+   "B": {
+    "v": true,
+    "t": "le masséter, plaqué sur la face latérale du ramus, répond en avant à la parotide."
+   },
+   "C": {
+    "v": true,
+    "t": "le ptérygoïdien médial, sur la face médiale du ramus, complète la paroi antérieure."
+   },
+   "D": {
+    "v": false,
+    "t": "la paroi antérieure comporte le ptérygoïdien médial ; le ptérygoïdien latéral n'est pas retenu."
+   },
+   "E": {
+    "v": false,
+    "t": "le cou répond à la partie inférieure de la loge, non à sa paroi antérieure."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "Le Ramus"
+    }
+   ],
+   "B": [
+    {
+     "t": "masséters"
+    }
+   ],
+   "C": [
+    {
+     "t": "ptérygoïdiens médiaux"
+    }
+   ],
+   "D": [
+    {
+     "t": "latéraux",
+     "fix": "médiaux"
+    }
+   ],
+   "E": [
+    {
+     "t": "Le cou"
+    }
+   ]
+  },
+  "retenir": "Paroi antérieure de la loge parotidienne : ramus, masséter et ptérygoïdien médial.",
+  "nota": "La paroi antérieure de la loge est formée par le ramus, doublé de ses deux muscles : le masséter en dehors et le ptérygoïdien médial en dedans. La parotide, qui remplit la loge, se moule sur cet ensemble.",
+  "doute": null
+ },
+ "U-125": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "l'artère carotide externe est l'élément intraparotidien le plus profond."
+   },
+   "B": {
+    "v": false,
+    "t": "la carotide interne passe en profondeur, hors de la parotide, dans l'espace rétro-stylien ; c'est la carotide externe qui traverse la glande."
+   },
+   "C": {
+    "v": true,
+    "t": "l'origine de la veine jugulaire externe chemine dans la glande, plus superficiellement que l'artère."
+   },
+   "D": {
+    "v": true,
+    "t": "les nœuds lymphatiques parotidiens forment l'un des quatre éléments en rapport avec la glande."
+   },
+   "E": {
+    "v": true,
+    "t": "le nerf facial traverse la parotide, superficiellement par rapport aux vaisseaux."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "carotide externe"
+    }
+   ],
+   "B": [
+    {
+     "t": "interne",
+     "fix": "externe"
+    }
+   ],
+   "C": [
+    {
+     "t": "veine jugulaire externe"
+    }
+   ],
+   "D": [
+    {
+     "t": "groupe parotidien"
+    }
+   ],
+   "E": [
+    {
+     "t": "nerf VII"
+    }
+   ]
+  },
+  "retenir": "Dans la parotide, de la profondeur à la superficie : carotide externe, veine, nerf VII, nœuds lymphatiques.",
+  "nota": "Trois structures traversent la glande en plans successifs : l'artère carotide externe, la veine (rétromandibulaire, à l'origine de la jugulaire externe) puis le nerf facial. Les nœuds lymphatiques parotidiens complètent ces rapports.",
+  "doute": null
+ },
+ "U-126": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "le masséter est en avant de la loge, sur la face latérale du ramus ; il n'appartient pas au rideau stylien."
+   },
+   "B": {
+    "v": true,
+    "t": "selon le cours, le sterno-cléido-mastoïdien est compté dans cet ensemble postérieur de la loge."
+   },
+   "C": {
+    "v": true,
+    "t": "le ventre postérieur du digastrique répond en arrière à la loge parotidienne, à côté des muscles styliens."
+   },
+   "D": {
+    "v": false,
+    "t": "le ptérygoïdien médial appartient à la paroi antérieure de la loge."
+   },
+   "E": {
+    "v": true,
+    "t": "le stylo-pharyngien, né du processus styloïde, est un muscle du rideau stylien."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "masséter"
+    }
+   ],
+   "B": [
+    {
+     "t": "sterno-cléido-mastoïdien"
+    }
+   ],
+   "C": [
+    {
+     "t": "digastrique"
+    }
+   ],
+   "D": [
+    {
+     "t": "ptérygoïdien médial"
+    }
+   ],
+   "E": [
+    {
+     "t": "stylo-pharyngien"
+    }
+   ]
+  },
+  "retenir": "Selon le cours, en arrière de la parotide : sterno-cléido-mastoïdien, digastrique et stylo-pharyngien.",
+  "nota": "En arrière et en profondeur, la loge parotidienne répond au sterno-cléido-mastoïdien, au ventre postérieur du digastrique et au processus styloïde avec ses muscles. En avant se trouvent au contraire le ramus, le masséter et le ptérygoïdien médial.",
+  "doute": "Le rideau stylien strict comprend les muscles styliens (stylo-pharyngien), souvent complétés par le digastrique. Le SCM appartient à la paroi postérieure ; la clé vise peut-être toute cette paroi."
+ },
+ "U-127": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "la langue appartient à la cavité orale et n'a pas de rapport avec la partie inférieure de la loge."
+   },
+   "B": {
+    "v": false,
+    "t": "l'articulation temporo-mandibulaire est située en haut et en avant de la loge, non en bas."
+   },
+   "C": {
+    "v": false,
+    "t": "les ptérygoïdiens médiaux appartiennent à la paroi antérieure de la loge."
+   },
+   "D": {
+    "v": true,
+    "t": "selon le cours, la loge parotidienne est limitée vers le bas par la région du cou."
+   },
+   "E": {
+    "v": false,
+    "t": "le ramus forme la paroi antérieure de la loge."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "La langue"
+    }
+   ],
+   "B": [
+    {
+     "t": "L'articulation temporo-mandibulaire"
+    }
+   ],
+   "C": [
+    {
+     "t": "ptérygoïdiens médiaux"
+    }
+   ],
+   "D": [
+    {
+     "t": "Le cou"
+    }
+   ],
+   "E": [
+    {
+     "t": "Le ramus"
+    }
+   ]
+  },
+  "retenir": "Selon le cours, la partie inférieure de la loge parotidienne répond au cou.",
+  "nota": "La loge parotidienne a une paroi antérieure (ramus et muscles), une paroi postérieure (mastoïde et muscles) et des limites supérieure et inférieure. En haut se trouvent le méat acoustique et l'articulation temporo-mandibulaire, en bas le cou.",
+  "doute": "L'anatomie classique précise que la paroi inférieure est une cloison fibreuse séparant la parotide de la loge sub-mandibulaire ; « le cou » est une formulation très générale."
+ },
+ "U-129": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "le cours ne retient pas de boucles : les rameaux traversent la glande en la divisant en deux lobes."
+   },
+   "B": {
+    "v": false,
+    "t": "cette direction ne décrit pas la façon dont les rameaux coupent la glande ; ils la séparent en deux lobes."
+   },
+   "C": {
+    "v": false,
+    "t": "certains rameaux gagnent bien la joue, mais cela ne décrit pas la façon dont ils coupent la parotide."
+   },
+   "D": {
+    "v": true,
+    "t": "le plan des rameaux du facial sépare un lobe superficiel d'un lobe profond."
+   },
+   "E": {
+    "v": false,
+    "t": "la proposition D est juste."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "des boucles"
+    }
+   ],
+   "B": [
+    {
+     "t": "vers le bas"
+    }
+   ],
+   "C": [
+    {
+     "t": "région génienne"
+    }
+   ],
+   "D": [
+    {
+     "t": "en deux lobes"
+    }
+   ]
+  },
+  "retenir": "Le plan du nerf facial divise la parotide en un lobe superficiel et un lobe profond.",
+  "nota": "Le nerf VII entre dans la parotide par sa partie postérieure puis se ramifie dans son épaisseur. Le plan formé par ses branches sert de repère chirurgical entre lobe superficiel et lobe profond, et impose de préserver le nerf lors d'une parotidectomie.",
+  "doute": null
+ },
+ "U-131": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "l'artère carotide externe traverse la loge parotidienne."
+   },
+   "B": {
+    "v": true,
+    "t": "la veine jugulaire externe prend son origine dans la région de la glande."
+   },
+   "C": {
+    "v": true,
+    "t": "le nerf facial traverse la parotide en s'y ramifiant."
+   },
+   "D": {
+    "v": false,
+    "t": "selon le cours, le nerf crânien en rapport intraparotidien est le nerf facial (VII), non le nerf V."
+   },
+   "E": {
+    "v": false,
+    "t": "le nerf X descend dans l'espace rétro-stylien, hors de la loge parotidienne."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "carotide externe"
+    }
+   ],
+   "B": [
+    {
+     "t": "jugulaires externe"
+    }
+   ],
+   "C": [
+    {
+     "t": "nerf VII"
+    }
+   ],
+   "D": [
+    {
+     "t": "nerf V",
+     "fix": "nerf VII"
+    }
+   ],
+   "E": [
+    {
+     "t": "nerf X",
+     "fix": "nerf VII"
+    }
+   ]
+  },
+  "retenir": "Dans la loge parotidienne : carotide externe, veine jugulaire externe et nerf VII.",
+  "nota": "La parotide est traversée par un axe artériel, un axe veineux et le nerf facial. Les éléments rétro-styliens, comme la carotide interne et le nerf vague, restent plus profonds et séparés de la glande par les structures styliennes.",
+  "doute": "Le nerf auriculo-temporal, branche du V3, traverse aussi la loge parotidienne : exclure « le nerf V » est discutable."
+ },
+ "U-132": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "la forme d'olive est attribuée à la sublinguale ; la sub-mandibulaire est ovoïde."
+   },
+   "B": {
+    "v": true,
+    "t": "le cours la décrit comme une glande ovoïde."
+   },
+   "C": {
+    "v": true,
+    "t": "son conduit (conduit sub-mandibulaire, de Wharton) la prolonge vers l'avant, dans le plancher buccal."
+   },
+   "D": {
+    "v": false,
+    "t": "elle n'est pas dans la joue : elle siège contre la mandibule, sous la ligne mylo-hyoïdienne."
+   },
+   "E": {
+    "v": false,
+    "t": "elle n'a pas la forme d'une poire : elle est ovoïde."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "la forme d’une olive",
+     "fix": "une forme ovoïde"
+    }
+   ],
+   "B": [
+    {
+     "t": "forme ovoïde"
+    }
+   ],
+   "C": [
+    {
+     "t": "en avant"
+    },
+    {
+     "t": "conduit mandibulaire"
+    }
+   ],
+   "D": [
+    {
+     "t": "au niveau des joues",
+     "fix": "sous la ligne mylo-hyoïdienne"
+    }
+   ],
+   "E": [
+    {
+     "t": "la forme d’une poire",
+     "fix": "une forme ovoïde"
+    }
+   ]
+  },
+  "retenir": "Sub-mandibulaire : ovoïde, prolongée en avant par son conduit excréteur.",
+  "nota": "La glande sub-mandibulaire siège sous la mandibule. Son conduit, dit de Wharton, se porte en avant au-dessus du mylo-hyoïdien et s'ouvre sous la langue, près du frein.",
+  "doute": null
+ },
+ "U-133": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "la parotide occupe la totalité de sa loge et se moule sur ses parois."
+   },
+   "B": {
+    "v": false,
+    "t": "elle n'occupe pas la moitié mais la totalité de la loge."
+   },
+   "C": {
+    "v": false,
+    "t": "elle n'occupe pas les deux tiers mais la totalité de la loge."
+   },
+   "D": {
+    "v": false,
+    "t": "elle n'occupe pas les quatre cinquièmes mais la totalité de la loge."
+   },
+   "E": {
+    "v": false,
+    "t": "au contraire, elle remplit toute la loge parotidienne."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "toute la loge"
+    }
+   ],
+   "B": [
+    {
+     "t": "1/2 de",
+     "fix": "toute"
+    }
+   ],
+   "C": [
+    {
+     "t": "les 2/3 de",
+     "fix": "toute"
+    }
+   ],
+   "D": [
+    {
+     "t": "les 4/5 de",
+     "fix": "toute"
+    }
+   ],
+   "E": [
+    {
+     "t": "Ne remplit pas",
+     "fix": "Remplit toute"
+    }
+   ]
+  },
+  "retenir": "La parotide remplit toute la loge parotidienne.",
+  "nota": "La loge parotidienne est entièrement comblée par la glande, qui en épouse les reliefs et envoie parfois des prolongements. C'est pourquoi les parois de la loge sont aussi les rapports de la parotide.",
+  "doute": null
+ },
+ "U-134": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "la muqueuse des joues est un siège majeur des glandes accessoires (glandes buccales)."
+   },
+   "B": {
+    "v": false,
+    "t": "la langue en porte aussi quelques-unes, mais le cours ne la retient pas comme siège principal."
+   },
+   "C": {
+    "v": false,
+    "t": "les dents ne contiennent aucune glande salivaire."
+   },
+   "D": {
+    "v": true,
+    "t": "la face interne des lèvres est riche en glandes accessoires (glandes labiales)."
+   },
+   "E": {
+    "v": false,
+    "t": "la gencive est classiquement dépourvue de glandes salivaires."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "Des joues"
+    }
+   ],
+   "B": [
+    {
+     "t": "la langue"
+    }
+   ],
+   "C": [
+    {
+     "t": "Des dents"
+    }
+   ],
+   "D": [
+    {
+     "t": "Des Lèvres"
+    }
+   ],
+   "E": [
+    {
+     "t": "la gensive"
+    }
+   ]
+  },
+  "retenir": "Glandes accessoires : surtout joues et lèvres.",
+  "nota": "Les glandes salivaires accessoires sont logées sous la muqueuse de la cavité orale. Le cours insiste sur la face interne des joues et des lèvres, où elles sont nombreuses et contribuent à l'humidification permanente.",
+  "doute": null
+ },
+ "U-135": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "sa forme allongée est comparée à une olive."
+   },
+   "B": {
+    "v": false,
+    "t": "selon le cours, « ovoïde » qualifie la sub-mandibulaire ; la sublinguale est comparée à une olive."
+   },
+   "C": {
+    "v": true,
+    "t": "elle se draine par plusieurs petits conduits, sans canal unique."
+   },
+   "D": {
+    "v": false,
+    "t": "elle n'est pas dans la joue mais dans le plancher de la bouche, sous la langue."
+   },
+   "E": {
+    "v": false,
+    "t": "elle n'a pas la forme d'une poire : elle est comparée à une olive."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "forme d’une olive"
+    }
+   ],
+   "B": [
+    {
+     "t": "une forme ovoïde",
+     "fix": "la forme d’une olive"
+    }
+   ],
+   "C": [
+    {
+     "t": "pas de canal excréteur unique"
+    }
+   ],
+   "D": [
+    {
+     "t": "au niveau des joues",
+     "fix": "au plancher de la bouche"
+    }
+   ],
+   "E": [
+    {
+     "t": "d’une poire",
+     "fix": "d’une olive"
+    }
+   ]
+  },
+  "retenir": "Sublinguale : en forme d'olive, sans canal excréteur unique.",
+  "nota": "La sublinguale est la plus petite des glandes principales. Située dans le plancher buccal au-dessus du mylo-hyoïdien, elle déverse sa salive par plusieurs conduits, ce qui la distingue de la parotide et de la sub-mandibulaire.",
+  "doute": "Une olive est ovoïde : juger B fausse est discutable. Le cours réserve le terme « ovoïde » à la sub-mandibulaire."
+ },
+ "U-136": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "les scalènes font partie des muscles latéraux profonds ; les superficiels sont le peaucier et le sterno-cléido-mastoïdien."
+   },
+   "B": {
+    "v": true,
+    "t": "le peaucier, lame sous-cutanée, passe en surface d'une partie du sterno-cléido-mastoïdien."
+   },
+   "C": {
+    "v": true,
+    "t": "le sterno-cléido-mastoïdien recouvre et protège l'axe vasculaire du cou."
+   },
+   "D": {
+    "v": false,
+    "t": "les scalènes vont des processus transverses cervicaux aux deux premières côtes, non aux trois."
+   },
+   "E": {
+    "v": true,
+    "t": "le peaucier naît du fascia de la partie supérieure de la face antérieure du thorax."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "superficiels",
+     "fix": "profonds"
+    }
+   ],
+   "B": [
+    {
+     "t": "recouvre en partie"
+    }
+   ],
+   "C": [
+    {
+     "t": "protection de l’axe vasculaire"
+    }
+   ],
+   "D": [
+    {
+     "t": "3 premières côtes",
+     "fix": "2 premières côtes"
+    }
+   ],
+   "E": [
+    {
+     "t": "face antérieure du thorax"
+    },
+    {
+     "t": "l’origine"
+    }
+   ]
+  },
+  "retenir": "Latéraux superficiels : peaucier et SCM ; latéraux profonds : scalènes, jusqu'aux 2 premières côtes.",
+  "nota": "Les muscles latéraux du cou se disposent en deux plans. En surface, le peaucier monte du thorax vers la face, au-dessus du sterno-cléido-mastoïdien qui couvre les vaisseaux. En profondeur, les scalènes relient le rachis cervical aux premières côtes.",
+  "doute": null
+ },
+ "U-137": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "il naît par un chef sternal (manubrium) et un chef claviculaire."
+   },
+   "B": {
+    "v": false,
+    "t": "il se termine sur le processus mastoïde et la ligne nuchale supérieure, non sur le ramus."
+   },
+   "C": {
+    "v": false,
+    "t": "le peaucier possède lui aussi un corps charnu, mince et étalé en nappe."
+   },
+   "D": {
+    "v": true,
+    "t": "ses fibres ascendantes atteignent le corps de la mandibule."
+   },
+   "E": {
+    "v": true,
+    "t": "sa contraction tend la peau du cou et plisse la peau du bas de la face."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "chef sternal"
+    },
+    {
+     "t": "chef claviculaire"
+    }
+   ],
+   "B": [
+    {
+     "t": "le ramus de l’os mandibulaire",
+     "fix": "le processus mastoïde"
+    }
+   ],
+   "C": [
+    {
+     "t": "qui n’en a pas",
+     "fix": "qui en possède un aussi"
+    }
+   ],
+   "D": [
+    {
+     "t": "corps de la mandibule"
+    }
+   ],
+   "E": [
+    {
+     "t": "tend la peau du cou"
+    }
+   ]
+  },
+  "retenir": "SCM : deux chefs, terminaison mastoïdienne ; peaucier : mandibule, tend la peau du cou.",
+  "nota": "Les deux muscles latéraux superficiels diffèrent par leur nature. Le sterno-cléido-mastoïdien est épais, tendu du sternum et de la clavicule au crâne et mobilise la tête ; le peaucier est une fine lame cutanée reliant le thorax à la mandibule.",
+  "doute": null
+ },
+ "U-138": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "le sterno-hyoïdien est un muscle antérieur du cou, infra-hyoïdien."
+   },
+   "B": {
+    "v": false,
+    "t": "le thyro-hyoïdien est un muscle antérieur du cou, infra-hyoïdien."
+   },
+   "C": {
+    "v": false,
+    "t": "le digastrique est un muscle antérieur du cou, supra-hyoïdien."
+   },
+   "D": {
+    "v": false,
+    "t": "il n'existe pas de scalène supérieur : les scalènes sont antérieur, moyen et postérieur."
+   },
+   "E": {
+    "v": true,
+    "t": "le scalène antérieur est l'un des trois scalènes, muscles latéraux profonds."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "sterno-hyoïdien"
+    }
+   ],
+   "B": [
+    {
+     "t": "thyro-hyoïdien"
+    }
+   ],
+   "C": [
+    {
+     "t": "digastrique"
+    }
+   ],
+   "D": [
+    {
+     "t": "supérieur",
+     "fix": "antérieur"
+    }
+   ],
+   "E": [
+    {
+     "t": "scalène antérieur"
+    }
+   ]
+  },
+  "retenir": "Latéraux profonds : scalènes antérieur, moyen et postérieur.",
+  "nota": "Le cours sépare les muscles latéraux (peaucier et sterno-cléido-mastoïdien en surface, scalènes en profondeur) des muscles antérieurs, répartis autour de l'os hyoïde en supra- et infra-hyoïdiens.",
+  "doute": null
+ },
+ "U-139": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "les muscles antérieurs sont classés selon leur situation au-dessus ou au-dessous de l'os hyoïde."
+   },
+   "B": {
+    "v": false,
+    "t": "le digastrique est un muscle supra-hyoïdien."
+   },
+   "C": {
+    "v": true,
+    "t": "avec le sterno-hyoïdien, l'omo-hyoïdien forme le plan infra-hyoïdien superficiel."
+   },
+   "D": {
+    "v": false,
+    "t": "le sterno-thyroïdien est un muscle infra-hyoïdien du plan profond."
+   },
+   "E": {
+    "v": true,
+    "t": "le mylo-hyoïdien, tendu de la mandibule à l'os hyoïde, est supra-hyoïdien."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "infra-hyoïdiens et supra-hyoïdiens"
+    }
+   ],
+   "B": [
+    {
+     "t": "infra-hyoïdiens profonds",
+     "fix": "supra-hyoïdiens"
+    }
+   ],
+   "C": [
+    {
+     "t": "infra-hyoïdiens superficiels"
+    }
+   ],
+   "D": [
+    {
+     "t": "supra-hyoïdiens",
+     "fix": "infra-hyoïdiens profonds"
+    }
+   ],
+   "E": [
+    {
+     "t": "supra-hyoïdiens"
+    }
+   ]
+  },
+  "retenir": "Infra-hyoïdiens superficiels : sterno- et omo-hyoïdien ; profonds : sterno-thyroïdien et thyro-hyoïdien.",
+  "nota": "L'os hyoïde sert de repère. Au-dessus : digastrique, stylo-hyoïdien, mylo-hyoïdien et génio-hyoïdien. Au-dessous : quatre muscles en deux plans, sterno-hyoïdien et omo-hyoïdien en surface, sterno-thyroïdien et thyro-hyoïdien en profondeur.",
+  "doute": null
+ },
+ "U-140": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "l'omo-hyoïdien naît du bord supérieur de la scapula (omoplate)."
+   },
+   "B": {
+    "v": true,
+    "t": "le sterno-hyoïdien a un corps charnu aplati en forme de ruban."
+   },
+   "C": {
+    "v": true,
+    "t": "tous deux se terminent sur le bord inférieur de l'os hyoïde."
+   },
+   "D": {
+    "v": false,
+    "t": "les deux sont innervés par l'anse cervicale, donc par les mêmes nerfs."
+   },
+   "E": {
+    "v": false,
+    "t": "les infra-hyoïdiens abaissent l'os hyoïde ; l'élévation revient aux supra-hyoïdiens."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "bord supérieur de l’omoplate"
+    }
+   ],
+   "B": [
+    {
+     "t": "ruban charnu"
+    }
+   ],
+   "C": [
+    {
+     "t": "la même terminaison"
+    }
+   ],
+   "D": [
+    {
+     "t": "ne sont pas innervés",
+     "fix": "sont innervés"
+    }
+   ],
+   "E": [
+    {
+     "t": "l’élévation",
+     "fix": "l’abaissement"
+    }
+   ]
+  },
+  "retenir": "Sterno-hyoïdien et omo-hyoïdien : même terminaison hyoïdienne, anse cervicale, abaisseurs de l'hyoïde.",
+  "nota": "Les deux muscles infra-hyoïdiens superficiels convergent vers le bord inférieur de l'os hyoïde, l'un depuis le sternum et la clavicule, l'autre depuis la scapula. Ils partagent leur innervation et abaissent l'os hyoïde.",
+  "doute": null
+ },
+ "U-141": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "le sterno-thyroïdien naît du manubrium sternal ; le cartilage thyroïde est sa terminaison."
+   },
+   "B": {
+    "v": true,
+    "t": "venu du sternum, le sterno-thyroïdien se termine sur le cartilage thyroïde."
+   },
+   "C": {
+    "v": true,
+    "t": "placés devant le larynx et la trachée, ces muscles protègent l'axe viscéral du cou."
+   },
+   "D": {
+    "v": false,
+    "t": "leur innervation vient des premiers nerfs cervicaux (C1 à C3, anse cervicale et XII), non de C4–C5."
+   },
+   "E": {
+    "v": false,
+    "t": "ce sont des muscles rubanés, avec un corps charnu aplati."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "l’origine",
+     "fix": "la terminaison"
+    }
+   ],
+   "B": [
+    {
+     "t": "la terminaison"
+    }
+   ],
+   "C": [
+    {
+     "t": "protection de l’axe viscéral"
+    }
+   ],
+   "D": [
+    {
+     "t": "C4–C5",
+     "fix": "C1–C3"
+    }
+   ],
+   "E": [
+    {
+     "t": "ne possèdent pas de corps",
+     "fix": "possèdent un corps"
+    }
+   ]
+  },
+  "retenir": "Sterno-thyroïdien : du sternum au cartilage thyroïde ; les profonds protègent l'axe viscéral.",
+  "nota": "Le plan infra-hyoïdien profond comprend le sterno-thyroïdien, du manubrium au cartilage thyroïde, et le thyro-hyoïdien, du cartilage thyroïde à l'os hyoïde. Ces lames musculaires couvrent le larynx, la trachée et la glande thyroïde.",
+  "doute": null
+ },
+ "U-143": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "le processus styloïde donne origine au stylo-hyoïdien ; le génio-hyoïdien naît de la face postérieure de la mandibule, à la symphyse."
+   },
+   "B": {
+    "v": false,
+    "t": "il n'est pas le seul : d'autres supra-hyoïdiens, comme le mylo-hyoïdien, se fixent aussi sur le corps de l'os hyoïde."
+   },
+   "C": {
+    "v": false,
+    "t": "le cours décrit les corps du stylo-hyoïdien et du génio-hyoïdien comme fusiformes, non piriformes."
+   },
+   "D": {
+    "v": true,
+    "t": "le digastrique élève l'os hyoïde lorsque la mandibule est fixée."
+   },
+   "E": {
+    "v": true,
+    "t": "le mylo-hyoïdien naît de la ligne du même nom, sur la face médiale de la mandibule."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "génio-hyoïdien",
+     "fix": "stylo-hyoïdien"
+    }
+   ],
+   "B": [
+    {
+     "t": "le seul muscle",
+     "fix": "un des muscles"
+    }
+   ],
+   "C": [
+    {
+     "t": "piriformes",
+     "fix": "fusiformes"
+    }
+   ],
+   "D": [
+    {
+     "t": "élévation de l’os hyoïde"
+    }
+   ],
+   "E": [
+    {
+     "t": "la ligne mylo-hyoïdienne"
+    },
+    {
+     "t": "face médiale"
+    }
+   ]
+  },
+  "retenir": "Styloïde : origine du stylo-hyoïdien ; ligne mylo-hyoïdienne : origine du mylo-hyoïdien.",
+  "nota": "Les supra-hyoïdiens rejoignent l'os hyoïde depuis le crâne (digastrique, stylo-hyoïdien) ou la mandibule (mylo-hyoïdien, génio-hyoïdien). Selon l'os fixé, ils élèvent l'os hyoïde ou abaissent la mandibule.",
+  "doute": null
+ },
+ "U-144": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "les quatre muscles supra-hyoïdiens n'ont pas un fascia commun."
+   },
+   "B": {
+    "v": false,
+    "t": "leurs innervations diffèrent : V3 (mylo-hyoïdien, ventre antérieur du digastrique), VII (stylo-hyoïdien, ventre postérieur), XII (génio-hyoïdien)."
+   },
+   "C": {
+    "v": false,
+    "t": "l'aponévrose cervicale moyenne engaine les muscles infra-hyoïdiens, non le digastrique qui est supra-hyoïdien."
+   },
+   "D": {
+    "v": false,
+    "t": "l'aponévrose cervicale moyenne concerne les infra-hyoïdiens, non le génio-hyoïdien."
+   },
+   "E": {
+    "v": true,
+    "t": "aucune des propositions A à D n'est exacte."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "le même fascia",
+     "fix": "des fascias différents"
+    }
+   ],
+   "B": [
+    {
+     "t": "la même innervation",
+     "fix": "des innervations différentes"
+    }
+   ],
+   "C": [
+    {
+     "t": "aponévrose cervicale moyenne"
+    }
+   ],
+   "D": [
+    {
+     "t": "aponévrose cervicale moyenne"
+    }
+   ]
+  },
+  "retenir": "Supra-hyoïdiens : innervations différentes (V3, VII, XII), hors de l'aponévrose cervicale moyenne.",
+  "nota": "Les supra-hyoïdiens ont des origines embryologiques diverses, d'où trois sources nerveuses : mandibulaire, faciale et hypoglosse (fibres de C1). L'aponévrose cervicale moyenne est située sous l'os hyoïde et appartient au plan des infra-hyoïdiens.",
+  "doute": null
+ },
+ "U-145": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "le peaucier ne naît pas du manubrium mais du fascia de la face antérieure du thorax."
+   },
+   "B": {
+    "v": true,
+    "t": "il naît du fascia recouvrant la partie supérieure du thorax, sous la clavicule."
+   },
+   "C": {
+    "v": true,
+    "t": "ses fibres montent jusqu'au corps de la mandibule."
+   },
+   "D": {
+    "v": false,
+    "t": "le processus mastoïde est la terminaison du sterno-cléido-mastoïdien ; le peaucier finit sur la mandibule."
+   },
+   "E": {
+    "v": false,
+    "t": "il commence sur la face antérieure du thorax, non sur la mastoïde."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "manubrium sternal",
+     "fix": "thorax antérieur"
+    }
+   ],
+   "B": [
+    {
+     "t": "face antérieure du thorax"
+    }
+   ],
+   "C": [
+    {
+     "t": "corps de la mandibule"
+    }
+   ],
+   "D": [
+    {
+     "t": "processus mastoïde",
+     "fix": "corps de la mandibule"
+    }
+   ],
+   "E": [
+    {
+     "t": "le processus mastoide",
+     "fix": "la face antérieure du thorax"
+    }
+   ]
+  },
+  "retenir": "Peaucier du cou : de la face antérieure du thorax au corps de la mandibule.",
+  "nota": "Le peaucier est une nappe musculaire sous-cutanée qui monte du thorax supérieur, passe devant la clavicule et s'attache sur la mandibule et la peau du bas de la face. Il n'a aucune attache mastoïdienne.",
+  "doute": null
+ },
+ "U-146": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "selon le cours, les scalènes sont classés parmi les muscles latéraux profonds, non antéro-latéraux."
+   },
+   "B": {
+    "v": true,
+    "t": "on décrit les scalènes antérieur, moyen et postérieur."
+   },
+   "C": {
+    "v": true,
+    "t": "ils descendent des processus transverses cervicaux vers les deux premières côtes."
+   },
+   "D": {
+    "v": false,
+    "t": "ils n'atteignent pas la troisième côte : leur insertion se fait sur les deux premières."
+   },
+   "E": {
+    "v": false,
+    "t": "ils sont latéraux par rapport au rachis cervical, non antéro-médiaux."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "antéro-latéraux",
+     "fix": "latéraux"
+    }
+   ],
+   "B": [
+    {
+     "t": "au nombre de 3"
+    }
+   ],
+   "C": [
+    {
+     "t": "les 2 premières côtes"
+    }
+   ],
+   "D": [
+    {
+     "t": "3 premières côtes",
+     "fix": "2 premières côtes"
+    }
+   ],
+   "E": [
+    {
+     "t": "antéro-médiaux",
+     "fix": "latéraux"
+    }
+   ]
+  },
+  "retenir": "Scalènes : 3 muscles latéraux profonds, des processus transverses aux 2 premières côtes.",
+  "nota": "Les scalènes antérieur et moyen se fixent sur la première côte, le postérieur sur la deuxième. Entre l'antérieur et le moyen passent le plexus brachial et l'artère subclavière.",
+  "doute": "Les scalènes sont latéraux profonds ; « antéro-latéraux profonds » (A) est anatomiquement acceptable. La réponse dépend du classement du cours."
+ },
+ "U-147": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "le cours lui décrit une double origine, sternale et claviculaire, et non triple."
+   },
+   "B": {
+    "v": false,
+    "t": "son origine n'est pas uniquement sternale : elle comprend aussi l'extrémité sternale de la clavicule."
+   },
+   "C": {
+    "v": true,
+    "t": "il naît du manubrium sternal et de l'extrémité médiale de la clavicule."
+   },
+   "D": {
+    "v": true,
+    "t": "il se termine sur le bord inférieur du corps de l'os hyoïde."
+   },
+   "E": {
+    "v": false,
+    "t": "il atteint l'os hyoïde par le bas, donc sur son bord inférieur."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "triple",
+     "fix": "double"
+    }
+   ],
+   "B": [
+    {
+     "t": "uniquement",
+     "fix": "et de la clavicule"
+    }
+   ],
+   "C": [
+    {
+     "t": "manubrium sternal"
+    },
+    {
+     "t": "extrémité sternale clavicule"
+    }
+   ],
+   "D": [
+    {
+     "t": "bord inférieur"
+    }
+   ],
+   "E": [
+    {
+     "t": "supérieur",
+     "fix": "inférieur"
+    }
+   ]
+  },
+  "retenir": "Sterno-hyoïdien : manubrium et clavicule, jusqu'au bord inférieur de l'os hyoïde.",
+  "nota": "Muscle rubané superficiel, le sterno-hyoïdien monte de part et d'autre de la ligne médiane depuis le sternum et la clavicule. Arrivant par le bas, il se fixe sur le bord inférieur de l'os hyoïde qu'il abaisse.",
+  "doute": null
+ },
+ "U-148": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "il possède deux corps charnus réunis par un tendon intermédiaire : c'est un muscle digastrique."
+   },
+   "B": {
+    "v": true,
+    "t": "son ventre inférieur naît du bord supérieur de la scapula (omoplate)."
+   },
+   "C": {
+    "v": false,
+    "t": "son insertion scapulaire se fait sur le bord supérieur, non sur le bord latéral."
+   },
+   "D": {
+    "v": true,
+    "t": "les deux ventres, inférieur et supérieur, sont réunis par un tendon intermédiaire."
+   },
+   "E": {
+    "v": false,
+    "t": "ses deux ventres sont dits supérieur et inférieur, non antérieur et postérieur."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "fait de 2 morceaux"
+    },
+    {
+     "t": "un tendon"
+    }
+   ],
+   "B": [
+    {
+     "t": "bord supérieur"
+    }
+   ],
+   "C": [
+    {
+     "t": "latéral",
+     "fix": "supérieur"
+    }
+   ],
+   "D": [
+    {
+     "t": "ventre inférieur"
+    },
+    {
+     "t": "ventre supérieur"
+    }
+   ],
+   "E": [
+    {
+     "t": "antérieur",
+     "fix": "supérieur"
+    },
+    {
+     "t": "postérieur",
+     "fix": "inférieur"
+    }
+   ]
+  },
+  "retenir": "Omo-hyoïdien : bord supérieur de la scapula, ventres inférieur et supérieur, tendon intermédiaire.",
+  "nota": "L'omo-hyoïdien traverse obliquement le cou de la scapula à l'os hyoïde. Son tendon intermédiaire, sous le sterno-cléido-mastoïdien, sépare les deux ventres. Les termes antérieur et postérieur s'appliquent au digastrique.",
+  "doute": null
+ },
+ "U-149": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "selon le cours, le sterno-thyroïdien n'a pas d'origine claviculaire, contrairement au sterno-hyoïdien."
+   },
+   "B": {
+    "v": true,
+    "t": "selon le cours, son origine est le manubrium sternal, sans attache claviculaire."
+   },
+   "C": {
+    "v": false,
+    "t": "il se termine sur le cartilage thyroïde du larynx, non sur la glande thyroïde."
+   },
+   "D": {
+    "v": true,
+    "t": "c'est un muscle en ruban tendu du sternum au cartilage thyroïde."
+   },
+   "E": {
+    "v": false,
+    "t": "il naît du manubrium sternal, non de la clavicule."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "et de la clavicule"
+    }
+   ],
+   "B": [
+    {
+     "t": "exclusivement"
+    },
+    {
+     "t": "manubrium sternal"
+    }
+   ],
+   "C": [
+    {
+     "t": "la thyroïde",
+     "fix": "le cartilage thyroïde"
+    }
+   ],
+   "D": [
+    {
+     "t": "au cartilage thyroïdien"
+    }
+   ],
+   "E": [
+    {
+     "t": "de la clavicule",
+     "fix": "du manubrium sternal"
+    }
+   ]
+  },
+  "retenir": "Sterno-thyroïdien : du manubrium au cartilage thyroïde, sans attache claviculaire.",
+  "nota": "Situé sous le sterno-hyoïdien, le sterno-thyroïdien naît plus bas, à la face postérieure du manubrium, et s'arrête sur le cartilage thyroïde. Il abaisse le larynx. La glande thyroïde, située dessous, ne lui sert pas d'insertion.",
+  "doute": "Le sterno-thyroïdien naît du manubrium et du 1er cartilage costal : « exclusivement » (B) est faux au sens strict, juste seulement par opposition à la clavicule."
+ },
+ "U-150": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "selon le cours, son origine unique est le processus mastoïde, d'où part le ventre postérieur."
+   },
+   "B": {
+    "v": false,
+    "t": "le digastrique ne naît pas du processus styloïde, qui donne origine au stylo-hyoïdien."
+   },
+   "C": {
+    "v": true,
+    "t": "le tendon intermédiaire unit le ventre postérieur au ventre antérieur."
+   },
+   "D": {
+    "v": true,
+    "t": "ce tendon change de direction au niveau du corps de l'os hyoïde, auquel il est amarré."
+   },
+   "E": {
+    "v": false,
+    "t": "les propositions A, C et D sont justes."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "1 seule origine"
+    },
+    {
+     "t": "processus mastoïde"
+    }
+   ],
+   "B": [
+    {
+     "t": "et le processus styloïde"
+    }
+   ],
+   "C": [
+    {
+     "t": "relie ses 2 ventres"
+    }
+   ],
+   "D": [
+    {
+     "t": "se réfléchit"
+    },
+    {
+     "t": "corps de l’os hyoïde"
+    }
+   ]
+  },
+  "retenir": "Digastrique : origine mastoïdienne, deux ventres, tendon intermédiaire réfléchi sur l'os hyoïde.",
+  "nota": "Le ventre postérieur descend de la région mastoïdienne vers l'os hyoïde ; le tendon intermédiaire s'y coude, puis le ventre antérieur remonte vers la mandibule. Cette forme en anse explique son action sur l'os hyoïde et sur la mandibule.",
+  "doute": null
+ },
+ "U-151": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "selon le cours, cette image de « rail » chirurgical ne désigne pas le stylo-hyoïdien."
+   },
+   "B": {
+    "v": false,
+    "t": "il naît du processus styloïde de l'os temporal, non du rocher lui-même."
+   },
+   "C": {
+    "v": true,
+    "t": "son corps fusiforme se divise en deux faisceaux, entre lesquels passe le tendon du digastrique."
+   },
+   "D": {
+    "v": false,
+    "t": "il se dédouble en deux faisceaux, et non trois."
+   },
+   "E": {
+    "v": false,
+    "t": "il élève l'os hyoïde mais n'abaisse pas la mandibule, sur laquelle il ne s'insère pas."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "le rail"
+    }
+   ],
+   "B": [
+    {
+     "t": "le rocher",
+     "fix": "le processus styloïde"
+    }
+   ],
+   "C": [
+    {
+     "t": "corps fusiforme"
+    },
+    {
+     "t": "2 faisceaux"
+    }
+   ],
+   "D": [
+    {
+     "t": "3 faisceaux",
+     "fix": "2 faisceaux"
+    }
+   ],
+   "E": [
+    {
+     "t": "l’abaissement de la mandibule"
+    }
+   ]
+  },
+  "retenir": "Stylo-hyoïdien : processus styloïde, corps fusiforme, deux faisceaux terminaux sur l'os hyoïde.",
+  "nota": "Le stylo-hyoïdien accompagne le ventre postérieur du digastrique, du processus styloïde à l'os hyoïde. Près de sa terminaison, il se dédouble pour laisser passer le tendon intermédiaire du digastrique. Il tire l'os hyoïde en haut et en arrière.",
+  "doute": null
+ },
+ "U-152": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "c'est un muscle antérieur supra-hyoïdien, profond, et non antéro-latéral superficiel."
+   },
+   "B": {
+    "v": true,
+    "t": "son corps est fusiforme et son innervation passe par le nerf hypoglosse (XII)."
+   },
+   "C": {
+    "v": false,
+    "t": "selon le cours, le plancher buccal est formé par le mylo-hyoïdien ; le génio-hyoïdien ne fait que le renforcer par le haut."
+   },
+   "D": {
+    "v": true,
+    "t": "selon le point fixe, il abaisse la mandibule ou élève l'os hyoïde."
+   },
+   "E": {
+    "v": false,
+    "t": "il est proche de la ligne médiane mais profond, situé au-dessus du mylo-hyoïdien."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "antéro-latéral superficiel",
+     "fix": "antérieur supra-hyoïdien"
+    }
+   ],
+   "B": [
+    {
+     "t": "fusiforme"
+    },
+    {
+     "t": "le XII"
+    }
+   ],
+   "C": [
+    {
+     "t": "forme le plancher",
+     "fix": "renforce le plancher"
+    }
+   ],
+   "D": [
+    {
+     "t": "abaisseur de la mandibule"
+    },
+    {
+     "t": "élévateur de l’os hyoïde"
+    }
+   ],
+   "E": [
+    {
+     "t": "antéro-médial superficiel",
+     "fix": "antérieur supra-hyoïdien"
+    }
+   ]
+  },
+  "retenir": "Génio-hyoïdien : fusiforme, XII, abaisse la mandibule et élève l'os hyoïde.",
+  "nota": "Tendu des épines mentonnières au corps de l'os hyoïde, le génio-hyoïdien est placé au-dessus du mylo-hyoïdien. Ses fibres nerveuses viennent de C1 et empruntent le trajet du nerf hypoglosse.",
+  "doute": "De nombreux ouvrages comptent le génio-hyoïdien parmi les muscles du plancher buccal : juger C fausse est discutable."
+ },
+ "U-153": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "le sterno-cléido-mastoïdien couvre les vaisseaux du cou et les protège."
+   },
+   "B": {
+    "v": true,
+    "t": "les infra-hyoïdiens couvrent le larynx et la trachée, donc l'axe viscéral."
+   },
+   "C": {
+    "v": false,
+    "t": "selon le cours, les infra-hyoïdiens protègent l'axe viscéral ; la protection vasculaire revient au sterno-cléido-mastoïdien."
+   },
+   "D": {
+    "v": false,
+    "t": "le sterno-cléido-mastoïdien protège l'axe vasculaire ; l'axe viscéral revient aux infra-hyoïdiens."
+   },
+   "E": {
+    "v": true,
+    "t": "avec l'os hyoïde fixé, le digastrique abaisse la mandibule."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "axe vasculaire"
+    }
+   ],
+   "B": [
+    {
+     "t": "axe viscéral"
+    }
+   ],
+   "C": [
+    {
+     "t": "vasculaire",
+     "fix": "viscéral"
+    }
+   ],
+   "D": [
+    {
+     "t": "viscéral",
+     "fix": "vasculaire"
+    }
+   ],
+   "E": [
+    {
+     "t": "abaisse la mandibul"
+    }
+   ]
+  },
+  "retenir": "SCM : protège l'axe vasculaire ; infra-hyoïdiens : protègent l'axe viscéral.",
+  "nota": "Le cou contient un axe viscéral médian (larynx, trachée, pharynx, œsophage) et des axes vasculaires latéraux. Les infra-hyoïdiens couvrent le premier, le sterno-cléido-mastoïdien les seconds. Le digastrique agit sur la mandibule et l'os hyoïde.",
+  "doute": null
+ },
+ "U-154": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "leur position par rapport au rachis cervical sert de critère de classement."
+   },
+   "B": {
+    "v": false,
+    "t": "les nombres sont inversés : 3 muscles profonds (les scalènes) et 2 superficiels (peaucier, sterno-cléido-mastoïdien)."
+   },
+   "C": {
+    "v": false,
+    "t": "les scalènes sont des muscles latéraux profonds du cou."
+   },
+   "D": {
+    "v": true,
+    "t": "l'os hyoïde les divise en supra-hyoïdiens et infra-hyoïdiens."
+   },
+   "E": {
+    "v": false,
+    "t": "les scalènes sont latéraux, non postérieurs ; « postérieur » nomme seulement l'un des trois scalènes."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "colonne vertébrale cervical"
+    }
+   ],
+   "B": [
+    {
+     "t": "2 muscles",
+     "fix": "3 muscles"
+    },
+    {
+     "t": "3 superficiels",
+     "fix": "2 superficiels"
+    }
+   ],
+   "C": [
+    {
+     "t": "antérieurs",
+     "fix": "latéraux"
+    }
+   ],
+   "D": [
+    {
+     "t": "à l'os hyoïd"
+    }
+   ],
+   "E": [
+    {
+     "t": "postérieurs",
+     "fix": "latéraux"
+    }
+   ]
+  },
+  "retenir": "Muscles latéraux : 2 superficiels (peaucier, SCM) et 3 profonds (scalènes).",
+  "nota": "La colonne cervicale sert de référence pour répartir les muscles du cou. Parmi eux, les muscles antérieurs sont subdivisés par l'os hyoïde, et les latéraux par leur profondeur : deux en surface, trois scalènes en profondeur.",
+  "doute": null
+ },
+ "U-155": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "le sterno-cléido-mastoïdien est engainé par l'aponévrose cervicale superficielle."
+   },
+   "B": {
+    "v": true,
+    "t": "le sterno-hyoïdien, infra-hyoïdien, est engainé par l'aponévrose cervicale moyenne."
+   },
+   "C": {
+    "v": true,
+    "t": "le thyro-hyoïdien, infra-hyoïdien, est engainé par l'aponévrose cervicale moyenne."
+   },
+   "D": {
+    "v": false,
+    "t": "le peaucier est sous-cutané, situé en surface de l'aponévrose cervicale superficielle."
+   },
+   "E": {
+    "v": false,
+    "t": "les scalènes dépendent de l'aponévrose cervicale profonde (prévertébrale)."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "sterno-cléido- mastoïdien"
+    }
+   ],
+   "B": [
+    {
+     "t": "sterno -hyoïdien"
+    }
+   ],
+   "C": [
+    {
+     "t": "thyro- hyoïdien"
+    }
+   ],
+   "D": [
+    {
+     "t": "peaucier du cou"
+    }
+   ],
+   "E": [
+    {
+     "t": "scalène"
+    }
+   ]
+  },
+  "retenir": "L'aponévrose cervicale moyenne engaine les muscles infra-hyoïdiens.",
+  "nota": "Les fascias du cou se disposent en plans : l'aponévrose superficielle entoure le sterno-cléido-mastoïdien, la moyenne les quatre infra-hyoïdiens, la profonde les muscles prévertébraux et les scalènes. Le peaucier reste sous la peau.",
+  "doute": null
+ }
+}

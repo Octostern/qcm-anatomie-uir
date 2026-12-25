@@ -1,0 +1,610 @@
+[
+ {
+  "id": "U-156",
+  "chapitre": "Les artères + veines de la tête et du cou",
+  "enonce": "Le système carotidien:",
+  "options": {
+   "A": "L'artère carotide commune droit est né directement de arc aortique",
+   "B": "L'artère carotide commune gauche est née du tronc artériel brachio céphalique",
+   "C": "L'artère carotide interne participe à la formation du Polygone de Willis",
+   "D": "L'artère faciale est une collatérale de l'artère carotide commune.",
+   "E": "L'artère pharyngienne ascendante est une collatérale de l'artère carotide interne"
+  },
+  "cle_pdf": [
+   "C"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-158",
+  "chapitre": "Les artères + veines de la tête et du cou",
+  "enonce": "L'artère carotide interne:",
+  "options": {
+   "A": "Participe avec l'artère carotide externe à la formation du Polygone de Willis",
+   "B": "N'a aucune collatérale",
+   "C": "Son origine est l'artère carotide commun",
+   "D": "Sa terminaison est l'artère carotide externe",
+   "E": "Forme avec l'artère basilaire le Polygone de Willis"
+  },
+  "cle_pdf": [
+   "C",
+   "E"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-159",
+  "chapitre": "Les artères + veines de la tête et du cou",
+  "enonce": "L'artère carotide commune:",
+  "options": {
+   "A": "Se dilate en formant le sinus thyroïdien",
+   "B": "L'artère carotide commune droit est née du tronc artériel brachio céphalique",
+   "C": "Participe à la formation du Polygone de Willis",
+   "D": "Il se termine par 3 artères",
+   "E": "Il se termine par 2 artères"
+  },
+  "cle_pdf": [
+   "B",
+   "E"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-160",
+  "chapitre": "Les artères + veines de la tête et du cou",
+  "enonce": "Le système carotidien:",
+  "options": {
+   "A": "L'artère auriculaire postérieure est une terminaison de l'artère carotide interne",
+   "B": "Toutes les artères du système carotidien sont paires",
+   "C": "Les artères du système carotidien sont destinés seulement pour l'encéphale",
+   "D": "L'artère maxillaire est l'unique terminaison de l'artère carotide externe",
+   "E": "L'artère thyroïdienne supérieure est une terminaison de l'artère carotide externe"
+  },
+  "cle_pdf": [
+   "B"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-161",
+  "chapitre": "Les artères + veines de la tête et du cou",
+  "enonce": "Le système carotidien:",
+  "options": {
+   "A": "L'artère faciale est destinée à l`hémiface",
+   "B": "L'artère carotide externe a 3 terminaisons",
+   "C": "Des artères du système carotidien sont destinés pour l'encéphale",
+   "D": "L'artère carotide interne est née du tronc artériel brachio céphalique",
+   "E": "L'artère carotide commune droit participe à la formation du Polygone de Willis"
+  },
+  "cle_pdf": [
+   "A",
+   "C"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-162",
+  "chapitre": "Les artères + veines de la tête et du cou",
+  "enonce": "Combien de collatérales fais l’artère carrotide interne :",
+  "options": {
+   "A": "2",
+   "B": "7",
+   "C": "Aucune",
+   "D": "1",
+   "E": "3"
+  },
+  "cle_pdf": [
+   "C"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-163",
+  "chapitre": "Les artères + veines de la tête et du cou",
+  "enonce": "Combien de collatérales fais l’artère carrotide externe :",
+  "options": {
+   "A": "2",
+   "B": "6",
+   "C": "4",
+   "D": "1",
+   "E": "3"
+  },
+  "cle_pdf": [
+   "B"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-164",
+  "chapitre": "Les artères + veines de la tête et du cou",
+  "enonce": "L’artère carrotide commune droite nait de :",
+  "options": {
+   "A": "L’aorte abdominale",
+   "B": "Tronc artériel brachio-céphalique",
+   "C": "Arc aortique",
+   "D": "Artère radiale",
+   "E": "Tronc veineux brachio-céphalique"
+  },
+  "cle_pdf": [
+   "B"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-167",
+  "chapitre": "Les artères + veines de la tête et du cou",
+  "enonce": "A propos de l'artère carotide commune:",
+  "options": {
+   "A": "Elle a 5 collaterales",
+   "B": "Elle n’a pas de collaterales",
+   "C": "Elle nait a gauche a la base du cou, de la bifurcation du TABC",
+   "D": "Elle nait a droite a la base du cou, de la bifurcation du TABC",
+   "E": "Elle a la meme origine a gauche et a droite"
+  },
+  "cle_pdf": [
+   "B",
+   "D"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-168",
+  "chapitre": "Les artères + veines de la tête et du cou",
+  "enonce": "A propos du glomus carotidien:",
+  "options": {
+   "A": "Il s’agit d’un organe noble",
+   "B": "Il est en avant du sinus carotidien",
+   "C": "Il agit dans la régulation thermique",
+   "D": "Il agit dans la régulation de la pression artérielle",
+   "E": "Il est en arrière du sinus maxillaire"
+  },
+  "cle_pdf": [
+   "A",
+   "D"
+  ],
+  "avis_relecteur": "A « organe noble » : terme vague, invérifiable. D : le glomus est un chémorécepteur ; la pression dépend surtout du sinus carotidien, mais un effet réflexe existe. Selon le cours."
+ },
+ {
+  "id": "U-169",
+  "chapitre": "Les artères + veines de la tête et du cou",
+  "enonce": "L’artere vertebrale:",
+  "options": {
+   "A": "Appartient au système carotidien",
+   "B": "Elle pénètre la boîte crânienne par le foramen magnum",
+   "C": "Elle vascularise le lobe temporal",
+   "D": "Elle vascularise le cervelet",
+   "E": "C’est une des collatérales cervicales de l’artere sous claviere"
+  },
+  "cle_pdf": [
+   "B",
+   "D",
+   "E"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-170",
+  "chapitre": "Les artères + veines de la tête et du cou",
+  "enonce": "A propos du système sous clavier:",
+  "options": {
+   "A": "Le tronc costo-cervical est à l'origine de deux artères",
+   "B": "Le tronc thyro-bicervico-scapulaire ne donne aucune artère",
+   "C": "L’artere cervicale ascendante provient de l’artere vertebrale",
+   "D": "Les artères intercostale suprême et cervicale profonde ont la même origine",
+   "E": "L'artère vertébrale n’entre pas dans la boîte crânienne"
+  },
+  "cle_pdf": [
+   "A",
+   "D"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-171",
+  "chapitre": "Les artères + veines de la tête et du cou",
+  "enonce": "A propos des veines de la tête et du cou:",
+  "options": {
+   "A": "Il existe 3 réseaux veineux: le superficiel, l'intermédiaire et le profond",
+   "B": "Toutes les veines décrites sont paires",
+   "C": "La veine jugulaire interne appartient au système veineux superficiel",
+   "D": "Les veines thyroïdiennes inférieures collectent le sang au niveau du pôle inférieur de la thyroïde",
+   "E": "La veine vertébrale appartient au système veineux profond"
+  },
+  "cle_pdf": [
+   "B",
+   "D",
+   "E"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-172",
+  "chapitre": "Les artères + veines de la tête et du cou",
+  "enonce": "La veine jugulaire externe:",
+  "options": {
+   "A": "A pour terminaison la veine vertébrale",
+   "B": "Nait de la glande sous maxillaire",
+   "C": "Elle s’anastomose avec la veine faciale par l’intermédiaire de la veine communicante intra-parotidienne",
+   "D": "Elle s’anastomose avec la veine faciale par l’intermédiaire de la veine communicante inter-parotidienne",
+   "E": "La veine occipitale est une de ses collatérales"
+  },
+  "cle_pdf": [
+   "C",
+   "D"
+  ],
+  "avis_relecteur": "D « inter-parotidienne » : probable doublon mal tapé de C (intra-parotidienne). E : le drainage de la veine occipitale superficielle dans la jugulaire externe est variable selon les auteurs."
+ },
+ {
+  "id": "U-173",
+  "chapitre": "Les artères + veines de la tête et du cou",
+  "enonce": "A propos des veines du cou et de la tête:",
+  "options": {
+   "A": "La veine faciale permet l’anastomose entre le réseau veineux profond et superficiel",
+   "B": "La veine jugulaire antérieure naît de la veine faciale",
+   "C": "Les veines jugulaires antérieures, externe et internes appartiennent toutes au système veineux profond",
+   "D": "La veine jugulaire externe s’unit avec la veine sous clavière, formant le tronc veineux brachio-céphalique",
+   "E": "La veine jugulaire interne s’unit avec la veine sous clavière, formant le tronc veineux brachio-céphalique"
+  },
+  "cle_pdf": [
+   "A",
+   "B",
+   "E"
+  ],
+  "avis_relecteur": "B : anatomie classique, la jugulaire antérieure naît de veines sus-hyoïdiennes (sous-mentales). Mais le cours affirme deux fois « de la veine faciale » (U-174)."
+ },
+ {
+  "id": "U-174",
+  "chapitre": "Les artères + veines de la tête et du cou",
+  "enonce": "La veine jugulaire antérieure:",
+  "options": {
+   "A": "Ne possède pas de collatérales",
+   "B": "Naitdelaveinefaciale",
+   "C": "S’anastomose Avec la veine faciale par l’intermédiaire de la veine communicante intra-parotidienne",
+   "D": "Possède la même terminaison que la veine jugulaire interne",
+   "E": "A pour collatérales les veines superficielles de la région cervicale antérieure"
+  },
+  "cle_pdf": [
+   "B",
+   "E"
+  ],
+  "avis_relecteur": "B : classiquement origine sus-hyoïdienne (veines sous-mentales), avec anastomoses faciales. Le cours dit « de la veine faciale » (aussi U-173). E vrai."
+ },
+ {
+  "id": "U-175",
+  "chapitre": "Les artères + veines de la tête et du cou",
+  "enonce": "A propos du système veineux profond:",
+  "options": {
+   "A": "La veine vertébrale n’en fait pas partie",
+   "B": "La Veine jugulaire interne constitue avec le système carotidien : l’axe vasculaire du cou",
+   "C": "Le tronc thyro-linguo facial et la veine thyroïdienne moyenne sont des collatérales de la veine jugulaire interne",
+   "D": "Les veines de ce système sont impaires",
+   "E": "Les veines thyroïdiennes inférieures collectent le sang au niveau du pôle inférieur de la thyroïde."
+  },
+  "cle_pdf": [
+   "B",
+   "C",
+   "E"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-176",
+  "chapitre": "Les lymphatiques de la tête et du cou",
+  "enonce": "Quel groupe lymphatique draine la lymphe latérale de l'hémiface?",
+  "options": {
+   "A": "Groupe occipital",
+   "B": "Groupe mastoïdien",
+   "C": "Groupe parotidien",
+   "D": "Groupe submandibulaire",
+   "E": "Groupe submental"
+  },
+  "cle_pdf": [
+   "C"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-177",
+  "chapitre": "Les lymphatiques de la tête et du cou",
+  "enonce": "Quel est le seul groupe lymphatique impair parmi ceux décrits?",
+  "options": {
+   "A": "Groupe occipital",
+   "B": "Groupe mastoïdien",
+   "C": "Groupe parotidien",
+   "D": "Groupe submandibulaire",
+   "E": "Groupe submental"
+  },
+  "cle_pdf": [
+   "E"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-178",
+  "chapitre": "Les lymphatiques de la tête et du cou",
+  "enonce": "Quelle chaîne lymphatique accompagne la veine jugulaire externe?",
+  "options": {
+   "A": "Jugulaire interne",
+   "B": "Jugulaire externe",
+   "C": "Jugulaire antérieure",
+   "D": "Jugulaire profonde",
+   "E": "Aucune des réponses n’est juste"
+  },
+  "cle_pdf": [
+   "B"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-179",
+  "chapitre": "Les lymphatiques de la tête et du cou",
+  "enonce": "Quelles voies lymphatiques aboutissent au tronc veineux brachio-céphalique?",
+  "options": {
+   "A": "Voie jugulaire interne",
+   "B": "Voie sus-claviculaire",
+   "C": "Voie récurrentielle",
+   "D": "Toutes les réponses sont justes",
+   "E": "Aucune des réponses n’est juste"
+  },
+  "cle_pdf": [
+   "D"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-180",
+  "chapitre": "Les lymphatiques de la tête et du cou",
+  "enonce": "Quelle est la fonction principale du réseau lymphatique de la tête et du cou?",
+  "options": {
+   "A": "Drainer l'ensemble des tissus du corps",
+   "B": "Participer à la respiration",
+   "C": "Assurer la circulation sanguine",
+   "D": "Drainer l'ensemble des tissus de la tête et du cou",
+   "E": "Aucune des réponses n’est juste"
+  },
+  "cle_pdf": [
+   "D"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-181",
+  "chapitre": "Les lymphatiques de la tête et du cou",
+  "enonce": "Quel groupe lymphatique est situé entre les deux ventres antérieurs des muscles digastriques?",
+  "options": {
+   "A": "Groupe occipital",
+   "B": "Groupe mastoïdien",
+   "C": "Groupe parotidien",
+   "D": "Groupe submandibulaire",
+   "E": "Groupe submental"
+  },
+  "cle_pdf": [
+   "E"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-182",
+  "chapitre": "Les lymphatiques de la tête et du cou",
+  "enonce": "Quelle voie lymphatique aboutit au tronc veineux brachio-céphalique, à droite?",
+  "options": {
+   "A": "Voie jugulaire interne",
+   "B": "Voie sus-claviculaire",
+   "C": "Voie récurrentielle",
+   "D": "Canal lymphatique droit",
+   "E": "Canal thoracique"
+  },
+  "cle_pdf": [
+   "D"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-183",
+  "chapitre": "Les lymphatiques de la tête et du cou",
+  "enonce": "Quelle chaîne lymphatique est située au-dessus de la clavicule et draine la lymphe spinale ainsi que le membre supérieur et le thorax?",
+  "options": {
+   "A": "Chaîne jugulaire interne",
+   "B": "Chaîne sus-claviculaire",
+   "C": "Chaîne jugulaire externe",
+   "D": "Chaîne jugulaire antérieure",
+   "E": "Chaîne spinale"
+  },
+  "cle_pdf": [
+   "B"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-184",
+  "chapitre": "Les lymphatiques de la tête et du cou",
+  "enonce": "Qu'est-ce que les lymphatiques du cou et de la tête constituent?",
+  "options": {
+   "A": "Une seule unité",
+   "B": "Trois unités distinctes",
+   "C": "Deux unités distinctes",
+   "D": "Plusieurs unités",
+   "E": "Quatre unités distinctes"
+  },
+  "cle_pdf": [
+   "A"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-185",
+  "chapitre": "Les lymphatiques de la tête et du cou",
+  "enonce": "Combien de groupes lymphatiques composent le cercle lymphatique péri-cervical?",
+  "options": {
+   "A": "4",
+   "B": "6",
+   "C": "8",
+   "D": "12",
+   "E": "10"
+  },
+  "cle_pdf": [
+   "B"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-186",
+  "chapitre": "Les lymphatiques de la tête et du cou",
+  "enonce": "Quelle région est drainée par le groupe occipital?",
+  "options": {
+   "A": "La région occipitale",
+   "B": "La région buccale",
+   "C": "La région sub-mandibulaire",
+   "D": "La région parotidienne",
+   "E": "La région temporale"
+  },
+  "cle_pdf": [
+   "A"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-187",
+  "chapitre": "Les lymphatiques de la tête et du cou",
+  "enonce": "Quelle région est drainée par le groupe mastoïdien?",
+  "options": {
+   "A": "La région sub-mandibulaire",
+   "B": "La région temporale et de l'oreille externe",
+   "C": "La région parotidienne",
+   "D": "La région buccale",
+   "E": "La région occipitale"
+  },
+  "cle_pdf": [
+   "B"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-188",
+  "chapitre": "Les lymphatiques de la tête et du cou",
+  "enonce": "Quelle région est drainée par le groupe parotidien?",
+  "options": {
+   "A": "La région occipitale",
+   "B": "La région buccale",
+   "C": "La région sub-mandibulaire",
+   "D": "La lymphe latérale de l'hémiface",
+   "E": "La région temporale et de l'oreille externe"
+  },
+  "cle_pdf": [
+   "D"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-189",
+  "chapitre": "Les lymphatiques de la tête et du cou",
+  "enonce": "Quelle région est drainée par le groupe buccal?",
+  "options": {
+   "A": "La région sub-mandibulaire",
+   "B": "Inconstant, disposé autour de l'artère faciale",
+   "C": "La lymphe latérale de l'hémiface",
+   "D": "La région temporale et de l'oreille externe",
+   "E": "La région occipitale"
+  },
+  "cle_pdf": [
+   "B"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-190",
+  "chapitre": "Les lymphatiques de la tête et du cou",
+  "enonce": "Quelle région est drainée par le groupe sub-mandibulaire?",
+  "options": {
+   "A": "La région temporale et de l'oreille externe",
+   "B": "La lymphe latérale de l'hémiface",
+   "C": "Inconstant, disposé autour de l'artère faciale",
+   "D": "Les paupières, le nez, les lèvres et la cavité orale",
+   "E": "La région occipitale"
+  },
+  "cle_pdf": [
+   "D"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-191",
+  "chapitre": "Les lymphatiques de la tête et du cou",
+  "enonce": "Quelle région est drainée par le groupe sub-mental?",
+  "options": {
+   "A": "La région occipitale",
+   "B": "La lèvre inférieure, le menton et la partie antérieure de la cavité orale",
+   "C": "Inconstant, disposé autour de l'artère faciale",
+   "D": "La lymphe latérale de l'hémiface",
+   "E": "La région temporale et de l'oreille externe"
+  },
+  "cle_pdf": [
+   "B"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-192",
+  "chapitre": "Les lymphatiques de la tête et du cou",
+  "enonce": "Quelles sont les deux chaînes lymphatiques du cou?",
+  "options": {
+   "A": "Les chaînes externes et les chaînes internes",
+   "B": "Les chaînes latérales et les chaînes centrales",
+   "C": "Les chaînes antérieures et les chaînes postérieures",
+   "D": "Les chaînes supérieures et les chaînes inférieures",
+   "E": "Les chaînes superficielles et les chaînes profondes"
+  },
+  "cle_pdf": [
+   "E"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-193",
+  "chapitre": "Les lymphatiques de la tête et du cou",
+  "enonce": "Quelle chaîne lymphatique accompagne la veine jugulaire externe?",
+  "options": {
+   "A": "La chaîne jugulaire interne",
+   "B": "La chaîne sus-claviculaire",
+   "C": "La chaîne jugulaire externe",
+   "D": "La chaîne spinale",
+   "E": "La chaîne jugulaire antérieure"
+  },
+  "cle_pdf": [
+   "C"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-194",
+  "chapitre": "Les lymphatiques de la tête et du cou",
+  "enonce": "Quelle voie lymphatique aboutit au tronc veineux brachio-céphalique, à droite?",
+  "options": {
+   "A": "Voie jugulaire interne",
+   "B": "Voie sus-claviculaire",
+   "C": "Voie récurrentielle",
+   "D": "Canal lymphatique droit",
+   "E": "Canal thoracique"
+  },
+  "cle_pdf": [
+   "D"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-195",
+  "chapitre": "Les lymphatiques de la tête et du cou",
+  "enonce": "Quelle voie lymphatique aboutit au tronc veineux brachio-céphalique, à gauche?",
+  "options": {
+   "A": "Voie jugulaire interne",
+   "B": "Voie sus-claviculaire",
+   "C": "Voie récurrentielle",
+   "D": "Canal lymphatique droit",
+   "E": "Canal thoracique"
+  },
+  "cle_pdf": [
+   "E"
+  ],
+  "avis_relecteur": null
+ }
+]

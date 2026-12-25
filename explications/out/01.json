@@ -1,0 +1,1699 @@
+{
+ "U-1": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "seule une partie est dans le rocher : le pavillon et le conduit cartilagineux sont en dehors de l'os."
+   },
+   "B": {
+    "v": true,
+    "t": "oreille externe, oreille moyenne et oreille interne."
+   },
+   "C": {
+    "v": false,
+    "t": "il n'y en a que 3 : externe, moyenne et interne."
+   },
+   "D": {
+    "v": true,
+    "t": "l'oreille interne contient la cochlée (audition) et l'appareil vestibulaire (équilibre)."
+   },
+   "E": {
+    "v": false,
+    "t": "les propositions B et D sont justes."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "entièrement",
+     "fix": "en partie"
+    }
+   ],
+   "B": [
+    {
+     "t": "3 parties"
+    }
+   ],
+   "C": [
+    {
+     "t": "4 parties",
+     "fix": "3 parties"
+    }
+   ],
+   "D": [
+    {
+     "t": "l’audition et de l’équilibre"
+    }
+   ]
+  },
+  "retenir": "L'oreille a 3 parties et 2 fonctions : audition et équilibre.",
+  "nota": "L'oreille externe capte le son, l'oreille moyenne le transmet, l'oreille interne le transforme en influx nerveux et participe à l'équilibre. Les parties profondes sont logées dans le rocher de l'os temporal, tandis que le pavillon reste en dehors.",
+  "doute": null
+ },
+ "U-3": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "ses deux faces sont latérale et médiale, et non antérieure et postérieure."
+   },
+   "B": {
+    "v": false,
+    "t": "le squelette de l'auricule est un cartilage élastique (fibrocartilage élastique), pas hyalin."
+   },
+   "C": {
+    "v": false,
+    "t": "il est fixé au crâne par la partie moyenne de son tiers antérieur."
+   },
+   "D": {
+    "v": false,
+    "t": "il est situé en arrière de l'articulation temporo-mandibulaire."
+   },
+   "E": {
+    "v": true,
+    "t": "aucune des propositions A à D n'est exacte."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "anterieur et posterieur",
+     "fix": "latérale et médiale"
+    }
+   ],
+   "B": [
+    {
+     "t": "hyalin",
+     "fix": "élastique"
+    }
+   ],
+   "C": [
+    {
+     "t": "1⁄3 post",
+     "fix": "1⁄3 antérieur"
+    }
+   ],
+   "D": [
+    {
+     "t": "en avant",
+     "fix": "en arrière"
+    }
+   ]
+  },
+  "retenir": "Auricule : faces latérale et médiale, cartilage élastique, en arrière de l'ATM, fixé par son tiers antérieur.",
+  "nota": "L'auricule est une lame de cartilage élastique recouverte de peau, placée sur le côté de la tête, en arrière de l'articulation temporo-mandibulaire et en avant de la mastoïde. Sa partie antérieure se continue avec le conduit auditif externe, ce qui le fixe au crâne, le reste du pavillon étant libre.",
+  "doute": null
+ },
+ "U-4": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "la peau recouvre toutes ses faces, y compris le lobule."
+   },
+   "B": {
+    "v": false,
+    "t": "ses deux ligaments sont antérieur et postérieur, et non médial et latéral."
+   },
+   "C": {
+    "v": false,
+    "t": "la face latérale porte quatre saillies : hélix, anthélix, tragus et antitragus."
+   },
+   "D": {
+    "v": true,
+    "t": "les deux branches de l'anthélix limitent la fosse triangulaire."
+   },
+   "E": {
+    "v": true,
+    "t": "la face médiale comprend une zone adhérente au crâne et une zone libre."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "entièrement recouvert de peau"
+    }
+   ],
+   "B": [
+    {
+     "t": "médial et latéraL",
+     "fix": "antérieur et postérieur"
+    }
+   ],
+   "C": [
+    {
+     "t": "deux saillies",
+     "fix": "quatre saillies"
+    }
+   ],
+   "D": [
+    {
+     "t": "délimite la fosse triangulaire"
+    }
+   ],
+   "E": [
+    {
+     "t": "2 zones"
+    }
+   ]
+  },
+  "retenir": "Face latérale : 4 saillies ; face médiale : 2 zones ; ligaments antérieur et postérieur.",
+  "nota": "Le pavillon est entièrement revêtu de peau et amarré au crâne par des ligaments antérieur et postérieur. Sa face latérale est faite de reliefs et de dépressions autour de la conque, avec la fosse triangulaire entre les branches de l'anthélix. Sa face médiale est partagée en une zone adhérente et une zone libre.",
+  "doute": null
+ },
+ "U-5": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "le fibrocartilage de l'auricule est entièrement recouvert de peau."
+   },
+   "B": {
+    "v": true,
+    "t": "les ligaments auriculaires antérieur et postérieur."
+   },
+   "C": {
+    "v": false,
+    "t": "il possède 3 muscles peauciers : antérieur, supérieur et postérieur."
+   },
+   "D": {
+    "v": false,
+    "t": "selon le cours, il n'y a que 2 ligaments : antérieur et postérieur."
+   },
+   "E": {
+    "v": true,
+    "t": "les muscles auriculaires antérieur, supérieur et postérieur."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "partiellement",
+     "fix": "entièrement"
+    }
+   ],
+   "B": [
+    {
+     "t": "2 ligaments"
+    }
+   ],
+   "C": [
+    {
+     "t": "2muscles",
+     "fix": "3 muscles"
+    }
+   ],
+   "D": [
+    {
+     "t": "3 ligaments",
+     "fix": "2 ligaments"
+    }
+   ],
+   "E": [
+    {
+     "t": "3 muscles peauciers"
+    }
+   ]
+  },
+  "retenir": "Auricule : 2 ligaments et 3 muscles peauciers.",
+  "nota": "Le fibrocartilage de l'auricule, revêtu de peau, est maintenu par deux ligaments, antérieur et postérieur. Trois petits muscles peauciers, antérieur, supérieur et postérieur, le relient aux régions voisines ; chez l'homme leur action est très faible.",
+  "doute": null
+ },
+ "U-6": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "hélix, anthélix, tragus et antitragus."
+   },
+   "B": {
+    "v": false,
+    "t": "selon le cours, la face médiale se décrit par 2 zones, adhérente et libre, et non par 3 saillies."
+   },
+   "C": {
+    "v": false,
+    "t": "la face médiale présente 2 zones : une adhérente et une libre."
+   },
+   "D": {
+    "v": false,
+    "t": "les 2 zones appartiennent à la face médiale ; la face latérale se décrit par ses saillies et dépressions."
+   },
+   "E": {
+    "v": false,
+    "t": "la proposition A est juste."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "4 saillies"
+    },
+    {
+     "t": "face lateral"
+    }
+   ],
+   "C": [
+    {
+     "t": "3 zones",
+     "fix": "2 zones"
+    }
+   ],
+   "D": [
+    {
+     "t": "face lateral",
+     "fix": "face medial"
+    }
+   ]
+  },
+  "retenir": "Latérale : 4 saillies ; médiale : 2 zones (adhérente et libre).",
+  "nota": "La face latérale du pavillon porte l'hélix, l'anthélix, le tragus et l'antitragus, disposés autour de la conque. La face médiale regarde le crâne : sa partie antérieure y adhère, sa partie postérieure est libre et séparée de la tête par le sillon rétro-auriculaire.",
+  "doute": null
+ },
+ "U-7": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "les 4 saillies (hélix, anthélix, tragus, antitragus) sont sur la face latérale."
+   },
+   "B": {
+    "v": false,
+    "t": "le lobule est dépourvu de cartilage : la lame élastique n'occupe pas tout le pavillon."
+   },
+   "C": {
+    "v": true,
+    "t": "la zone adhérente s'attache au crâne, la zone libre en est séparée."
+   },
+   "D": {
+    "v": false,
+    "t": "l'auricule est recouvert uniquement de peau, sans muqueuse."
+   },
+   "E": {
+    "v": false,
+    "t": "le tragus est une saillie ; la fosse triangulaire se situe en haut, entre les deux branches de l'anthélix."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "face médial",
+     "fix": "face latérale"
+    }
+   ],
+   "B": [
+    {
+     "t": "Tout le pavillon",
+     "fix": "Le pavillon, sauf le lobule,"
+    }
+   ],
+   "C": [
+    {
+     "t": "une adhérente et une libre"
+    }
+   ],
+   "D": [
+    {
+     "t": "de peau et de muqueuse",
+     "fix": "de peau uniquement"
+    }
+   ],
+   "E": [
+    {
+     "t": "Dans le tragus",
+     "fix": "Entre les branches de l’anthélix"
+    },
+    {
+     "t": "un peu plus sur le centre",
+     "fix": "à la partie supérieure"
+    }
+   ]
+  },
+  "retenir": "Le lobule n'a pas de cartilage ; la face médiale a une zone adhérente et une zone libre.",
+  "nota": "L'auricule est un repli cutané soutenu par un cartilage élastique, sauf au niveau du lobule. Le tragus est une saillie placée devant la conque, alors que la fosse triangulaire est une dépression située plus haut, entre les branches de l'anthélix.",
+  "doute": null
+ },
+ "U-8": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "le prolongement de la peau de l'auricule le revêt entièrement, et non partiellement."
+   },
+   "B": {
+    "v": true,
+    "t": "la peau, mince et adhérente, tapisse tout le conduit."
+   },
+   "C": {
+    "v": true,
+    "t": "la peau du conduit porte des poils, surtout dans sa partie latérale."
+   },
+   "D": {
+    "v": false,
+    "t": "il mesure environ 2,5 cm, et non 5 cm."
+   },
+   "E": {
+    "v": true,
+    "t": "selon le cours, ses annexes cutanées sont les poils et les glandes sébacées et cérumineuses."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "partiellement",
+     "fix": "entièrement"
+    }
+   ],
+   "B": [
+    {
+     "t": "entièrement"
+    },
+    {
+     "t": "très mince et adhérente"
+    }
+   ],
+   "C": [
+    {
+     "t": "des poils"
+    }
+   ],
+   "D": [
+    {
+     "t": "5cm",
+     "fix": "2,5 cm"
+    }
+   ],
+   "E": [
+    {
+     "t": "des poils"
+    },
+    {
+     "t": "glandes sébacées cérumineuses"
+    }
+   ]
+  },
+  "retenir": "CAE : environ 2,5 cm, entièrement tapissé d'une peau fine avec poils et glandes sébacées et cérumineuses.",
+  "nota": "Le conduit auditif externe va de la conque au tympan. Sa peau prolonge celle du pavillon, adhère au squelette cartilagineux puis osseux et contient dans sa partie latérale les poils et glandes dont les sécrétions forment le cérumen protecteur.",
+  "doute": "Poils et glandes sébacées et cérumineuses sont les annexes citées par le cours, mais « uniquement » (E) pris à la lettre est excessif : la réponse dépend de ce mot."
+ },
+ "U-9": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "son trajet sinueux dessine un S italique."
+   },
+   "B": {
+    "v": true,
+    "t": "le tiers latéral du conduit a une charpente fibro-cartilagineuse."
+   },
+   "C": {
+    "v": false,
+    "t": "la charpente fibro-cartilagineuse n'occupe que le tiers latéral."
+   },
+   "D": {
+    "v": false,
+    "t": "la charpente osseuse occupe les deux tiers médiaux."
+   },
+   "E": {
+    "v": true,
+    "t": "les deux tiers médiaux sont osseux, creusés dans l'os temporal."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "S iliaque"
+    }
+   ],
+   "B": [
+    {
+     "t": "Fibro-cartilagineuse"
+    },
+    {
+     "t": "1/3 latéral"
+    }
+   ],
+   "C": [
+    {
+     "t": "2/3 Latéral",
+     "fix": "1/3 latéral"
+    }
+   ],
+   "D": [
+    {
+     "t": "1/3 Médial",
+     "fix": "2/3 médiaux"
+    }
+   ],
+   "E": [
+    {
+     "t": "charpente osseuse"
+    },
+    {
+     "t": "2/3 Medial"
+    }
+   ]
+  },
+  "retenir": "CAE en S : 1/3 latéral fibro-cartilagineux, 2/3 médiaux osseux.",
+  "nota": "Le conduit auditif externe est sinueux, en S. Son tiers latéral, fibro-cartilagineux et mobile, prolonge le cartilage du pavillon, ce qui permet de le redresser par traction à l'otoscopie ; ses deux tiers médiaux sont osseux et rigides.",
+  "doute": null
+ },
+ "U-11": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "caisse du tympan, trompe auditive et cavités mastoïdiennes."
+   },
+   "B": {
+    "v": false,
+    "t": "elle en comprend 3 : caisse du tympan, trompe auditive et cavités mastoïdiennes."
+   },
+   "C": {
+    "v": true,
+    "t": "le marteau, l'enclume et l'étrier sont dans la caisse du tympan."
+   },
+   "D": {
+    "v": false,
+    "t": "le pavillon appartient à l'oreille externe."
+   },
+   "E": {
+    "v": true,
+    "t": "la trompe auditive relie la caisse du tympan au rhino-pharynx."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "3 parties"
+    }
+   ],
+   "B": [
+    {
+     "t": "2 parties",
+     "fix": "3 parties"
+    }
+   ],
+   "C": [
+    {
+     "t": "Les osselets"
+    }
+   ],
+   "D": [
+    {
+     "t": "en fait partie",
+     "fix": "fait partie de l’oreille externe"
+    }
+   ],
+   "E": [
+    {
+     "t": "La trompe d’Eustache"
+    }
+   ]
+  },
+  "retenir": "Oreille moyenne : caisse du tympan, trompe auditive, cavités mastoïdiennes.",
+  "nota": "L'oreille moyenne est un ensemble de cavités aériennes creusées dans l'os temporal. La caisse du tympan, qui loge les trois osselets, communique en avant avec le rhino-pharynx par la trompe auditive et en arrière avec les cavités mastoïdiennes.",
+  "doute": null
+ },
+ "U-12": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "la caisse du tympan n'est pas vide : elle est remplie d'air."
+   },
+   "B": {
+    "v": true,
+    "t": "c'est une cavité aérienne tapissée de muqueuse, ventilée par la trompe auditive."
+   },
+   "C": {
+    "v": true,
+    "t": "la cavité tympanique se divise en épitympan, mésotympan et hypotympan."
+   },
+   "D": {
+    "v": false,
+    "t": "la caisse du tympan possède 6 parois, et non 3."
+   },
+   "E": {
+    "v": false,
+    "t": "les propositions B et C sont justes."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "vide d’air",
+     "fix": "remplie d’air"
+    }
+   ],
+   "B": [
+    {
+     "t": "muqueuse"
+    },
+    {
+     "t": "remplie d’air"
+    }
+   ],
+   "C": [
+    {
+     "t": "3 parties"
+    }
+   ],
+   "D": [
+    {
+     "t": "3 parois",
+     "fix": "6 parois"
+    }
+   ]
+  },
+  "retenir": "La caisse du tympan : cavité aérienne à muqueuse, 3 étages et 6 parois.",
+  "nota": "La cavité tympanique est une petite cavité du temporal, remplie d'air et tapissée de muqueuse. On la divise de haut en bas en épitympan, mésotympan et hypotympan, et on lui décrit six parois : latérale, médiale, supérieure, inférieure, antérieure et postérieure.",
+  "doute": null
+ },
+ "U-13": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "le tympan, élément principal de cette paroi, est translucide et mesure environ 10 mm."
+   },
+   "B": {
+    "v": false,
+    "t": "la partie inférieure, la plus vaste, est la pars tensa ; la pars flaccida est supérieure."
+   },
+   "C": {
+    "v": true,
+    "t": "la pars tensa forme la grande partie inférieure du tympan."
+   },
+   "D": {
+    "v": true,
+    "t": "la pars flaccida est la petite partie située au-dessus des plis malléaires."
+   },
+   "E": {
+    "v": false,
+    "t": "la partie supérieure, étroite, est la pars flaccida et non la pars tensa."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "membrane translucide"
+    },
+    {
+     "t": "10 mm"
+    }
+   ],
+   "B": [
+    {
+     "t": "PARS FLACCIDA",
+     "fix": "PARS TENSA"
+    }
+   ],
+   "C": [
+    {
+     "t": "inférieure et vaste"
+    },
+    {
+     "t": "PARS TENSA"
+    }
+   ],
+   "D": [
+    {
+     "t": "supérieure et étroite"
+    },
+    {
+     "t": "PARS FLACCIDA"
+    }
+   ],
+   "E": [
+    {
+     "t": "PARS TENSA",
+     "fix": "PARS FLACCIDA"
+    }
+   ]
+  },
+  "retenir": "Pars tensa en bas et vaste ; pars flaccida en haut et étroite.",
+  "nota": "La paroi latérale de la caisse est essentiellement le tympan, membrane translucide d'environ 10 mm. Les plis malléaires séparent la petite pars flaccida, en haut, de la grande pars tensa, en bas, plus rigide et qui vibre avec les sons.",
+  "doute": null
+ },
+ "U-14": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "le tympan sépare le conduit auditif externe de la caisse du tympan."
+   },
+   "B": {
+    "v": false,
+    "t": "il sépare l'oreille externe de l'oreille moyenne ; l'oreille interne est au-delà de la paroi médiale de la caisse."
+   },
+   "C": {
+    "v": true,
+    "t": "la face latérale est concave, avec au centre l'ombilic répondant à l'extrémité du manche du marteau."
+   },
+   "D": {
+    "v": false,
+    "t": "la face médiale est bombée vers la caisse ; l'ombilic est la dépression de la face latérale."
+   },
+   "E": {
+    "v": true,
+    "t": "1 cm correspond au diamètre d'environ 10 mm du tympan."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "oreille externe et moyenne"
+    }
+   ],
+   "B": [
+    {
+     "t": "moyenne et interne",
+     "fix": "externe et moyenne"
+    }
+   ],
+   "C": [
+    {
+     "t": "face lateral"
+    },
+    {
+     "t": "ombilic"
+    }
+   ],
+   "D": [
+    {
+     "t": "face médial",
+     "fix": "face latérale"
+    }
+   ],
+   "E": [
+    {
+     "t": "membrane translucide"
+    },
+    {
+     "t": "1 cm de diametre"
+    }
+   ]
+  },
+  "retenir": "Tympan : frontière externe-moyenne, 1 cm, ombilic sur la face latérale.",
+  "nota": "Le tympan est une membrane translucide d'environ 1 cm, tendue entre le conduit auditif externe et la caisse. Le manche du marteau, solidaire de sa face médiale, la tire vers l'intérieur : sa face latérale est donc concave, déprimée à l'ombilic.",
+  "doute": null
+ },
+ "U-15": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "c'est la paroi labyrinthique, qui sépare la caisse de l'oreille interne."
+   },
+   "B": {
+    "v": false,
+    "t": "le promontoire est une saillie de la partie moyenne de la paroi, et non postérieure."
+   },
+   "C": {
+    "v": true,
+    "t": "la fenêtre ovale (vestibulaire) est située au-dessus et en arrière du promontoire."
+   },
+   "D": {
+    "v": true,
+    "t": "la fenêtre ronde (cochléaire) est située au-dessous et en arrière du promontoire."
+   },
+   "E": {
+    "v": false,
+    "t": "la proposition B est fausse."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "l’oreille interne"
+    }
+   ],
+   "B": [
+    {
+     "t": "posterieur",
+     "fix": "centrale"
+    }
+   ],
+   "C": [
+    {
+     "t": "Au-dessus et en arrière"
+    },
+    {
+     "t": "fenêtre ovale"
+    }
+   ],
+   "D": [
+    {
+     "t": "Au-dessous et en arrière"
+    },
+    {
+     "t": "fenêtre Ronde"
+    }
+   ]
+  },
+  "retenir": "Autour du promontoire : fenêtre ovale en haut et en arrière, ronde en bas et en arrière.",
+  "nota": "La paroi médiale de la caisse répond à l'oreille interne. Son relief central, le promontoire, est soulevé par le premier tour de la cochlée ; en arrière de lui s'ouvrent en haut la fenêtre ovale, obturée par la base de l'étrier, et en bas la fenêtre ronde.",
+  "doute": null
+ },
+ "U-16": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "ce sont les trois étages de la caisse, de haut en bas."
+   },
+   "B": {
+    "v": false,
+    "t": "la paroi inférieure répond au golfe de la veine jugulaire interne ; la carotide répond à la paroi antérieure."
+   },
+   "C": {
+    "v": true,
+    "t": "la paroi antérieure, en rapport avec la carotide interne, est dite carotidienne."
+   },
+   "D": {
+    "v": false,
+    "t": "elle comporte 6 parois."
+   },
+   "E": {
+    "v": false,
+    "t": "les propositions A et C sont justes."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "l’épitympan, du mesotympan et de l’hypotympan"
+    }
+   ],
+   "B": [
+    {
+     "t": "à l’artère carotide interne",
+     "fix": "au golfe de la jugulaire interne"
+    }
+   ],
+   "C": [
+    {
+     "t": "carotidienne"
+    }
+   ],
+   "D": [
+    {
+     "t": "5 parois",
+     "fix": "6 parois"
+    }
+   ]
+  },
+  "retenir": "Paroi antérieure carotidienne, paroi inférieure jugulaire.",
+  "nota": "La caisse du tympan a trois étages et six parois, nommées d'après leurs rapports. En avant passe l'artère carotide interne et s'ouvre la trompe auditive ; en bas se trouve le golfe de la jugulaire, d'où les noms de parois carotidienne et jugulaire.",
+  "doute": null
+ },
+ "U-17": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "la caisse est remplie d'air ; la lymphe (périlymphe et endolymphe) se trouve dans l'oreille interne."
+   },
+   "B": {
+    "v": true,
+    "t": "le marteau, l'enclume et l'étrier."
+   },
+   "C": {
+    "v": false,
+    "t": "« uniquement » est faux : elle contient aussi les osselets et des nerfs, comme la corde du tympan."
+   },
+   "D": {
+    "v": true,
+    "t": "selon le cours, la trompe auditive, qui s'ouvre dans la caisse par sa paroi antérieure, est rattachée à son contenu."
+   },
+   "E": {
+    "v": false,
+    "t": "les propositions B et D sont justes."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "de lymphe",
+     "fix": "d’air"
+    }
+   ],
+   "B": [
+    {
+     "t": "3 osselets"
+    }
+   ],
+   "C": [
+    {
+     "t": "uniquement",
+     "fix": "et les osselets"
+    }
+   ],
+   "D": [
+    {
+     "t": "la trompe d’Eustache"
+    }
+   ]
+  },
+  "retenir": "La caisse contient de l'air, 3 osselets avec leurs articulations, muscles et ligaments.",
+  "nota": "La caisse du tympan est une cavité aérienne traversée par la chaîne des osselets, qui transmet les vibrations du tympan à la fenêtre ovale. Les muscles tenseur du tympan et stapédien modulent cette chaîne, et la trompe auditive équilibre la pression de l'air.",
+  "doute": "Anatomiquement, la trompe auditive s'ouvre dans la caisse sans en être un contenu ; son inclusion (D) semble être une convention du cours, reprise dans la question U-18."
+ },
+ "U-18": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "le stapédien amortit les mouvements de l'étrier et s'oppose à l'action du tenseur du tympan."
+   },
+   "B": {
+    "v": true,
+    "t": "son tiers postéro-latéral est osseux, ses deux tiers antéro-médiaux cartilagineux."
+   },
+   "C": {
+    "v": false,
+    "t": "les proportions sont inversées : 1/3 osseux et 2/3 cartilagineux."
+   },
+   "D": {
+    "v": true,
+    "t": "les cavités de l'oreille moyenne sont aériennes et revêtues d'une muqueuse continue."
+   },
+   "E": {
+    "v": true,
+    "t": "ces cavités aériennes de la mastoïde communiquent avec la caisse par l'antre mastoïdien."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "antagoniste"
+    }
+   ],
+   "B": [
+    {
+     "t": "1/3 osseux et 2/3 cartilagineux"
+    }
+   ],
+   "C": [
+    {
+     "t": "2/3 osseux et 1/3 cartilagineux",
+     "fix": "1/3 osseux et 2/3 cartilagineux"
+    }
+   ],
+   "D": [
+    {
+     "t": "muqueuse"
+    },
+    {
+     "t": "remplie d'air"
+    }
+   ],
+   "E": [
+    {
+     "t": "mastoïde de l’os temporal"
+    }
+   ]
+  },
+  "retenir": "Trompe auditive : 1/3 osseux, 2/3 cartilagineux.",
+  "nota": "La chaîne des osselets est réglée par deux muscles antagonistes, tenseur du tympan et stapédien. La caisse communique avec le rhino-pharynx par la trompe auditive, osseuse puis cartilagineuse, et avec les cellules mastoïdiennes en arrière ; une même muqueuse tapisse ces cavités pleines d'air.",
+  "doute": null
+ },
+ "U-19": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "le tympan secondaire est la membrane qui obture la fenêtre ronde."
+   },
+   "B": {
+    "v": true,
+    "t": "la deuxième portion du nerf facial, dans son canal, passe au-dessus de la fenêtre ovale."
+   },
+   "C": {
+    "v": false,
+    "t": "sa saillie principale, le promontoire, est dans sa partie moyenne et non postérieure."
+   },
+   "D": {
+    "v": false,
+    "t": "c'est la paroi médiale, donc interne, de la caisse."
+   },
+   "E": {
+    "v": false,
+    "t": "les propositions A et B sont justes."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "tympan secondaire"
+    }
+   ],
+   "B": [
+    {
+     "t": "surmontée par le canal faciale"
+    }
+   ],
+   "C": [
+    {
+     "t": "posterieur",
+     "fix": "centrale, le promontoire"
+    }
+   ],
+   "D": [
+    {
+     "t": "externe",
+     "fix": "interne"
+    }
+   ]
+  },
+  "retenir": "Fenêtre ronde : tympan secondaire ; fenêtre ovale : surmontée par le canal facial.",
+  "nota": "La paroi médiale ou labyrinthique montre au centre le promontoire. En arrière de lui se trouvent la fenêtre ovale, où s'applique l'étrier, et la fenêtre ronde, fermée par le tympan secondaire. Le canal du nerf facial longe le dessus de la fenêtre ovale.",
+  "doute": null
+ },
+ "U-20": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "la pars flaccida est le petit segment supérieur."
+   },
+   "B": {
+    "v": true,
+    "t": "la pars tensa est le grand segment inférieur."
+   },
+   "C": {
+    "v": false,
+    "t": "la couche fibreuse est présente dans la pars tensa ; selon le cours, elle manque dans la pars flaccida."
+   },
+   "D": {
+    "v": false,
+    "t": "selon le cours, la pars flaccida n'a que 2 couches, cutanée et muqueuse, sans couche fibreuse."
+   },
+   "E": {
+    "v": false,
+    "t": "les propositions C et D sont fausses."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "supérieur"
+    },
+    {
+     "t": "Pars Flaccida"
+    }
+   ],
+   "B": [
+    {
+     "t": "inférieur"
+    },
+    {
+     "t": "Pars Tensa"
+    }
+   ],
+   "C": [
+    {
+     "t": "Pars Tensa",
+     "fix": "Pars Flaccida"
+    }
+   ],
+   "D": [
+    {
+     "t": "3 couches : Cutané, muqueuse et fibreuse",
+     "fix": "2 couches : cutanée et muqueuse"
+    }
+   ]
+  },
+  "retenir": "Pars tensa : 3 couches ; pars flaccida : 2 couches, sans couche fibreuse.",
+  "nota": "Le tympan associe en dehors une couche cutanée, en dedans une couche muqueuse, et entre les deux une couche fibreuse. Cette couche fibreuse donne sa tension à la pars tensa, en bas ; son absence explique la souplesse de la pars flaccida, en haut.",
+  "doute": null
+ },
+ "U-22": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "le tragus est une saillie de la face latérale du pavillon."
+   },
+   "B": {
+    "v": true,
+    "t": "il est situé au-dessus et en avant du lobule."
+   },
+   "C": {
+    "v": false,
+    "t": "il est au-dessus du lobule ; « à gauche » n'est pas un repère anatomique valable pour les deux oreilles."
+   },
+   "D": {
+    "v": false,
+    "t": "il est situé en avant de l'antitragus, dont le sépare l'incisure intertragique."
+   },
+   "E": {
+    "v": false,
+    "t": "la gouttière scaphoïde est limitée par l'hélix et l'anthélix ; le tragus borde la conque en avant."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "face latérale"
+    }
+   ],
+   "B": [
+    {
+     "t": "au-dessus du lobule"
+    }
+   ],
+   "C": [
+    {
+     "t": "à gauche du lobule",
+     "fix": "au-dessus du lobule"
+    }
+   ],
+   "D": [
+    {
+     "t": "médialement par rapport à",
+     "fix": "en avant de"
+    }
+   ],
+   "E": [
+    {
+     "t": "la gouttière scaphoïde",
+     "fix": "la conque en avant"
+    }
+   ]
+  },
+  "retenir": "Tragus : face latérale, au-dessus du lobule, en avant de l'antitragus.",
+  "nota": "Le tragus est une petite saillie placée en avant de la conque, qu'il recouvre en partie à l'entrée du conduit auditif externe. L'antitragus lui fait face en arrière, et la gouttière scaphoïde, plus haut, sépare l'hélix de l'anthélix.",
+  "doute": null
+ },
+ "U-23": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "le pavillon reçoit les ondes sonores."
+   },
+   "B": {
+    "v": true,
+    "t": "le pavillon capte le son et l'oriente vers le conduit auditif externe."
+   },
+   "C": {
+    "v": false,
+    "t": "selon le cours, transmettre les vibrations revient à l'oreille moyenne ; l'oreille externe capte et reçoit le son."
+   },
+   "D": {
+    "v": false,
+    "t": "l'équilibre est assuré par l'appareil vestibulaire de l'oreille interne."
+   },
+   "E": {
+    "v": true,
+    "t": "les poils et le cérumen du conduit auditif externe forment une barrière protectrice."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "recevoir le son"
+    }
+   ],
+   "B": [
+    {
+     "t": "capter le son"
+    }
+   ],
+   "C": [
+    {
+     "t": "Transmettre les vibrations"
+    }
+   ],
+   "D": [
+    {
+     "t": "l'équilibre",
+     "fix": "la réception du son"
+    }
+   ],
+   "E": [
+    {
+     "t": "protéger contre les infections"
+    }
+   ]
+  },
+  "retenir": "Selon le cours, l'oreille externe capte, reçoit et protège.",
+  "nota": "Le pavillon recueille les ondes sonores et les dirige dans le conduit auditif externe jusqu'au tympan. Poils et cérumen protègent ce conduit. La transmission par les osselets relève de l'oreille moyenne, l'audition proprement dite et l'équilibre de l'oreille interne.",
+  "doute": "L'oreille externe conduit les ondes sonores au tympan, donc C est défendable ; le cours semble réserver « transmettre » à l'oreille moyenne (U-31)."
+ },
+ "U-24": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "le pavillon recueille les ondes sonores."
+   },
+   "B": {
+    "v": true,
+    "t": "les ligaments auriculaires antérieur et postérieur le fixent au crâne."
+   },
+   "C": {
+    "v": false,
+    "t": "les deux ligaments sont antérieur et postérieur, et non latéral et médial."
+   },
+   "D": {
+    "v": true,
+    "t": "son squelette est un fibrocartilage élastique."
+   },
+   "E": {
+    "v": false,
+    "t": "les trois muscles sont antérieur, supérieur et postérieur ; il n'y a pas de muscle inférieur."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "recevoir et capter le son"
+    }
+   ],
+   "B": [
+    {
+     "t": "antérieur et postérieur"
+    }
+   ],
+   "C": [
+    {
+     "t": "latéral et médial",
+     "fix": "antérieur et postérieur"
+    }
+   ],
+   "D": [
+    {
+     "t": "un fibrocartilage"
+    }
+   ],
+   "E": [
+    {
+     "t": "inférieur",
+     "fix": "supérieur"
+    }
+   ]
+  },
+  "retenir": "Ligaments antérieur et postérieur ; muscles antérieur, supérieur et postérieur.",
+  "nota": "Le pavillon est un fibrocartilage recouvert de peau, façonné pour capter le son. Il est arrimé au crâne par deux ligaments, antérieur et postérieur, et par trois muscles peauciers, antérieur, supérieur et postérieur, sans élément inférieur.",
+  "doute": null
+ },
+ "U-25": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "il n'existe pas d'articulation temporo-zygomatique ; le pavillon tient par ses ligaments, ses muscles et sa continuité avec le conduit."
+   },
+   "B": {
+    "v": true,
+    "t": "une face latérale et une face médiale."
+   },
+   "C": {
+    "v": false,
+    "t": "il y a 2 ligaments mais 3 muscles peauciers, pas 4."
+   },
+   "D": {
+    "v": true,
+    "t": "la peau recouvre toutes ses faces."
+   },
+   "E": {
+    "v": true,
+    "t": "le pavillon forme avec la paroi du crâne un angle d'environ 30°."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "l'articulation temporo-zygomatique",
+     "fix": "ligaments et muscles auriculaires"
+    }
+   ],
+   "B": [
+    {
+     "t": "2 faces"
+    }
+   ],
+   "C": [
+    {
+     "t": "4 muscles",
+     "fix": "3 muscles"
+    }
+   ],
+   "D": [
+    {
+     "t": "entièrement recouvert de peau"
+    }
+   ],
+   "E": [
+    {
+     "t": "angle de 30°"
+    }
+   ]
+  },
+  "retenir": "Pavillon : 2 faces, 2 ligaments, 3 muscles, angle de 30° avec le crâne.",
+  "nota": "Le pavillon a une face latérale et une face médiale, toutes deux revêtues de peau, et s'écarte du crâne d'environ 30°. Sa fixation est assurée sans aucune articulation, par deux ligaments, trois muscles peauciers et la continuité de son cartilage avec le conduit.",
+  "doute": null
+ },
+ "U-26": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "elle comprend 2 parties : le pavillon et le conduit auditif externe."
+   },
+   "B": {
+    "v": false,
+    "t": "elle comprend aussi le conduit auditif externe."
+   },
+   "C": {
+    "v": true,
+    "t": "auricule (pavillon) et conduit auditif externe sont ses deux constituants."
+   },
+   "D": {
+    "v": false,
+    "t": "la trompe auditive appartient à l'oreille moyenne."
+   },
+   "E": {
+    "v": true,
+    "t": "la peau revêt le pavillon et tout le conduit auditif externe."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "3 parties",
+     "fix": "2 parties"
+    }
+   ],
+   "B": [
+    {
+     "t": "uniquement le pavillon",
+     "fix": "le pavillon et le conduit"
+    }
+   ],
+   "C": [
+    {
+     "t": "l'auricule et le canal auditif externe"
+    }
+   ],
+   "D": [
+    {
+     "t": "la trompe auditive",
+     "fix": "le conduit auditif externe"
+    }
+   ],
+   "E": [
+    {
+     "t": "recouverte de peau"
+    }
+   ]
+  },
+  "retenir": "Oreille externe = pavillon + conduit auditif externe.",
+  "nota": "L'oreille externe réunit le pavillon, qui capte le son, et le conduit auditif externe, qui le mène au tympan. L'ensemble est revêtu de peau. La trompe auditive, elle, part de la caisse du tympan et appartient à l'oreille moyenne.",
+  "doute": null
+ },
+ "U-27": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "une grande partie de l'oreille est logée dans l'os temporal."
+   },
+   "B": {
+    "v": false,
+    "t": "elle comprend trois parties : externe, moyenne et interne."
+   },
+   "C": {
+    "v": false,
+    "t": "elle a aussi une fonction d'équilibre."
+   },
+   "D": {
+    "v": true,
+    "t": "audition et équilibre sont ses deux fonctions."
+   },
+   "E": {
+    "v": true,
+    "t": "c'est l'organe sensoriel de l'audition et de l'équilibre."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "N’est vraiment pas située",
+     "fix": "Est en partie située"
+    }
+   ],
+   "B": [
+    {
+     "t": "deux parties",
+     "fix": "trois parties"
+    },
+    {
+     "t": "et l’oreille interne",
+     "fix": ", moyenne et interne"
+    }
+   ],
+   "C": [
+    {
+     "t": "seulement fonction : l’audition",
+     "fix": "deux fonctions : audition et équilibre"
+    }
+   ],
+   "D": [
+    {
+     "t": "l’équilibre et à l’audition"
+    }
+   ],
+   "E": [
+    {
+     "t": "organe de sens"
+    }
+   ]
+  },
+  "retenir": "L'oreille : organe des sens en 3 parties, pour l'audition et l'équilibre.",
+  "nota": "L'oreille est un organe sensoriel en grande partie logé dans l'os temporal. Ses parties externe et moyenne servent à recueillir et transmettre le son ; l'oreille interne contient les récepteurs de l'audition et ceux de l'équilibre.",
+  "doute": null
+ },
+ "U-28": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "la paroi médiale de la caisse est revêtue par la muqueuse de l'oreille moyenne."
+   },
+   "B": {
+    "v": false,
+    "t": "elle est tapissée de muqueuse et non de peau."
+   },
+   "C": {
+    "v": false,
+    "t": "selon le cours, la face latérale, celle du tympan tournée vers le conduit auditif externe, est tapissée de peau."
+   },
+   "D": {
+    "v": true,
+    "t": "la face latérale du tympan est revêtue par la peau prolongeant celle du conduit auditif externe."
+   },
+   "E": {
+    "v": true,
+    "t": "le tympan forme l'essentiel de la paroi latérale de la caisse."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "tapissée de muqueuse"
+    }
+   ],
+   "B": [
+    {
+     "t": "de peau",
+     "fix": "de muqueuse"
+    }
+   ],
+   "C": [
+    {
+     "t": "de muqueuse",
+     "fix": "de peau"
+    }
+   ],
+   "D": [
+    {
+     "t": "tapissée de peau"
+    }
+   ],
+   "E": [
+    {
+     "t": "l'oreille moyenne"
+    }
+   ]
+  },
+  "retenir": "Tympan : peau côté conduit, muqueuse côté caisse.",
+  "nota": "La caisse du tympan est tapissée de muqueuse sur ses parois internes, dont la paroi médiale. Le tympan, qui en forme la paroi latérale, a deux revêtements : la peau sur sa face tournée vers le conduit, la muqueuse sur sa face tournée vers la caisse.",
+  "doute": "« Sa face latérale » est ambigu : seule la face latérale du tympan, côté conduit, est revêtue de peau ; vue depuis la caisse, la paroi latérale est tapissée de muqueuse."
+ },
+ "U-29": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "le tympan est décrit comme translucide ; ses deux parties sont la pars tensa et la pars flaccida."
+   },
+   "B": {
+    "v": false,
+    "t": "la pars flaccida est la partie supérieure ; la partie inférieure est la pars tensa, à 3 couches."
+   },
+   "C": {
+    "v": true,
+    "t": "couches cutanée, fibreuse et muqueuse."
+   },
+   "D": {
+    "v": false,
+    "t": "ses deux couches sont cutanée et muqueuse ; c'est la couche fibreuse qui manque."
+   },
+   "E": {
+    "v": true,
+    "t": "sans couche fibreuse, elle est plus fragile et exposée aux rétractions et aux complications infectieuses."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "une partie translucide et une partie transparente",
+     "fix": "une pars tensa et une pars flaccida"
+    }
+   ],
+   "B": [
+    {
+     "t": "inf.",
+     "fix": "sup."
+    }
+   ],
+   "C": [
+    {
+     "t": "3 couches"
+    }
+   ],
+   "D": [
+    {
+     "t": "fibreuse",
+     "fix": "muqueuse"
+    }
+   ],
+   "E": [
+    {
+     "t": "plus exposée"
+    }
+   ]
+  },
+  "retenir": "Pars flaccida : en haut, 2 couches, plus fragile ; pars tensa : 3 couches.",
+  "nota": "Le tympan est translucide et comporte deux régions. La pars tensa, en bas, a trois couches, cutanée, fibreuse et muqueuse, qui la rendent résistante. La pars flaccida, en haut, dépourvue de couche fibreuse, est le point faible de la membrane.",
+  "doute": null
+ },
+ "U-30": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "elle unit l'enclume (incus) à l'étrier (stapes)."
+   },
+   "B": {
+    "v": false,
+    "t": "elle unit l'étrier à l'enclume ; le marteau n'y participe pas."
+   },
+   "C": {
+    "v": false,
+    "t": "marteau et enclume forment l'articulation incudo-malléaire."
+   },
+   "D": {
+    "v": false,
+    "t": "selon le cours, non : le marteau est l'osselet accolé au tympan, l'étrier étant du côté de la fenêtre ovale."
+   },
+   "E": {
+    "v": false,
+    "t": "il existe aussi l'articulation incudo-malléaire, entre le marteau et l'enclume."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "l'enclume et de l'étrier"
+    }
+   ],
+   "B": [
+    {
+     "t": "du marteau",
+     "fix": "de l'enclume"
+    }
+   ],
+   "C": [
+    {
+     "t": "du marteau et de l'enclume",
+     "fix": "de l'enclume et de l'étrier"
+    }
+   ],
+   "D": [
+    {
+     "t": "la plus proche du tympan"
+    }
+   ],
+   "E": [
+    {
+     "t": "la seule articulation",
+     "fix": "l'une des articulations"
+    }
+   ]
+  },
+  "retenir": "Incudo-stapédienne = enclume + étrier ; incudo-malléaire = marteau + enclume.",
+  "nota": "La chaîne ossiculaire va du tympan à la fenêtre ovale : marteau, enclume puis étrier. Elle comporte l'articulation incudo-malléaire et l'articulation incudo-stapédienne, dont le nom indique les os réunis, incus pour l'enclume et stapes pour l'étrier.",
+  "doute": "La proposition D est discutable : l'articulation incudo-stapédienne est proche du quadrant postéro-supérieur du tympan, parfois visible par transparence, alors que l'incudo-malléaire est plus haut, dans l'épitympan."
+ },
+ "U-31": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "capter et recevoir le son est le rôle de l'oreille externe."
+   },
+   "B": {
+    "v": true,
+    "t": "le tympan et la chaîne des osselets transmettent les vibrations à l'oreille interne."
+   },
+   "C": {
+    "v": false,
+    "t": "le pavillon appartient à l'oreille externe ; la troisième partie est formée par les cavités mastoïdiennes."
+   },
+   "D": {
+    "v": true,
+    "t": "elle est interposée entre l'oreille externe et l'oreille interne."
+   },
+   "E": {
+    "v": false,
+    "t": "zone adhérente et zone libre décrivent la face médiale du pavillon, pas l'oreille moyenne."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "Capte et reçoit",
+     "fix": "Transmet"
+    }
+   ],
+   "B": [
+    {
+     "t": "Transmet"
+    },
+    {
+     "t": "le son"
+    }
+   ],
+   "C": [
+    {
+     "t": "du pavillon",
+     "fix": "des cellules mastoïdiennes"
+    }
+   ],
+   "D": [
+    {
+     "t": "entre l’oreille externe et l’oreille interne"
+    }
+   ],
+   "E": [
+    {
+     "t": "Sa face médiale",
+     "fix": "La face médiale du pavillon"
+    }
+   ]
+  },
+  "retenir": "L'oreille moyenne, entre externe et interne, transmet le son.",
+  "nota": "L'oreille moyenne comprend la caisse du tympan, la trompe auditive et les cavités mastoïdiennes. Placée entre l'oreille externe et l'oreille interne, elle transmet les vibrations du tympan à la fenêtre ovale par le marteau, l'enclume et l'étrier.",
+  "doute": null
+ },
+ "U-32": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "le tympan, élément principal de cette paroi, est translucide et mesure environ 10 mm."
+   },
+   "B": {
+    "v": false,
+    "t": "la face médiale du tympan, tournée vers la caisse, est tapissée de muqueuse."
+   },
+   "C": {
+    "v": false,
+    "t": "la face latérale, tournée vers le conduit auditif externe, est tapissée de peau."
+   },
+   "D": {
+    "v": false,
+    "t": "il sépare l'oreille externe de l'oreille moyenne."
+   },
+   "E": {
+    "v": false,
+    "t": "la proposition A est juste."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "membrane translucide"
+    },
+    {
+     "t": "10 mm"
+    }
+   ],
+   "B": [
+    {
+     "t": "de peau",
+     "fix": "de muqueuse"
+    }
+   ],
+   "C": [
+    {
+     "t": "de muqueuse",
+     "fix": "de peau"
+    }
+   ],
+   "D": [
+    {
+     "t": "interne et moyenne",
+     "fix": "externe et moyenne"
+    }
+   ]
+  },
+  "retenir": "Tympan : peau en dehors, muqueuse en dedans, frontière externe-moyenne.",
+  "nota": "La paroi latérale de la caisse est formée surtout par le tympan, membrane translucide d'environ 10 mm. Sa face latérale prolonge la peau du conduit auditif externe et sa face médiale porte la muqueuse de la caisse, marquant la limite entre oreilles externe et moyenne.",
+  "doute": null
+ },
+ "U-34": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "les proportions sont inversées : 2/3 cartilagineux et 1/3 osseux."
+   },
+   "B": {
+    "v": true,
+    "t": "seule la partie osseuse est creusée dans le temporal ; la partie cartilagineuse est hors du rocher, sous la base du crâne."
+   },
+   "C": {
+    "v": true,
+    "t": "elle associe un segment osseux et un segment cartilagineux."
+   },
+   "D": {
+    "v": false,
+    "t": "elle fait partie de l'oreille moyenne."
+   },
+   "E": {
+    "v": false,
+    "t": "elle s'ouvre sur la paroi antérieure de la caisse, et non postérieure, avant de rejoindre le rhino-pharynx."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "⅓ cartilagineux et 2/3 osseux",
+     "fix": "2/3 cartilagineux et 1/3 osseux"
+    }
+   ],
+   "B": [
+    {
+     "t": "en dehors du rocher"
+    }
+   ],
+   "C": [
+    {
+     "t": "canal ostéo-cartilagineux"
+    }
+   ],
+   "D": [
+    {
+     "t": "l’oreille interne",
+     "fix": "l’oreille moyenne"
+    }
+   ],
+   "E": [
+    {
+     "t": "paroi postérieure",
+     "fix": "paroi antérieure"
+    }
+   ]
+  },
+  "retenir": "Trompe auditive : de la paroi antérieure de la caisse au rhino-pharynx, 1/3 osseux, 2/3 cartilagineux.",
+  "nota": "La trompe auditive est un canal ostéo-cartilagineux oblique en avant, en dedans et en bas. Née de la paroi antérieure de la caisse, elle rejoint le rhino-pharynx et équilibre la pression de part et d'autre du tympan.",
+  "doute": null
+ }
+}

@@ -7,3 +7,6 @@ QCM d’anatomie « Anatomie IV » (tête et cou), 2AMG UIR : 295 questions en 1
 - `tools/parse.py` et `tools/verify.py` : extraction et contrôle (Docling et pdftotext comparés, 295 questions, 0 échec).
 
 Les réponses sont celles du document source. Ce n’est pas un corrigé officiel.
+
+L’appli de révision hors ligne est `index.html` (un seul fichier, mêmes écrans que notre autre QCM d’anatomie).
+Pour la reconstruire, après de nouvelles explications par exemple : `python3 tools/build.py`.

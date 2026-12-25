@@ -1,0 +1,2520 @@
+{
+ "U-196": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "la thyroïde de l'adulte pèse environ 25 à 30 g, et non 10 g."
+   },
+   "B": {
+    "v": false,
+    "t": "elle est amarrée à la trachée par trois ligaments de Gruber : un médian et deux latéraux."
+   },
+   "C": {
+    "v": true,
+    "t": "la loge thyroïdienne, qui contient la glande, est une subdivision de la loge viscérale du cou."
+   },
+   "D": {
+    "v": false,
+    "t": "selon le cours, « en arrière » est faux : l'axe jugulo-carotidien est postéro-latéral aux lobes thyroïdiens."
+   },
+   "E": {
+    "v": true,
+    "t": "son innervation est végétative : sympathique cervical et nerf vague (X) par les nerfs laryngés."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "10 g",
+     "fix": "25 à 30 g"
+    }
+   ],
+   "B": [
+    {
+     "t": "2 ligaments",
+     "fix": "3 ligaments"
+    }
+   ],
+   "C": [
+    {
+     "t": "loge thyroïdienne"
+    },
+    {
+     "t": "loge viscérale du cou"
+    }
+   ],
+   "D": [
+    {
+     "t": "en arrière",
+     "fix": "en arrière et en dehors"
+    }
+   ],
+   "E": [
+    {
+     "t": "sympathique cervical et du X"
+    }
+   ]
+  },
+  "retenir": "Thyroïde : 25-30 g, trois ligaments de Gruber, loge thyroïdienne dans la loge viscérale, nerfs sympathiques et vagaux.",
+  "nota": "La thyroïde est un organe antérieur du cou, moulé sur le larynx et la trachée et fixé à eux par les ligaments de Gruber. Sa loge appartient à la loge viscérale. L'axe vasculaire jugulo-carotidien longe la partie postéro-latérale des lobes, et l'innervation vient du sympathique cervical et du X.",
+  "doute": "L'axe jugulo-carotidien est postéro-latéral aux lobes : « en arrière » (D) peut être jugé faux car imprécis, ou vrai selon la formulation du cours."
+ },
+ "U-197": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "les parathyroïdes sont appliquées contre la face postérieure des lobes thyroïdiens."
+   },
+   "B": {
+    "v": false,
+    "t": "le larynx et la trachée répondent surtout à la face médiale des lobes, donc ce n'est pas un rapport antérieur ; en avant se trouvent les muscles infra-hyoïdiens."
+   },
+   "C": {
+    "v": true,
+    "t": "les deux nerfs récurrents montent près de la face postérieure des lobes, dans l'angle trachéo-œsophagien."
+   },
+   "D": {
+    "v": false,
+    "t": "les muscles sterno-hyoïdiens et sterno-thyroïdiens sont en avant de la glande, et non en arrière."
+   },
+   "E": {
+    "v": false,
+    "t": "les lobes thyroïdiens ne sont pas réniformes : ils sont grossièrement pyramidaux, à sommet supérieur."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "rapport postérieur"
+    },
+    {
+     "t": "glandes parathyroïdes"
+    }
+   ],
+   "B": [
+    {
+     "t": "rapport antérieur",
+     "fix": "rapport médial"
+    }
+   ],
+   "C": [
+    {
+     "t": "nerfs récurrents"
+    },
+    {
+     "t": "face postérieur"
+    }
+   ],
+   "D": [
+    {
+     "t": "les muscles sterno hyoidiens et sterno thyroidiens"
+    }
+   ],
+   "E": [
+    {
+     "t": "réniformes",
+     "fix": "pyramidaux"
+    }
+   ]
+  },
+  "retenir": "Face postérieure des lobes : parathyroïdes et nerfs récurrents ; muscles infra-hyoïdiens en avant.",
+  "nota": "Chaque lobe a des rapports distincts : en avant et en dehors les muscles infra-hyoïdiens, en dedans le larynx et la trachée puis le pharynx et l'œsophage, en arrière les parathyroïdes, les récurrents et les vaisseaux. Ces rapports postérieurs font le risque de la chirurgie thyroïdienne.",
+  "doute": null
+ },
+ "U-199": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "elles sont logées dans la loge thyroïdienne, au contact de la glande."
+   },
+   "B": {
+    "v": false,
+    "t": "elles sont habituellement quatre, deux supérieures et deux inférieures, et non deux ; elles ont bien leur propre capsule."
+   },
+   "C": {
+    "v": false,
+    "t": "elles sont situées contre la face postérieure des lobes, et non contre leur face latérale."
+   },
+   "D": {
+    "v": false,
+    "t": "elles sont vascularisées surtout par l'artère thyroïdienne inférieure, aidée par la supérieure, et non par une artère moyenne."
+   },
+   "E": {
+    "v": true,
+    "t": "leurs artères viennent des thyroïdiennes supérieure et inférieure, principalement de l'inférieure."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "loge thyroïdienne"
+    }
+   ],
+   "B": [
+    {
+     "t": "au nombre de 2",
+     "fix": "au nombre de 4"
+    }
+   ],
+   "C": [
+    {
+     "t": "face latéral",
+     "fix": "face postérieure"
+    }
+   ],
+   "D": [
+    {
+     "t": "thyroïdienne moyenne",
+     "fix": "thyroïdienne inférieure"
+    }
+   ],
+   "E": [
+    {
+     "t": "thyroïdiennes supérieure et inférieure"
+    }
+   ]
+  },
+  "retenir": "Quatre parathyroïdes, dans la loge thyroïdienne, à la face postérieure des lobes, vascularisées par les thyroïdiennes supérieure et inférieure.",
+  "nota": "Les parathyroïdes sont de petites glandes encapsulées, normalement deux de chaque côté, collées à la face postérieure des lobes thyroïdiens. Elles partagent la loge et la vascularisation de la thyroïde, ce qui les expose lors d'une thyroïdectomie.",
+  "doute": null
+ },
+ "U-200": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "elles sont appliquées contre la face postérieure des lobes thyroïdiens."
+   },
+   "B": {
+    "v": true,
+    "t": "chaque parathyroïde est minuscule, de l'ordre de 50 mg."
+   },
+   "C": {
+    "v": false,
+    "t": "chacune possède une capsule propre qui la sépare du parenchyme thyroïdien."
+   },
+   "D": {
+    "v": true,
+    "t": "quatre est la disposition habituelle, avec des variations de nombre et de siège d'un sujet à l'autre."
+   },
+   "E": {
+    "v": false,
+    "t": "leur vascularisation vient des artères thyroïdiennes inférieure et supérieure, pas d'une artère thyroïdienne moyenne."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "face postérieure"
+    }
+   ],
+   "B": [
+    {
+     "t": "50 mg"
+    }
+   ],
+   "C": [
+    {
+     "t": "ne possèdent pas de capsule",
+     "fix": "possèdent une capsule"
+    }
+   ],
+   "D": [
+    {
+     "t": "au nombre de 4"
+    },
+    {
+     "t": "variable selon les sujets"
+    }
+   ],
+   "E": [
+    {
+     "t": "thyroïdienne moyenne",
+     "fix": "thyroïdienne inférieure"
+    }
+   ]
+  },
+  "retenir": "Parathyroïdes : environ 50 mg, quatre en général, encapsulées, à la face postérieure de la thyroïde.",
+  "nota": "Les parathyroïdes sont petites, encapsulées et postérieures à la thyroïde. Leur nombre classique de quatre peut varier, tout comme leur position. Elles dépendent des artères thyroïdiennes, surtout de l'inférieure.",
+  "doute": null
+ },
+ "U-201": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "le nerf récurrent, proche de la face postérieure des lobes, est le risque nerveux classique des thyroïdectomies."
+   },
+   "B": {
+    "v": true,
+    "t": "elle est contenue dans la loge thyroïdienne, à la partie antérieure du cou."
+   },
+   "C": {
+    "v": true,
+    "t": "c'est un organe très vascularisé, par les artères thyroïdiennes supérieures et inférieures."
+   },
+   "D": {
+    "v": true,
+    "t": "les hormones T3 et T4 règlent le métabolisme de base."
+   },
+   "E": {
+    "v": false,
+    "t": "la carotide interne ne donne aucune branche au cou ; les artères thyroïdiennes viennent de la carotide externe et du tronc thyro-cervical."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "nerf récurrent"
+    },
+    {
+     "t": "thyroïdectomies"
+    }
+   ],
+   "B": [
+    {
+     "t": "loge thyroïdienne"
+    }
+   ],
+   "C": [
+    {
+     "t": "richement vascularisé"
+    }
+   ],
+   "D": [
+    {
+     "t": "métabolisme basal"
+    },
+    {
+     "t": "hormones T3 et T4"
+    }
+   ],
+   "E": [
+    {
+     "t": "la carotide interne",
+     "fix": "les artères thyroïdiennes"
+    }
+   ]
+  },
+  "retenir": "La thyroïde, très vascularisée, sécrète T3 et T4 ; sa chirurgie menace le nerf récurrent.",
+  "nota": "La thyroïde occupe sa loge au-devant de l'axe laryngo-trachéal. Glande endocrine richement irriguée, elle agit sur le métabolisme de base. Le voisinage du nerf récurrent impose de le repérer pendant la chirurgie.",
+  "doute": "« Souvent lésé » (A) est excessif : la lésion du récurrent est un risque classique et redouté, mais peu fréquent."
+ },
+ "U-203": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "deux lobes latéraux réunis par un isthme transversal dessinent un « H »."
+   },
+   "B": {
+    "v": false,
+    "t": "selon le cours, c'est faux ; les trois faces (antéro-latérale, médiale, postérieure) décrivent chaque lobe, non la glande entière."
+   },
+   "C": {
+    "v": true,
+    "t": "l'énoncé tronqué vise le lobe pyramidal, qui naît du bord supérieur de l'isthme, le plus souvent à gauche."
+   },
+   "D": {
+    "v": true,
+    "t": "elle est contenue dans la loge thyroïdienne, partie de la loge viscérale du cou."
+   },
+   "E": {
+    "v": false,
+    "t": "faux, puisque la proposition B n'est pas retenue."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "« H » majuscule"
+    }
+   ],
+   "C": [
+    {
+     "t": "bord supérieur de l'isthme"
+    },
+    {
+     "t": "à gauche"
+    }
+   ],
+   "D": [
+    {
+     "t": "loge thyroïdienne"
+    }
+   ]
+  },
+  "retenir": "Thyroïde en H : deux lobes, un isthme, un lobe pyramidal souvent à gauche, une loge propre.",
+  "nota": "La glande a deux lobes latéraux unis par l'isthme, d'où sa forme en H. Un lobe pyramidal inconstant monte du bord supérieur de l'isthme. Les faces se décrivent lobe par lobe, et l'ensemble occupe la loge thyroïdienne.",
+  "doute": "Chaque lobe a bien trois faces (B) : la proposition n'est fausse que si le cours vise la glande entière. C est tronquée (lobe pyramidal sous-entendu)."
+ },
+ "U-204": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "la loge contient la thyroïde et les parathyroïdes appliquées à sa face postérieure."
+   },
+   "B": {
+    "v": false,
+    "t": "la carotide externe n'est pas contenue dans la loge thyroïdienne."
+   },
+   "C": {
+    "v": true,
+    "t": "la loge thyroïdienne est l'une des parties de la loge viscérale du cou."
+   },
+   "D": {
+    "v": true,
+    "t": "les deux nerfs récurrents passent en arrière de la loge, près de l'angle trachéo-œsophagien."
+   },
+   "E": {
+    "v": false,
+    "t": "en avant de la loge se trouvent les muscles infra-hyoïdiens et les aponévroses cervicales, pas la carotide externe."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "glande thyroïde"
+    },
+    {
+     "t": "parathyroïdes"
+    }
+   ],
+   "B": [
+    {
+     "t": "la carotide externe"
+    }
+   ],
+   "C": [
+    {
+     "t": "loge viscérale du cou"
+    }
+   ],
+   "D": [
+    {
+     "t": "en arrière"
+    },
+    {
+     "t": "deux nerfs récurrents"
+    }
+   ],
+   "E": [
+    {
+     "t": "la carotide externe",
+     "fix": "les muscles infra-hyoïdiens"
+    }
+   ]
+  },
+  "retenir": "La loge thyroïdienne contient thyroïde et parathyroïdes ; les récurrents sont en arrière.",
+  "nota": "La loge thyroïdienne est une partie de la loge viscérale qui enveloppe la thyroïde et les parathyroïdes. En avant sont les muscles infra-hyoïdiens, en arrière les nerfs récurrents, et l'axe vasculaire reste en dehors de la loge.",
+  "doute": null
+ },
+ "U-205": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "les deux lobes latéraux sont situés de part et d'autre de l'isthme, qui les réunit."
+   },
+   "B": {
+    "v": false,
+    "t": "elle est uniquement endocrine : elle déverse ses hormones dans le sang, sans sécrétion exocrine."
+   },
+   "C": {
+    "v": true,
+    "t": "les vaisseaux thyroïdiens, notamment les branches de l'artère inférieure, abordent la glande par l'arrière."
+   },
+   "D": {
+    "v": true,
+    "t": "trois ligaments, un médian et deux latéraux, la fixent à l'axe laryngo-trachéal."
+   },
+   "E": {
+    "v": true,
+    "t": "ces trois ligaments de fixation sont les ligaments de Gruber."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "deux lobes"
+    },
+    {
+     "t": "isthme thyroïdien"
+    }
+   ],
+   "B": [
+    {
+     "t": "amphicrine",
+     "fix": "endocrine"
+    }
+   ],
+   "C": [
+    {
+     "t": "vaisseaux thyroïdien"
+    }
+   ],
+   "D": [
+    {
+     "t": "3 ligaments"
+    }
+   ],
+   "E": [
+    {
+     "t": "ligaments de Gruber"
+    }
+   ]
+  },
+  "retenir": "Glande endocrine à deux lobes et un isthme, fixée par trois ligaments de Gruber.",
+  "nota": "La thyroïde est une glande endocrine faite de deux lobes reliés par l'isthme. Les ligaments de Gruber la solidarisent à l'axe laryngo-trachéal, ce qui explique qu'elle monte à la déglutition. Les vaisseaux la rejoignent notamment par ses pôles et sa face postérieure.",
+  "doute": null
+ },
+ "U-206": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "le ligament antérieur, médian, unit l'isthme à la face antérieure de la trachée."
+   },
+   "B": {
+    "v": true,
+    "t": "deux ligaments latéraux unissent les lobes aux faces latérales de la trachée."
+   },
+   "C": {
+    "v": false,
+    "t": "il n'y a pas de ligament postérieur : les lobes sont fixés par les deux ligaments latéraux."
+   },
+   "D": {
+    "v": true,
+    "t": "on compte un ligament médian et deux latéraux."
+   },
+   "E": {
+    "v": false,
+    "t": "ces ligaments fixent la thyroïde à l'axe laryngo-trachéal, pas à l'œsophage."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "isthme à la trachée"
+    }
+   ],
+   "B": [
+    {
+     "t": "2 ligaments latéraux"
+    }
+   ],
+   "C": [
+    {
+     "t": "Un ligament postérieur",
+     "fix": "Aucun ligament postérieur"
+    }
+   ],
+   "D": [
+    {
+     "t": "au nombre de trois"
+    }
+   ],
+   "E": [
+    {
+     "t": "l’oesophage",
+     "fix": "la trachée"
+    }
+   ]
+  },
+  "retenir": "Gruber : trois ligaments, un antérieur (isthme) et deux latéraux (lobes), tous vers la trachée.",
+  "nota": "Les ligaments de Gruber amarrent la thyroïde à la trachée : un devant pour l'isthme, un de chaque côté pour les lobes. Il n'existe ni ligament postérieur ni attache œsophagienne dans cette description.",
+  "doute": null
+ },
+ "U-208": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "selon le cours, l'artère thyroïdienne moyenne, inconstante, naît directement de la crosse de l'aorte."
+   },
+   "B": {
+    "v": false,
+    "t": "les veines ne suivent pas toutes les artères : les veines thyroïdiennes moyennes et inférieures n'ont pas de trajet satellite."
+   },
+   "C": {
+    "v": false,
+    "t": "l'artère thyroïdienne supérieure naît de la carotide externe ; c'est l'inférieure qui vient du tronc thyro-cervical."
+   },
+   "D": {
+    "v": true,
+    "t": "les veines thyroïdiennes inférieures descendent devant la trachée vers le tronc veineux brachiocéphalique gauche."
+   },
+   "E": {
+    "v": false,
+    "t": "faux, car les propositions A et D sont exactes."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "dʼorigine aortiquE"
+    }
+   ],
+   "B": [
+    {
+     "t": "Toutes les veines sont",
+     "fix": "Toutes les veines ne sont pas"
+    }
+   ],
+   "C": [
+    {
+     "t": "du tronc thyro-bicervico- scapulairE-",
+     "fix": "de la carotide externe"
+    }
+   ],
+   "D": [
+    {
+     "t": "tronc veineux brachiocéphalique gauchE"
+    }
+   ]
+  },
+  "retenir": "Supérieure : carotide externe ; inférieure : tronc thyro-cervical ; veines inférieures : tronc brachiocéphalique gauche.",
+  "nota": "Les artères principales sont la supérieure, née de la carotide externe, et l'inférieure, née du tronc thyro-bicervico-scapulaire ; une artère moyenne est inconstante. Le drainage veineux ne calque pas les artères, surtout en bas où les veines gagnent le tronc brachiocéphalique gauche.",
+  "doute": "L'artère inconstante d'origine aortique est classiquement la thyroïdienne ima (de Neubauer), qui naît plus souvent du tronc brachiocéphalique que de la crosse (A)."
+ },
+ "U-209": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "le rachis cervical est en arrière, hors de la loge viscérale."
+   },
+   "B": {
+    "v": false,
+    "t": "la trachée est un organe de la loge viscérale, et non en dehors d'elle."
+   },
+   "C": {
+    "v": false,
+    "t": "le pharynx appartient à la loge viscérale du cou."
+   },
+   "D": {
+    "v": false,
+    "t": "les parathyroïdes sont dans la loge thyroïdienne, donc à l'intérieur de la loge viscérale."
+   },
+   "E": {
+    "v": true,
+    "t": "les muscles prévertébraux, plaqués sur le rachis, sont en arrière de la loge viscérale."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "rachis cervical"
+    }
+   ],
+   "E": [
+    {
+     "t": "muscles prévertebraux"
+    }
+   ]
+  },
+  "retenir": "Hors de la loge viscérale : rachis cervical et muscles prévertébraux.",
+  "nota": "La loge viscérale contient la thyroïde, les parathyroïdes, le larynx, la trachée, le pharynx et l'œsophage. Derrière elle se trouvent les muscles prévertébraux et le rachis cervical, qui n'ont donc avec la thyroïde que des rapports à distance.",
+  "doute": null
+ },
+ "U-210": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "les muscles prévertébraux sont en arrière, hors de la loge viscérale."
+   },
+   "B": {
+    "v": false,
+    "t": "le rachis cervical est situé hors de la loge viscérale."
+   },
+   "C": {
+    "v": true,
+    "t": "le larynx est hors de la loge thyroïdienne mais à l'intérieur de la loge viscérale."
+   },
+   "D": {
+    "v": false,
+    "t": "l'aponévrose cervicale profonde est en dehors du contenu viscéral, en arrière de cette loge."
+   },
+   "E": {
+    "v": true,
+    "t": "l'œsophage est un organe de la loge viscérale, extérieur à la loge thyroïdienne."
+   }
+  },
+  "hl": {
+   "C": [
+    {
+     "t": "larynx"
+    }
+   ],
+   "E": [
+    {
+     "t": "œsophage"
+    }
+   ]
+  },
+  "retenir": "Dans la loge viscérale, hors loge thyroïdienne : larynx, trachée, pharynx, œsophage.",
+  "nota": "Il faut emboîter deux loges : la loge thyroïdienne est contenue dans la loge viscérale. Autour d'elle, dans la même loge viscérale, sont les conduits aériens et digestifs ; les muscles prévertébraux, le rachis et l'aponévrose profonde sont plus en arrière.",
+  "doute": null
+ },
+ "U-211": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "la vascularisation n'est pas terminale : de nombreuses anastomoses unissent les artères thyroïdiennes."
+   },
+   "B": {
+    "v": true,
+    "t": "l'artère thyroïdienne supérieure naît de la carotide externe, dont c'est une des premières collatérales."
+   },
+   "C": {
+    "v": true,
+    "t": "elle aborde la glande par le pôle supérieur de chaque lobe."
+   },
+   "D": {
+    "v": true,
+    "t": "l'artère thyroïdienne moyenne n'existe que chez certains sujets."
+   },
+   "E": {
+    "v": true,
+    "t": "selon le cours, lorsqu'elle existe, elle naît directement de la crosse aortique."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "de type terminale",
+     "fix": "riche en anastomoses"
+    }
+   ],
+   "B": [
+    {
+     "t": "carotide externe"
+    }
+   ],
+   "C": [
+    {
+     "t": "pôle supérieure"
+    }
+   ],
+   "D": [
+    {
+     "t": "inconstante"
+    }
+   ],
+   "E": [
+    {
+     "t": "crosse de l’aorte"
+    }
+   ]
+  },
+  "retenir": "Thyroïdienne supérieure : carotide externe, pôle supérieur ; moyenne : inconstante, née de l'aorte.",
+  "nota": "La thyroïde est irriguée par des artères largement anastomosées. La supérieure, venue de la carotide externe, gagne le pôle supérieur ; l'inférieure aborde la face postérieure ; une artère moyenne, inconstante, peut monter directement de l'aorte.",
+  "doute": "L'artère inconstante (thyroïdienne ima) naît classiquement plus souvent du tronc brachiocéphalique que de la crosse de l'aorte (E)."
+ },
+ "U-213": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "les parathyroïdes règlent le métabolisme phosphocalcique par la parathormone ; le métabolisme de base relève de la thyroïde."
+   },
+   "B": {
+    "v": true,
+    "t": "elles reçoivent des branches des artères thyroïdiennes supérieure et inférieure."
+   },
+   "C": {
+    "v": true,
+    "t": "le nerf récurrent passe au voisinage immédiat de ces glandes, derrière les lobes thyroïdiens."
+   },
+   "D": {
+    "v": false,
+    "t": "elles sont habituellement au nombre de quatre, et non de six."
+   },
+   "E": {
+    "v": true,
+    "t": "selon le cours, elles se logent parmi les branches de division des artères thyroïdiennes."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "métabolisme basale",
+     "fix": "métabolisme phosphocalcique"
+    }
+   ],
+   "B": [
+    {
+     "t": "thyroïdiennes supérieure et inférieures"
+    }
+   ],
+   "C": [
+    {
+     "t": "nerf récurrent"
+    }
+   ],
+   "D": [
+    {
+     "t": "au nombre de 6",
+     "fix": "au nombre de 4"
+    }
+   ],
+   "E": [
+    {
+     "t": "branches de division"
+    }
+   ]
+  },
+  "retenir": "Parathyroïdes : calcium et phosphore, quatre glandes, près du récurrent et des artères thyroïdiennes.",
+  "nota": "Les parathyroïdes, derrière les lobes thyroïdiens, sont au contact des branches artérielles thyroïdiennes et proches du nerf récurrent. Leur hormone agit sur le calcium, à la différence des hormones thyroïdiennes qui gouvernent le métabolisme.",
+  "doute": "E est une formulation propre au cours : les parathyroïdes sont à la face postérieure des lobes, près des branches artérielles, mais l'« épanouissement des branches » est invérifiable."
+ },
+ "U-214": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "ses hormones T3 et T4 augmentent le métabolisme de base et la production de chaleur."
+   },
+   "B": {
+    "v": false,
+    "t": "elle est située à la partie antérieure et basse du cou, et non en haut."
+   },
+   "C": {
+    "v": true,
+    "t": "trois ligaments de Gruber la fixent à la trachée."
+   },
+   "D": {
+    "v": false,
+    "t": "la thyroïde possède bien une capsule propre."
+   },
+   "E": {
+    "v": false,
+    "t": "faux, car les propositions A et C sont exactes."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "métabolisme basale"
+    },
+    {
+     "t": "thermorégulation"
+    }
+   ],
+   "B": [
+    {
+     "t": "haute haute",
+     "fix": "basse"
+    }
+   ],
+   "C": [
+    {
+     "t": "3 ligaments"
+    }
+   ],
+   "D": [
+    {
+     "t": "nʼest pas recouverte",
+     "fix": "est recouverte"
+    }
+   ]
+  },
+  "retenir": "Thyroïde : bas du cou, capsule propre, trois ligaments, métabolisme de base et thermorégulation.",
+  "nota": "La thyroïde est une glande de la partie basse et antérieure du cou, entourée de sa capsule propre et amarrée à la trachée. Ses hormones règlent la dépense énergétique, donc aussi la température corporelle.",
+  "doute": null
+ },
+ "U-215": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "les affections thyroïdiennes (goitres, nodules, dysfonctionnements) sont au contraire fréquentes."
+   },
+   "B": {
+    "v": true,
+    "t": "les maladies thyroïdiennes sont courantes et la thyroïdectomie est une intervention fréquente."
+   },
+   "C": {
+    "v": true,
+    "t": "la proximité des parathyroïdes et des récurrents expose à une hypocalcémie et à une atteinte de la voix."
+   },
+   "D": {
+    "v": true,
+    "t": "selon les dimensions classiques, elle mesure environ 6 cm de large sur 6 cm de haut."
+   },
+   "E": {
+    "v": false,
+    "t": "elle siège à la partie antérieure et basse du cou."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "rares",
+     "fix": "fréquentes"
+    }
+   ],
+   "B": [
+    {
+     "t": "très fréquentes"
+    }
+   ],
+   "C": [
+    {
+     "t": "parathyroïdes et les nerfs récurrents"
+    }
+   ],
+   "D": [
+    {
+     "t": "6 cm sur 6 cm"
+    }
+   ],
+   "E": [
+    {
+     "t": "partie haute",
+     "fix": "partie basse"
+    }
+   ]
+  },
+  "retenir": "Pathologie fréquente ; chirurgie à risque pour les parathyroïdes et les récurrents ; dimensions 6 sur 6 cm.",
+  "nota": "La thyroïde, située au bas du cou, est souvent malade et souvent opérée. Le chirurgien doit préserver les nerfs récurrents, moteurs des cordes vocales, et les parathyroïdes, indispensables à l'équilibre du calcium.",
+  "doute": null
+ },
+ "U-216": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "elle n'a qu'une sécrétion endocrine ; elle n'est donc pas amphicrine."
+   },
+   "B": {
+    "v": true,
+    "t": "les hormones thyroïdiennes sont indispensables à la croissance et au développement."
+   },
+   "C": {
+    "v": false,
+    "t": "la glande est unique et médiane ; ce sont ses lobes qui sont latéraux."
+   },
+   "D": {
+    "v": true,
+    "t": "c'est un seul organe, centré sur la ligne médiane devant la trachée."
+   },
+   "E": {
+    "v": true,
+    "t": "elle occupe la loge thyroïdienne, qui lui est propre."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "amphicrine",
+     "fix": "endocrine"
+    }
+   ],
+   "B": [
+    {
+     "t": "croissance"
+    }
+   ],
+   "C": [
+    {
+     "t": "paire et latérale",
+     "fix": "impaire et médiane"
+    }
+   ],
+   "D": [
+    {
+     "t": "impaire et médiane"
+    }
+   ],
+   "E": [
+    {
+     "t": "loge propre"
+    }
+   ]
+  },
+  "retenir": "Glande endocrine impaire et médiane, dans sa loge propre, nécessaire à la croissance.",
+  "nota": "La thyroïde est un organe unique du plan médian, même si elle comporte deux lobes latéraux. Logée dans sa propre loge, elle sécrète dans le sang des hormones nécessaires à la croissance et au métabolisme.",
+  "doute": null
+ },
+ "U-217": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "elle a classiquement la forme d'un H majuscule, pas d'un M."
+   },
+   "B": {
+    "v": false,
+    "t": "elle possède deux lobes latéraux, et non un seul, réunis par l'isthme."
+   },
+   "C": {
+    "v": false,
+    "t": "c'est l'inverse : les lobes sont latéraux et l'isthme est médian."
+   },
+   "D": {
+    "v": true,
+    "t": "les deux lobes, droit et gauche, sont réunis au centre par l'isthme."
+   },
+   "E": {
+    "v": true,
+    "t": "le lobe pyramidal, prolongement inconstant de l'isthme, est la pyramide de Lalouette."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "M majuscule",
+     "fix": "H majuscule"
+    }
+   ],
+   "B": [
+    {
+     "t": "1 lobe latérale",
+     "fix": "2 lobes latéraux"
+    }
+   ],
+   "C": [
+    {
+     "t": "2 lobes médians",
+     "fix": "2 lobes latéraux"
+    },
+    {
+     "t": "isthme latéral",
+     "fix": "isthme médian"
+    }
+   ],
+   "D": [
+    {
+     "t": "2 lobes latéraux"
+    },
+    {
+     "t": "isthme au centre"
+    }
+   ],
+   "E": [
+    {
+     "t": "pyramide de Lalouette"
+    }
+   ]
+  },
+  "retenir": "Forme en H : deux lobes latéraux, un isthme central ; lobe pyramidal = pyramide de Lalouette.",
+  "nota": "La forme de la thyroïde résulte de deux lobes placés de chaque côté de l'axe laryngo-trachéal et d'un isthme qui les relie en avant de la trachée. De l'isthme peut monter un troisième prolongement, le lobe de Lalouette.",
+  "doute": null
+ },
+ "U-218": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "la thyroïde n'est pas jaune : elle est rouge brunâtre à rosée, du fait de sa riche vascularisation."
+   },
+   "B": {
+    "v": false,
+    "t": "selon le cours, cette proposition est comptée fausse ; la description de la consistance varie d'un ouvrage à l'autre."
+   },
+   "C": {
+    "v": false,
+    "t": "son poids habituel est d'environ 25 à 30 g, et non 40 g."
+   },
+   "D": {
+    "v": true,
+    "t": "une capsule propre adhérente entoure directement le parenchyme thyroïdien."
+   },
+   "E": {
+    "v": false,
+    "t": "elle est au contraire très richement vascularisée."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "jaune",
+     "fix": "rouge brunâtre"
+    }
+   ],
+   "C": [
+    {
+     "t": "40g",
+     "fix": "25 à 30 g"
+    }
+   ],
+   "D": [
+    {
+     "t": "capsule propre"
+    }
+   ],
+   "E": [
+    {
+     "t": "peu vascularisée",
+     "fix": "très vascularisée"
+    }
+   ]
+  },
+  "retenir": "Thyroïde : rouge brunâtre, environ 30 g, capsule propre, très vascularisée.",
+  "nota": "La glande thyroïde se reconnaît à sa couleur rougeâtre liée à sa vascularisation abondante. Elle pèse une trentaine de grammes et est enveloppée d'une capsule propre, distincte de la gaine qui limite sa loge.",
+  "doute": "La consistance (B) est décrite « molle » ou « ferme » selon les ouvrages : la réponse dépend du cours. « Langue » dans l'énoncé est une coquille pour « glande »."
+ },
+ "U-219": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "les parathyroïdes sont contenues dans la loge thyroïdienne, contre la face postérieure des lobes."
+   },
+   "B": {
+    "v": false,
+    "t": "selon le cours, les récurrents cheminent en arrière de la loge, et non à l'intérieur."
+   },
+   "C": {
+    "v": true,
+    "t": "les vaisseaux thyroïdiens se ramifient au contact de la glande, dans sa loge."
+   },
+   "D": {
+    "v": false,
+    "t": "la trachée est hors de la loge thyroïdienne, dans la loge viscérale."
+   },
+   "E": {
+    "v": false,
+    "t": "le larynx est hors de la loge thyroïdienne, dans la loge viscérale."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "glandes parathyroïdes"
+    }
+   ],
+   "C": [
+    {
+     "t": "vaisseaux thyroïdiens"
+    }
+   ]
+  },
+  "retenir": "Dans la loge thyroïdienne : parathyroïdes et vaisseaux thyroïdiens.",
+  "nota": "La question oppose le contenu de la loge thyroïdienne à ses voisins. Parathyroïdes et vaisseaux thyroïdiens accompagnent la glande dans la loge ; larynx, trachée et, selon le cours, nerfs récurrents sont des rapports extérieurs à elle.",
+  "doute": "Le classement des nerfs récurrents hors de la loge (B) est une convention : beaucoup les décrivent parmi les rapports étroits de la glande, au contact de la loge."
+ },
+ "U-220": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "selon le cours, l'artère thyroïdienne moyenne, inconstante, vient de la crosse aortique ; la collatérale de la carotide externe est la supérieure."
+   },
+   "B": {
+    "v": true,
+    "t": "la veine thyroïdienne supérieure accompagne l'artère du même nom."
+   },
+   "C": {
+    "v": false,
+    "t": "les nerfs de la thyroïde viennent du sympathique cervical et du nerf vague, pas du nerf maxillaire."
+   },
+   "D": {
+    "v": false,
+    "t": "en plus du sympathique cervical, le nerf vague (X) participe à l'innervation."
+   },
+   "E": {
+    "v": true,
+    "t": "la lymphe gagne les nœuds récurrentiels et ceux de la chaîne jugulaire interne."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "la carotide externe",
+     "fix": "la crosse de l’aorte"
+    }
+   ],
+   "B": [
+    {
+     "t": "satellite de l’artère thyroïdienne supérieure"
+    }
+   ],
+   "C": [
+    {
+     "t": "du V2 (nerf maxillaire supérieur)",
+     "fix": "du sympathique et du X"
+    }
+   ],
+   "D": [
+    {
+     "t": "cervical seulement",
+     "fix": "cervical et du X"
+    }
+   ],
+   "E": [
+    {
+     "t": "chaîne récurrentielle"
+    },
+    {
+     "t": "chaîne jugulaire interne"
+    }
+   ]
+  },
+  "retenir": "Veine supérieure satellite de l'artère ; nerfs : sympathique et X ; lymphe : chaînes récurrentielle et jugulaire.",
+  "nota": "Chaque élément du pédicule a son origine : artère supérieure de la carotide externe, veine supérieure qui la suit, nerfs venant du sympathique cervical et du X. Les lymphatiques se partagent entre la chaîne récurrentielle, médiane et profonde, et la chaîne jugulaire latérale.",
+  "doute": null
+ },
+ "U-221": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "90 mg est trop élevé : la valeur retenue est d'environ 50 mg."
+   },
+   "B": {
+    "v": true,
+    "t": "une parathyroïde pèse environ 50 mg."
+   },
+   "C": {
+    "v": false,
+    "t": "120 mg dépasse largement le poids normal, d'environ 50 mg."
+   },
+   "D": {
+    "v": false,
+    "t": "12 mg est trop faible : la valeur retenue est d'environ 50 mg."
+   },
+   "E": {
+    "v": false,
+    "t": "20 mg est inférieur à la valeur retenue, environ 50 mg."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "90mg",
+     "fix": "50 mg"
+    }
+   ],
+   "B": [
+    {
+     "t": "50 mg"
+    }
+   ],
+   "C": [
+    {
+     "t": "120 mg",
+     "fix": "50 mg"
+    }
+   ],
+   "D": [
+    {
+     "t": "12 mg",
+     "fix": "50 mg"
+    }
+   ],
+   "E": [
+    {
+     "t": "20 mg",
+     "fix": "50 mg"
+    }
+   ]
+  },
+  "retenir": "Une glande parathyroïde pèse environ 50 mg.",
+  "nota": "Les parathyroïdes sont de très petites glandes, chacune de la taille d'un grain de riz ou d'une lentille, soit environ 50 mg. Ne pas confondre avec la thyroïde, qui se pèse en dizaines de grammes.",
+  "doute": null
+ },
+ "U-224": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "90 mg est trop élevé : la valeur retenue est d'environ 50 mg."
+   },
+   "B": {
+    "v": true,
+    "t": "une parathyroïde pèse environ 50 mg."
+   },
+   "C": {
+    "v": false,
+    "t": "120 mg dépasse largement le poids normal, d'environ 50 mg."
+   },
+   "D": {
+    "v": false,
+    "t": "12 mg est trop faible : la valeur retenue est d'environ 50 mg."
+   },
+   "E": {
+    "v": false,
+    "t": "20 mg est inférieur à la valeur retenue, environ 50 mg."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "90mg",
+     "fix": "50 mg"
+    }
+   ],
+   "B": [
+    {
+     "t": "50 mg"
+    }
+   ],
+   "C": [
+    {
+     "t": "120 mg",
+     "fix": "50 mg"
+    }
+   ],
+   "D": [
+    {
+     "t": "12 mg",
+     "fix": "50 mg"
+    }
+   ],
+   "E": [
+    {
+     "t": "20 mg",
+     "fix": "50 mg"
+    }
+   ]
+  },
+  "retenir": "Une glande parathyroïde pèse environ 50 mg.",
+  "nota": "Les parathyroïdes sont de très petites glandes, chacune de la taille d'un grain de riz ou d'une lentille, soit environ 50 mg. Ne pas confondre avec la thyroïde, qui se pèse en dizaines de grammes.",
+  "doute": null
+ },
+ "U-222": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "les artères carotides sont l'élément artériel de l'axe vasculaire du cou."
+   },
+   "B": {
+    "v": true,
+    "t": "la veine jugulaire interne accompagne la carotide dans la même gaine."
+   },
+   "C": {
+    "v": true,
+    "t": "le nerf vague descend dans la gaine carotidienne, entre l'artère et la veine, en arrière."
+   },
+   "D": {
+    "v": false,
+    "t": "l'artère radiale est une artère de l'avant-bras, sans rapport avec le cou."
+   },
+   "E": {
+    "v": false,
+    "t": "le trijumeau est un nerf crânien destiné surtout à la face ; il ne suit pas l'axe vasculaire."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "carotide"
+    }
+   ],
+   "B": [
+    {
+     "t": "Veine jugulaire"
+    }
+   ],
+   "C": [
+    {
+     "t": "Nerf vague"
+    }
+   ]
+  },
+  "retenir": "Axe vasculaire du cou : carotide, veine jugulaire interne et nerf vague.",
+  "nota": "Le paquet vasculo-nerveux du cou réunit dans la gaine carotidienne une artère (carotide), une veine (jugulaire interne) et un nerf (vague). La veine est latérale, l'artère médiale et le nerf dans l'angle postérieur qui les sépare.",
+  "doute": null
+ },
+ "U-225": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "les artères carotides sont l'élément artériel de l'axe vasculaire du cou."
+   },
+   "B": {
+    "v": true,
+    "t": "la veine jugulaire interne accompagne la carotide dans la même gaine."
+   },
+   "C": {
+    "v": true,
+    "t": "le nerf vague descend dans la gaine carotidienne, entre l'artère et la veine, en arrière."
+   },
+   "D": {
+    "v": false,
+    "t": "l'artère radiale est une artère de l'avant-bras, sans rapport avec le cou."
+   },
+   "E": {
+    "v": false,
+    "t": "le trijumeau est un nerf crânien destiné surtout à la face ; il ne suit pas l'axe vasculaire."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "carotide"
+    }
+   ],
+   "B": [
+    {
+     "t": "Veine jugulaire"
+    }
+   ],
+   "C": [
+    {
+     "t": "Nerf vague"
+    }
+   ]
+  },
+  "retenir": "Axe vasculaire du cou : carotide, veine jugulaire interne et nerf vague.",
+  "nota": "Le paquet vasculo-nerveux du cou réunit dans la gaine carotidienne une artère (carotide), une veine (jugulaire interne) et un nerf (vague). La veine est latérale, l'artère médiale et le nerf dans l'angle postérieur qui les sépare.",
+  "doute": null
+ },
+ "U-223": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "la thyroïde fait partie des viscères du cou."
+   },
+   "B": {
+    "v": true,
+    "t": "la trachée cervicale est un élément de l'axe viscéral."
+   },
+   "C": {
+    "v": true,
+    "t": "la portion cervicale de l'œsophage appartient à cet axe, derrière la trachée."
+   },
+   "D": {
+    "v": true,
+    "t": "le larynx est un viscère du cou, qui se continue par la trachée."
+   },
+   "E": {
+    "v": false,
+    "t": "l'estomac est un organe abdominal."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "thyroïde"
+    }
+   ],
+   "B": [
+    {
+     "t": "Trachée"
+    }
+   ],
+   "C": [
+    {
+     "t": "Oesophage"
+    }
+   ],
+   "D": [
+    {
+     "t": "Larynx"
+    }
+   ]
+  },
+  "retenir": "Axe viscéral du cou : larynx, trachée, œsophage, thyroïde.",
+  "nota": "L'axe viscéral est médian et antérieur au rachis. Il comprend les voies aériennes (larynx, trachée), la voie digestive (pharynx, œsophage) et les glandes thyroïde et parathyroïdes. Les vaisseaux forment de chaque côté un axe distinct.",
+  "doute": null
+ },
+ "U-226": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "la thyroïde fait partie des viscères du cou."
+   },
+   "B": {
+    "v": true,
+    "t": "la trachée cervicale est un élément de l'axe viscéral."
+   },
+   "C": {
+    "v": true,
+    "t": "la portion cervicale de l'œsophage appartient à cet axe, derrière la trachée."
+   },
+   "D": {
+    "v": true,
+    "t": "le larynx est un viscère du cou, qui se continue par la trachée."
+   },
+   "E": {
+    "v": false,
+    "t": "l'estomac est un organe abdominal."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "thyroïde"
+    }
+   ],
+   "B": [
+    {
+     "t": "Trachée"
+    }
+   ],
+   "C": [
+    {
+     "t": "Oesophage"
+    }
+   ],
+   "D": [
+    {
+     "t": "Larynx"
+    }
+   ]
+  },
+  "retenir": "Axe viscéral du cou : larynx, trachée, œsophage, thyroïde.",
+  "nota": "L'axe viscéral est médian et antérieur au rachis. Il comprend les voies aériennes (larynx, trachée), la voie digestive (pharynx, œsophage) et les glandes thyroïde et parathyroïdes. Les vaisseaux forment de chaque côté un axe distinct.",
+  "doute": null
+ },
+ "U-275": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "selon le cours, c'est le plus volumineux, à comprendre dans le massif facial supérieur."
+   },
+   "B": {
+    "v": false,
+    "t": "le sinus maxillaire est au contraire le plus grand des sinus paranasaux."
+   },
+   "C": {
+    "v": false,
+    "t": "la mandibule porte aussi des dents : l'arcade dentaire inférieure."
+   },
+   "D": {
+    "v": true,
+    "t": "le maxillaire porte l'arcade dentaire supérieure et la mandibule l'inférieure."
+   },
+   "E": {
+    "v": false,
+    "t": "l'os zygomatique ne porte aucune dent."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "le plus volumineux"
+    }
+   ],
+   "B": [
+    {
+     "t": "le plus petit",
+     "fix": "le plus grand"
+    }
+   ],
+   "C": [
+    {
+     "t": "le seul os",
+     "fix": "l’un des deux os"
+    }
+   ],
+   "D": [
+    {
+     "t": "l’os mandibulaire"
+    }
+   ],
+   "E": [
+    {
+     "t": "l’os zygomatique",
+     "fix": "l’os mandibulaire"
+    }
+   ]
+  },
+  "retenir": "Maxillaire : porte les dents avec la mandibule et contient le plus grand sinus.",
+  "nota": "Le maxillaire est la pièce centrale du massif facial supérieur : il participe à l'orbite, aux fosses nasales et au palais. Il est creusé du volumineux sinus maxillaire et porte les dents supérieures, la mandibule portant les inférieures.",
+  "doute": "En anatomie générale, la mandibule est l'os le plus volumineux de la face (A). Le cours vise probablement le massif facial supérieur, où c'est le maxillaire : répondre vrai à l'examen."
+ },
+ "U-276": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "l'ethmoïde est un os impair et médian."
+   },
+   "B": {
+    "v": true,
+    "t": "profond et médian, il appartient au crâne et participe aussi au squelette de la face."
+   },
+   "C": {
+    "v": true,
+    "t": "il forme une partie de la voûte, des parois latérales et de la cloison des fosses nasales."
+   },
+   "D": {
+    "v": true,
+    "t": "par ses lames orbitaires, il participe à la paroi médiale des orbites."
+   },
+   "E": {
+    "v": false,
+    "t": "il ne prend aucune part aux parois de la cavité buccale."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "pair",
+     "fix": "impair"
+    }
+   ],
+   "B": [
+    {
+     "t": "profond et central"
+    },
+    {
+     "t": "constitution de la face"
+    }
+   ],
+   "C": [
+    {
+     "t": "fosses nasales"
+    }
+   ],
+   "D": [
+    {
+     "t": "cavités orbitaires"
+    }
+   ],
+   "E": [
+    {
+     "t": "la cavité buccales"
+    }
+   ]
+  },
+  "retenir": "Ethmoïde : impair, médian, entre fosses nasales et orbites, jamais dans la bouche.",
+  "nota": "L'ethmoïde est un os impair enclavé entre les deux orbites, au-dessus et autour des fosses nasales. Os du crâne par sa lame criblée, il complète aussi le squelette facial par sa lame perpendiculaire et ses labyrinthes.",
+  "doute": null
+ },
+ "U-277": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "il existe un os zygomatique droit et un gauche."
+   },
+   "B": {
+    "v": false,
+    "t": "l'os zygomatique ne participe pas aux parois de la cavité orale."
+   },
+   "C": {
+    "v": true,
+    "t": "il forme le relief de la pommette, de chaque côté du massif facial."
+   },
+   "D": {
+    "v": true,
+    "t": "le cours retient ses sutures avec le frontal, le maxillaire et le temporal."
+   },
+   "E": {
+    "v": false,
+    "t": "la suture avec le maxillaire est oubliée : le cours en retient trois."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "os pair"
+    }
+   ],
+   "B": [
+    {
+     "t": "cavité orale"
+    }
+   ],
+   "C": [
+    {
+     "t": "côtés du massif facial"
+    }
+   ],
+   "D": [
+    {
+     "t": "frontale, maxillaire et temporale"
+    }
+   ],
+   "E": [
+    {
+     "t": "2 sutures",
+     "fix": "3 sutures"
+    },
+    {
+     "t": "frontale et temporal",
+     "fix": "frontale, maxillaire et temporale"
+    }
+   ]
+  },
+  "retenir": "Zygomatique : pair, latéral, sutures frontale, maxillaire et temporale.",
+  "nota": "L'os zygomatique, os de la pommette, est pair et latéral. Il unit le maxillaire au frontal et au temporal, avec lequel il forme l'arcade zygomatique, et contribue à l'orbite, mais pas à la bouche.",
+  "doute": "En anatomie classique, le zygomatique s'articule aussi avec la grande aile du sphénoïde : il possède une quatrième suture, sphéno-zygomatique (D)."
+ },
+ "U-278": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "le cornet nasal inférieur est un os indépendant, présent de chaque côté."
+   },
+   "B": {
+    "v": false,
+    "t": "il occupe la partie inférieure de la paroi latérale, et non la partie supérieure."
+   },
+   "C": {
+    "v": true,
+    "t": "il appartient à la partie basse de la paroi latérale des fosses nasales."
+   },
+   "D": {
+    "v": true,
+    "t": "c'est une lame osseuse recourbée, tapissée d'une muqueuse au riche réseau veineux érectile."
+   },
+   "E": {
+    "v": false,
+    "t": "sa charpente est osseuse, et non cartilagineuse."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "os pair"
+    }
+   ],
+   "B": [
+    {
+     "t": "partie supérieure",
+     "fix": "partie inférieure"
+    }
+   ],
+   "C": [
+    {
+     "t": "partie inférieure"
+    }
+   ],
+   "D": [
+    {
+     "t": "lame osseuse"
+    },
+    {
+     "t": "muqueuse particulière érectile"
+    }
+   ],
+   "E": [
+    {
+     "t": "lame cartilagineuse",
+     "fix": "lame osseuse"
+    }
+   ]
+  },
+  "retenir": "Cornet inférieur : os pair, lame osseuse au bas de la paroi latérale, muqueuse érectile.",
+  "nota": "Le cornet inférieur est un os propre, contrairement aux cornets supérieur et moyen qui dépendent de l'ethmoïde. Fixé à la paroi latérale, il limite le méat inférieur ; sa muqueuse érectile réchauffe et humidifie l'air.",
+  "doute": null
+ },
+ "U-279": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "la base de l'orbite est antérieure : c'est son ouverture sur la face."
+   },
+   "B": {
+    "v": true,
+    "t": "les muscles oculomoteurs s'attachent sur les parois osseuses, surtout au fond de l'orbite."
+   },
+   "C": {
+    "v": false,
+    "t": "le sommet est postérieur, vers le canal optique."
+   },
+   "D": {
+    "v": false,
+    "t": "faux, puisque les propositions A et C sont inexactes."
+   },
+   "E": {
+    "v": true,
+    "t": "l'orbite est une pyramide à quatre parois, à base antérieure et sommet postérieur."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "base postérieure",
+     "fix": "base antérieure"
+    }
+   ],
+   "B": [
+    {
+     "t": "muscles oculomoteurs"
+    }
+   ],
+   "C": [
+    {
+     "t": "sommet antérieur",
+     "fix": "sommet postérieur"
+    }
+   ],
+   "E": [
+    {
+     "t": "pyramide quadrangulaire"
+    }
+   ]
+  },
+  "retenir": "Orbite : pyramide quadrangulaire, base en avant, sommet en arrière.",
+  "nota": "L'orbite osseuse est une cavité en pyramide à quatre parois qui loge le globe oculaire et ses annexes. Elle s'ouvre en avant par sa base ; son sommet postérieur donne attache à la plupart des muscles moteurs de l'œil.",
+  "doute": null
+ },
+ "U-280": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "le lacrymal est un petit os pair, le plus petit cité par le cours."
+   },
+   "B": {
+    "v": false,
+    "t": "c'est l'inverse : il participe à la paroi médiale de l'orbite et à la paroi latérale de la cavité nasale."
+   },
+   "C": {
+    "v": true,
+    "t": "c'est une mince lamelle quadrilatère, avec deux faces et quatre bords."
+   },
+   "D": {
+    "v": false,
+    "t": "faux, car les propositions A et C sont exactes."
+   },
+   "E": {
+    "v": false,
+    "t": "faux, puisque la proposition B est inexacte."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "petit os pair"
+    }
+   ],
+   "B": [
+    {
+     "t": "latérale de l' orbite",
+     "fix": "médiale de l' orbite"
+    },
+    {
+     "t": "médiale de la cavité nasale",
+     "fix": "latérale de la cavité nasale"
+    }
+   ],
+   "C": [
+    {
+     "t": "2 faces et 4 bords"
+    }
+   ]
+  },
+  "retenir": "Lacrymal : petit os pair, paroi médiale de l'orbite et latérale du nez, deux faces, quatre bords.",
+  "nota": "L'os lacrymal est une fine lame placée entre l'orbite et la fosse nasale : sa position explique son rôle dans les deux parois et le passage des larmes vers le nez par la gouttière lacrymale.",
+  "doute": null
+ },
+ "U-281": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "l'os zygomatique forme la partie latérale du plancher de l'orbite."
+   },
+   "B": {
+    "v": false,
+    "t": "l'os hyoïde est situé dans le cou et ne touche pas l'orbite."
+   },
+   "C": {
+    "v": false,
+    "t": "faux, car l'os hyoïde ne participe pas à l'orbite."
+   },
+   "D": {
+    "v": true,
+    "t": "la face orbitaire du maxillaire constitue l'essentiel du plancher."
+   },
+   "E": {
+    "v": false,
+    "t": "faux, puisque les propositions A et D sont exactes."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "os zygomatique"
+    }
+   ],
+   "D": [
+    {
+     "t": "os maxillaire"
+    }
+   ]
+  },
+  "retenir": "Plancher de l'orbite : maxillaire surtout, et zygomatique.",
+  "nota": "Le plancher de l'orbite sépare l'œil du sinus maxillaire. Il est formé surtout par le maxillaire, complété en dehors par le zygomatique et tout au fond par une petite surface de l'os palatin.",
+  "doute": null
+ },
+ "U-282": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "le palatin participe au palais osseux par sa lame horizontale."
+   },
+   "B": {
+    "v": false,
+    "t": "il forme le tiers postérieur du palais, vu côté buccal par sa face inférieure, et non le tiers antérieur."
+   },
+   "C": {
+    "v": true,
+    "t": "la face supérieure de sa lame horizontale constitue l'arrière du plancher des fosses nasales."
+   },
+   "D": {
+    "v": true,
+    "t": "la face inférieure de sa lame horizontale forme la partie postérieure du palais osseux."
+   },
+   "E": {
+    "v": false,
+    "t": "il constitue bien la partie postérieure du plancher nasal."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "Ne participe pas",
+     "fix": "Participe"
+    }
+   ],
+   "B": [
+    {
+     "t": "tiers antérieur",
+     "fix": "tiers postérieur"
+    },
+    {
+     "t": "face supérieure",
+     "fix": "face inférieure"
+    }
+   ],
+   "C": [
+    {
+     "t": "partie postérieure"
+    },
+    {
+     "t": "plancher nasal"
+    }
+   ],
+   "D": [
+    {
+     "t": "tiers postérieur"
+    },
+    {
+     "t": "face inférieure"
+    }
+   ],
+   "E": [
+    {
+     "t": "Ne constitue pas",
+     "fix": "Constitue"
+    }
+   ]
+  },
+  "retenir": "Lame horizontale du palatin : arrière du palais dessous, arrière du plancher nasal dessus.",
+  "nota": "Le palais osseux est aussi le plancher des fosses nasales. Les processus palatins des maxillaires en forment la partie antérieure et les lames horizontales des palatins la partie postérieure : une même lame a une face buccale et une face nasale.",
+  "doute": null
+ },
+ "U-284": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "le vomer est un petit os impair et médian."
+   },
+   "B": {
+    "v": true,
+    "t": "c'est un os unique, mince, situé sur la ligne médiane."
+   },
+   "C": {
+    "v": true,
+    "t": "il forme la partie postéro-inférieure de la cloison nasale, paroi médiale de chaque fosse."
+   },
+   "D": {
+    "v": false,
+    "t": "c'est une simple lame quadrilatère, avec deux faces et quatre bords."
+   },
+   "E": {
+    "v": false,
+    "t": "faux, car les propositions B et C sont exactes."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "Grand os pair",
+     "fix": "Petit os impair"
+    }
+   ],
+   "B": [
+    {
+     "t": "os impair"
+    }
+   ],
+   "C": [
+    {
+     "t": "paroi médiale"
+    }
+   ],
+   "D": [
+    {
+     "t": "un corps, 4 faces, 3 bords, 3 processus",
+     "fix": "2 faces et 4 bords"
+    }
+   ]
+  },
+  "retenir": "Vomer : petit os impair de la cloison nasale.",
+  "nota": "Le vomer est une lame osseuse médiane qui, avec la lame perpendiculaire de l'ethmoïde et le cartilage septal, forme la cloison des fosses nasales. Il en occupe la partie postérieure et inférieure.",
+  "doute": null
+ },
+ "U-285": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "le foramen infra-orbitaire s'ouvre sur la face antéro-latérale du maxillaire, sous le rebord de l'orbite."
+   },
+   "B": {
+    "v": false,
+    "t": "la face supérieure, orbitaire, porte le sillon et le canal infra-orbitaires, mais pas le trou."
+   },
+   "C": {
+    "v": false,
+    "t": "la face postérieure, infra-temporale, porte les foramens alvéolaires, pas le trou sous-orbitaire."
+   },
+   "D": {
+    "v": false,
+    "t": "la face médiale, nasale, porte le hiatus du sinus maxillaire."
+   },
+   "E": {
+    "v": false,
+    "t": "faux, puisque la proposition A est exacte."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "Antéro-latéral"
+    }
+   ]
+  },
+  "retenir": "Le trou sous-orbitaire s'ouvre sur la face antéro-latérale du maxillaire.",
+  "nota": "Le nerf infra-orbitaire, branche du maxillaire (V2), chemine dans le plancher de l'orbite, par un sillon puis un canal, avant de sortir à la face antérieure du maxillaire pour innerver la joue et la lèvre supérieure.",
+  "doute": null
+ },
+ "U-286": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "ils sont au contraire légers, grâce à leurs lames minces et à leurs sinus."
+   },
+   "B": {
+    "v": false,
+    "t": "certains sont pairs, d'autres impairs comme le vomer et la mandibule."
+   },
+   "C": {
+    "v": false,
+    "t": "certains os du crâne, comme le frontal, le sphénoïde et l'ethmoïde, participent aussi à la face."
+   },
+   "D": {
+    "v": true,
+    "t": "le vomer est unique et médian."
+   },
+   "E": {
+    "v": true,
+    "t": "leur minceur et leurs cavités pneumatiques les rendent légers."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "lourdes",
+     "fix": "légers"
+    }
+   ],
+   "B": [
+    {
+     "t": "tous impairs",
+     "fix": "pairs ou impairs"
+    }
+   ],
+   "C": [
+    {
+     "t": "ne participent qu’à la formation du crâne",
+     "fix": "participent aussi à la face"
+    }
+   ],
+   "D": [
+    {
+     "t": "os impair"
+    }
+   ],
+   "E": [
+    {
+     "t": "légers"
+    }
+   ]
+  },
+  "retenir": "Os de la face : légers, pairs sauf vomer et mandibule, complétés par des os du crâne.",
+  "nota": "Le squelette facial associe des os pairs et deux os impairs. Sa légèreté vient de ses lames fines et de ses sinus. Il n'est pas isolé : frontal, sphénoïde et ethmoïde, os du crâne, complètent les orbites et les fosses nasales.",
+  "doute": null
+ },
+ "U-287": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "le zygomatique et le vomer ne portent aucune dent."
+   },
+   "B": {
+    "v": true,
+    "t": "les dents inférieures sont sur la mandibule, les supérieures sur le maxillaire."
+   },
+   "C": {
+    "v": false,
+    "t": "l'occipital est un os du crâne qui ne participe pas à la face."
+   },
+   "D": {
+    "v": true,
+    "t": "sphénoïde, ethmoïde et frontal sont des os crâniens contribuant aussi au squelette facial."
+   },
+   "E": {
+    "v": true,
+    "t": "le massif facial compte 13 os, auxquels s'ajoute la mandibule, soit 14."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "L'os zygomatique et l'os vomer",
+     "fix": "La mandibule et le maxillaire"
+    }
+   ],
+   "B": [
+    {
+     "t": "portent les dents"
+    }
+   ],
+   "C": [
+    {
+     "t": "l'os occipital",
+     "fix": "le maxillaire"
+    }
+   ],
+   "D": [
+    {
+     "t": "sphénoïdal"
+    },
+    {
+     "t": "ethmoïdal et l'os frontal"
+    }
+   ],
+   "E": [
+    {
+     "t": "14 os"
+    }
+   ]
+  },
+  "retenir": "Face : 14 os (13 du massif et la mandibule) ; dents sur maxillaire et mandibule.",
+  "nota": "La face comprend le massif facial supérieur et la mandibule, soit quatorze os. Seuls le maxillaire et la mandibule portent les dents. Frontal, sphénoïde et ethmoïde sont des os du crâne qui complètent la face, contrairement à l'occipital.",
+  "doute": null
+ },
+ "U-288": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "ils sont au nombre de 14 ; 8 est le nombre des os du crâne cérébral."
+   },
+   "B": {
+    "v": true,
+    "t": "leurs lames fines et leurs sinus les rendent légers."
+   },
+   "C": {
+    "v": false,
+    "t": "le vomer et la mandibule sont impairs et médians."
+   },
+   "D": {
+    "v": false,
+    "t": "ils délimitent, avec certains os du crâne, plus de deux cavités : orbites, cavité nasale et cavité orale."
+   },
+   "E": {
+    "v": false,
+    "t": "le temporal est un os du crâne ; la face comprend le massif facial et la mandibule."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "8",
+     "fix": "14"
+    }
+   ],
+   "B": [
+    {
+     "t": "légers"
+    }
+   ],
+   "C": [
+    {
+     "t": "tous pairs et symétriques",
+     "fix": "pairs ou impairs"
+    }
+   ],
+   "D": [
+    {
+     "t": "2 cavités",
+     "fix": "plusieurs cavités"
+    }
+   ],
+   "E": [
+    {
+     "t": "et temporal",
+     "fix": "et la mandibule"
+    }
+   ]
+  },
+  "retenir": "14 os de la face, légers, limitant orbites, cavité nasale et cavité orale.",
+  "nota": "Le squelette de la face entoure les orbites, les fosses nasales et la bouche. Il se compose du massif facial supérieur et de la mandibule, avec des os presque tous pairs et une structure légère, creusée de sinus.",
+  "doute": null
+ },
+ "U-289": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "la mandibule est l'unique os du bas de la face."
+   },
+   "B": {
+    "v": false,
+    "t": "elle a un corps et deux branches montantes (ramus), une de chaque côté."
+   },
+   "C": {
+    "v": true,
+    "t": "chaque ramus est une lame quadrilatère à quatre bords."
+   },
+   "D": {
+    "v": true,
+    "t": "selon le cours, le bord inférieur du ramus répond à l'angle mandibulaire."
+   },
+   "E": {
+    "v": false,
+    "t": "le foramen mandibulaire s'ouvre au centre de la face médiale du ramus."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "Os impair"
+    },
+    {
+     "t": "partie inférieure de la face"
+    }
+   ],
+   "B": [
+    {
+     "t": "3 branches montantes",
+     "fix": "2 branches montantes"
+    }
+   ],
+   "C": [
+    {
+     "t": "4 bords"
+    }
+   ],
+   "D": [
+    {
+     "t": "angle de la mandibule"
+    }
+   ],
+   "E": [
+    {
+     "t": "face latérale",
+     "fix": "face médiale"
+    }
+   ]
+  },
+  "retenir": "Mandibule : un corps, deux ramus à quatre bords, foramen mandibulaire sur la face médiale.",
+  "nota": "La mandibule, impaire, a un corps horizontal en fer à cheval et deux ramus verticaux. L'angle marque la jonction entre corps et ramus. La face médiale du ramus porte le foramen mandibulaire, entrée du nerf alvéolaire inférieur.",
+  "doute": "Classiquement, l'angle de la mandibule est à la jonction du bord postérieur du ramus et du bord inférieur, plutôt que le bord inférieur du ramus à lui seul (D)."
+ },
+ "U-290": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "le frontal appartient au crâne et forme aussi le toit des orbites."
+   },
+   "B": {
+    "v": true,
+    "t": "le sphénoïde, os de la base du crâne, participe aux orbites et aux fosses nasales."
+   },
+   "C": {
+    "v": false,
+    "t": "le zygomatique est un os propre de la face, pas un os de jonction crâne-face."
+   },
+   "D": {
+    "v": true,
+    "t": "l'ethmoïde appartient au crâne et participe aux orbites et aux fosses nasales."
+   },
+   "E": {
+    "v": false,
+    "t": "le maxillaire est un os exclusivement facial."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "frontale"
+    }
+   ],
+   "B": [
+    {
+     "t": "sphénoïdal"
+    }
+   ],
+   "D": [
+    {
+     "t": "ethmoïdal"
+    }
+   ]
+  },
+  "retenir": "Os frontières crâne-face : frontal, sphénoïde, ethmoïde.",
+  "nota": "Les os frontières sont des os du crâne qui contribuent aussi à la face : frontal en haut, ethmoïde au centre, sphénoïde en arrière. Zygomatique et maxillaire s'articulent avec eux mais appartiennent au seul massif facial.",
+  "doute": null
+ },
+ "U-291": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "selon le cours, c'est le plus volumineux, à comprendre dans le massif facial supérieur."
+   },
+   "B": {
+    "v": false,
+    "t": "la mandibule porte elle aussi des dents."
+   },
+   "C": {
+    "v": false,
+    "t": "il contient un sinus, le sinus maxillaire."
+   },
+   "D": {
+    "v": true,
+    "t": "le sinus maxillaire est creusé dans le corps de l'os."
+   },
+   "E": {
+    "v": true,
+    "t": "l'arcade supérieure est portée par le maxillaire, l'inférieure par la mandibule."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "le plus volumineux"
+    }
+   ],
+   "B": [
+    {
+     "t": "le seul os",
+     "fix": "l’un des deux os"
+    }
+   ],
+   "C": [
+    {
+     "t": "N’a pas de sinus",
+     "fix": "A un sinus"
+    }
+   ],
+   "D": [
+    {
+     "t": "sinus maxillaire"
+    }
+   ],
+   "E": [
+    {
+     "t": "dents avec la mandibule"
+    }
+   ]
+  },
+  "retenir": "Maxillaire : sinus maxillaire et dents supérieures ; mandibule : dents inférieures.",
+  "nota": "Le maxillaire forme l'essentiel du massif facial supérieur. Son corps est évidé par le sinus maxillaire et son processus alvéolaire porte les dents supérieures. La mandibule, mobile, porte l'arcade inférieure.",
+  "doute": "La mandibule est classiquement plus volumineuse que le maxillaire (A), qui ne l'est que dans le massif facial supérieur. C'est une convention répétée du cours."
+ },
+ "U-292": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "la cavité nasale est divisée par la cloison en deux fosses nasales, et non trois."
+   },
+   "B": {
+    "v": true,
+    "t": "chaque fosse a quatre parois : supérieure, inférieure, médiale et latérale."
+   },
+   "C": {
+    "v": false,
+    "t": "selon le cours, c'est faux : les deux orifices principaux ne sont pas les seuls, sinus et conduit lacrymo-nasal s'y ouvrent aussi."
+   },
+   "D": {
+    "v": false,
+    "t": "on en décrit quatre, et non six."
+   },
+   "E": {
+    "v": true,
+    "t": "les deux orifices principaux sont l'antérieur, vers la face, et le postérieur, la choane, vers le pharynx."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "3 fosses",
+     "fix": "2 fosses"
+    }
+   ],
+   "B": [
+    {
+     "t": "4 parois"
+    }
+   ],
+   "C": [
+    {
+     "t": "Que 2 orifices",
+     "fix": "plusieurs orifices"
+    }
+   ],
+   "D": [
+    {
+     "t": "6 parois",
+     "fix": "4 parois"
+    }
+   ],
+   "E": [
+    {
+     "t": "2 orifices principales"
+    }
+   ]
+  },
+  "retenir": "Deux fosses nasales, quatre parois chacune, deux orifices principaux.",
+  "nota": "La cloison divise la cavité nasale en deux fosses, chacune limitée par une voûte, un plancher, une paroi septale et une paroi latérale. L'air entre par l'orifice antérieur et sort par la choane, tandis que d'autres petits orifices drainent sinus et larmes.",
+  "doute": null
+ },
+ "U-293": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "la vue est la fonction de l'œil."
+   },
+   "B": {
+    "v": true,
+    "t": "la cochlée de l'oreille interne assure l'audition."
+   },
+   "C": {
+    "v": true,
+    "t": "le vestibule et les canaux semi-circulaires renseignent sur l'équilibre."
+   },
+   "D": {
+    "v": false,
+    "t": "le goût dépend des bourgeons gustatifs, surtout de la langue."
+   },
+   "E": {
+    "v": false,
+    "t": "la respiration relève de l'appareil respiratoire."
+   }
+  },
+  "hl": {
+   "B": [
+    {
+     "t": "audition"
+    }
+   ],
+   "C": [
+    {
+     "t": "équilibre"
+    }
+   ]
+  },
+  "retenir": "Oreille : audition (cochlée) et équilibre (vestibule).",
+  "nota": "L'oreille a trois parties : externe, moyenne et interne. Les deux premières conduisent le son ; l'oreille interne le transforme en influx dans la cochlée et détecte aussi la position et les mouvements de la tête par l'appareil vestibulaire.",
+  "doute": null
+ },
+ "U-294": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "le bord supérieur du corps porte les alvéoles des dents inférieures."
+   },
+   "B": {
+    "v": false,
+    "t": "la protubérance mentonnière est sur la face latérale (externe) du corps, en avant sur la ligne médiane."
+   },
+   "C": {
+    "v": true,
+    "t": "d'arrière en avant : processus condylaire, incisure mandibulaire, processus coronoïde."
+   },
+   "D": {
+    "v": true,
+    "t": "le ptérygoïdien médial s'attache à la face médiale du ramus, près de l'angle."
+   },
+   "E": {
+    "v": false,
+    "t": "le masséter s'insère sur la face latérale du ramus, et non sur la face médiale."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "alvéolo-dentaire"
+    }
+   ],
+   "B": [
+    {
+     "t": "face médiale",
+     "fix": "face latérale"
+    }
+   ],
+   "C": [
+    {
+     "t": "condyle"
+    },
+    {
+     "t": "processus coronoïde"
+    }
+   ],
+   "D": [
+    {
+     "t": "face médiale"
+    },
+    {
+     "t": "deux branches montantes"
+    }
+   ],
+   "E": [
+    {
+     "t": "face médiale",
+     "fix": "face latérale"
+    }
+   ]
+  },
+  "retenir": "Ramus : masséter en dehors, ptérygoïdien médial en dedans.",
+  "nota": "Le corps de la mandibule porte les dents en haut et le menton en avant, sur sa face externe. Le ramus se termine par le condyle et le processus coronoïde ; masséter et ptérygoïdien médial forment une sangle de part et d'autre de l'angle.",
+  "doute": null
+ },
+ "U-295": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "les proportions sont inversées : le maxillaire forme les 2/3 antérieurs et les palatins le 1/3 postérieur."
+   },
+   "B": {
+    "v": true,
+    "t": "les processus palatins des maxillaires forment les 2/3 antérieurs, les lames horizontales des palatins le 1/3 postérieur."
+   },
+   "C": {
+    "v": false,
+    "t": "ce sont les processus palatins du maxillaire, et non les processus orbitaires."
+   },
+   "D": {
+    "v": false,
+    "t": "ce sont les lames horizontales des palatins ; les lames verticales participent à la paroi latérale."
+   },
+   "E": {
+    "v": false,
+    "t": "faux, puisque la proposition B est exacte."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "1/3 ant",
+     "fix": "2/3 ant"
+    },
+    {
+     "t": "2/3 post",
+     "fix": "1/3 post"
+    }
+   ],
+   "B": [
+    {
+     "t": "processus palatin du maxillaire"
+    },
+    {
+     "t": "lames horizontales"
+    }
+   ],
+   "C": [
+    {
+     "t": "processus orbitaires",
+     "fix": "processus palatins"
+    }
+   ],
+   "D": [
+    {
+     "t": "lames verticales",
+     "fix": "lames horizontales"
+    }
+   ]
+  },
+  "retenir": "Plancher nasal : 2/3 processus palatins des maxillaires, 1/3 lames horizontales des palatins.",
+  "nota": "La paroi inférieure des fosses nasales est le dessus du palais osseux. En avant, les processus palatins des deux maxillaires ; en arrière, les lames horizontales des deux palatins. Les lames perpendiculaires de ces derniers montent dans la paroi latérale.",
+  "doute": null
+ }
+}

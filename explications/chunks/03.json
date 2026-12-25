@@ -1,0 +1,635 @@
+[
+ {
+  "id": "U-75",
+  "chapitre": "La cavité orale",
+  "enonce": "Qu'est-ce qui divise la cavité orale en deux parties distinctes?",
+  "options": {
+   "A": "La lèvre supérieure",
+   "B": "L'arcade dentaire",
+   "C": "Le palais",
+   "D": "La langue",
+   "E": "Les amygdales palatines"
+  },
+  "cle_pdf": [
+   "B"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-76",
+  "chapitre": "La cavité orale",
+  "enonce": "Quelle est la fonction principale de la cavité orale?",
+  "options": {
+   "A": "Mastication",
+   "B": "Déglutition",
+   "C": "Phonation",
+   "D": "Toutes les réponses sont justes",
+   "E": "Les glandes salivaires"
+  },
+  "cle_pdf": [
+   "D"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-77",
+  "chapitre": "La cavité orale",
+  "enonce": "Comment est limitée la fente orale antérieurement?",
+  "options": {
+   "A": "Par les commissures labiales",
+   "B": "Par les incisives centrales supérieures",
+   "C": "Par les incisives centrales inférieures",
+   "D": "Par les canines supérieures et inférieures",
+   "E": "Par le frein labial"
+  },
+  "cle_pdf": [
+   "A"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-78",
+  "chapitre": "La cavité orale",
+  "enonce": "Qu'est-ce qui limite l'isthme du gosier en bas?",
+  "options": {
+   "A": "Le sillon terminal de la langue",
+   "B": "Le sillon lingual",
+   "C": "Les arcades palato-glosses",
+   "D": "Le muscle buccinateur",
+   "E": "Les glandes sublinguales"
+  },
+  "cle_pdf": [
+   "A"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-79",
+  "chapitre": "La cavité orale",
+  "enonce": "Quelle glande est située de chaque côté du plancher oral, sous la muqueuse?",
+  "options": {
+   "A": "Glandes parotides",
+   "B": "Glandes sublinguales",
+   "C": "Glandes sous-maxillaires",
+   "D": "Glandes salivaires accessoires",
+   "E": "Les amygdales palatines"
+  },
+  "cle_pdf": [
+   "B"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-82",
+  "chapitre": "La cavité orale",
+  "enonce": "Quel nerf est responsable de l'innervation motrice de la langue?",
+  "options": {
+   "A": "Nerf facial (VII)",
+   "B": "Nerf hypoglosse (XII)",
+   "C": "Nerf lingual (V3)",
+   "D": "Nerf glossopharyngien (IX)",
+   "E": "Les nerfs du cou"
+  },
+  "cle_pdf": [
+   "B"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-84",
+  "chapitre": "La cavité orale",
+  "enonce": "Quel est le principal constituant du plancher oral?",
+  "options": {
+   "A": "Muscle buccinateur",
+   "B": "Langue",
+   "C": "Membrane hyo-glossienne",
+   "D": "Muscle génio-hyoïdien",
+   "E": "Les amygdales palatines"
+  },
+  "cle_pdf": [
+   "D"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-86",
+  "chapitre": "La cavité orale",
+  "enonce": "Concernant les parois de la cavité orale:",
+  "options": {
+   "A": "La paroi antérieure est formée par l'isthme du gosier",
+   "B": "La paroi postérieure est formée par l'isthme du gosier",
+   "C": "La muqueuse tapisse la face interne des 2 parois latérales",
+   "D": "Les joues constituent les 2 parois latérales et font partie aussi de la paroi postérieure",
+   "E": "La paroi supérieure est formée seulement par les 2 processus palatins du maxillaire"
+  },
+  "cle_pdf": [
+   "B",
+   "C"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-87",
+  "chapitre": "La cavité orale",
+  "enonce": "Concernant la configuration externe de la langue:",
+  "options": {
+   "A": "La face supérieure est convexe et en rapport avec le palais",
+   "B": "La muqueuse de la face supérieure est en continuité avec celle du plancher",
+   "C": "Le sommet du V lingual forme le foramen caecum",
+   "D": "La racine de la langue se fixe sur l’os hyoïde",
+   "E": "La langue fixe correspond à la partie orale"
+  },
+  "cle_pdf": [
+   "A",
+   "C",
+   "D"
+  ],
+  "avis_relecteur": "Le foramen caecum siège au sommet du V ; « forme » est approximatif. Le fichier se contredit : C cochée ici, même phrase non cochée en U-89 D."
+ },
+ {
+  "id": "U-88",
+  "chapitre": "La cavité orale",
+  "enonce": "Concernant le plancher oral :",
+  "options": {
+   "A": "Délimité par la concavité de l’os maxillaire",
+   "B": "La langue repose sur les muscles du plancher",
+   "C": "Le plancher présente une seule glande sublinguale",
+   "D": "Le muscle mylo-hyoïdien est renforcé en haut par le muscle digastrique",
+   "E": "Aucune proposition n’est correcte"
+  },
+  "cle_pdf": [
+   "B"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-89",
+  "chapitre": "La cavité orale",
+  "enonce": "Concernant la phase supérieure de la languE-",
+  "options": {
+   "A": "Elle est concave",
+   "B": "On retrouve le V Lingual Au niveau du son 1/3 postérieur",
+   "C": "Elle est en rapport avec le plancher.",
+   "D": "Le sommet du V Lingual forme le foramencaecum .",
+   "E": "Son sommet forme la caroncule ."
+  },
+  "cle_pdf": [
+   "B"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-90",
+  "chapitre": "La cavité orale",
+  "enonce": "Concernant la configuration externe de la langue :",
+  "options": {
+   "A": "La langue présente un sommet postérieur et une base antérieure",
+   "B": "Le dos de la langue est en rapport avec le plancher oral",
+   "C": "La face inférieure de la langue est en rapport avec le palais",
+   "D": "Le face inférieure présente le frein de la langue",
+   "E": "Le pied du frein lingual est aussi appelé caroncule"
+  },
+  "cle_pdf": [
+   "D",
+   "E"
+  ],
+  "avis_relecteur": "La caroncule sublinguale est le tubercule de chaque côté du pied du frein (abouchement du conduit sub-mandibulaire), pas le pied lui-même. Dépend de la formulation du cours."
+ },
+ {
+  "id": "U-91",
+  "chapitre": "La cavité orale",
+  "enonce": "Concernant les parois de la cavité orale :",
+  "options": {
+   "A": "Les 2 lèvres de la paroi antérieure se réunissent par les commissures labiales",
+   "B": "Le plancher oral fait partie de la paroi inférieure",
+   "C": "La langue fait partie de la paroi antérieure",
+   "D": "L'armature des joues est formée par un muscle buccinateur",
+   "E": "La face externe exo-buccale présente 2 parties : une blanche et l'autre rouge"
+  },
+  "cle_pdf": [
+   "A",
+   "B",
+   "D",
+   "E"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-92",
+  "chapitre": "La cavité orale",
+  "enonce": "Généralités sur la cavité orale :",
+  "options": {
+   "A": "La cavité orale présente 6 parois",
+   "B": "La face externe exo-buccale de la paroi antérieure présente 1 partie rouge et 1 partie blanche =vermillon",
+   "C": "La paroi postérieure présente l’isthme du gosier",
+   "D": "La paroi supérieure forme seulement la face inférieure des 2 processus palatins du maxillaire .",
+   "E": "Toutes les réponses sont justes"
+  },
+  "cle_pdf": [
+   "A",
+   "C"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-93",
+  "chapitre": "La cavité orale",
+  "enonce": "Concernant la cavité orale",
+  "options": {
+   "A": "Elle compte parmi ses rôles la mastication",
+   "B": "Elle constitue la partie initiale de l'appareil respiratoire",
+   "C": "Elle ne permet pas la gustation",
+   "D": "Le vestibule oral en fait partie",
+   "E": "Une seule proposition est correcte"
+  },
+  "cle_pdf": [
+   "A",
+   "D"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-94",
+  "chapitre": "La cavité orale",
+  "enonce": "Pour la constitution :",
+  "options": {
+   "A": "le squelette ostéo fibreux comprend l’os hyoïde, la membrane hyo-glossienne et le septum lingual",
+   "B": "les muscles de la langue comprennent 1 muscle pair et 8 muscles impairs",
+   "C": "les 2 principaux muscles de la langue sont :génio-glosse et stylo glosse",
+   "D": "Au niveau du 1/3 post de la muqueuse : la muqueuse mamelonnée est soulevée par du tissus lymphoïde appelé: amygdale lingual",
+   "E": "une seule proposition est correcte"
+  },
+  "cle_pdf": [
+   "A",
+   "D"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-95",
+  "chapitre": "Les muscles de la face",
+  "enonce": "Quels sont les caractères communs des muscles peauciers",
+  "options": {
+   "A": "muscle superficiel de la mimique",
+   "B": "Innervés par le nerf facial (VII)",
+   "C": "innervés par le nerf oculomoteur externe",
+   "D": "Péri-orificiels",
+   "E": "Toutes les réponses ci-dessus"
+  },
+  "cle_pdf": [
+   "A",
+   "B",
+   "D"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-96",
+  "chapitre": "Les muscles de la face",
+  "enonce": "Quel muscle ferme la fente palpébrale et protège l'œil des agressions mécaniques et lumineuses ?",
+  "options": {
+   "A": "Muscle orbiculaire de l'œil",
+   "B": "Muscle occipito-frontal",
+   "C": "Muscle corrugateur",
+   "D": "Muscle auriculaire antérieur",
+   "E": "Aucune des réponses ci-dessus"
+  },
+  "cle_pdf": [
+   "A"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-97",
+  "chapitre": "Les muscles de la face",
+  "enonce": "Quel muscle plisse le front en soulevant les sourcils et détermine les rides horizontales du front ?",
+  "options": {
+   "A": "Muscle orbiculaire de l'œil",
+   "B": "Muscle occipito-frontal",
+   "C": "Muscle corrugateur",
+   "D": "Muscle procérus",
+   "E": "Aucune des réponses ci-dessus"
+  },
+  "cle_pdf": [
+   "B"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-98",
+  "chapitre": "Les muscles de la face",
+  "enonce": "Quel est le rôle principal des muscles auriculaires externes chez l'homme ?",
+  "options": {
+   "A": "Protéger l'oreille contre les agressions sonores",
+   "B": "Orienter l'auricule",
+   "C": "Aider à l'audition",
+   "D": "C’est un muscle très développée chez l’homme",
+   "E": "C’est un muscle très développée chez l’animal"
+  },
+  "cle_pdf": [
+   "B",
+   "E"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-99",
+  "chapitre": "Les muscles de la face",
+  "enonce": "Quel muscle est responsable de l'expression du dégoût en plissant la peau du nez?",
+  "options": {
+   "A": "Muscle procerus",
+   "B": "Muscle nasal",
+   "C": "Muscle abaisseur du septum nasal",
+   "D": "Muscle occipito-frontal",
+   "E": "Aucune des réponses ci-dessus"
+  },
+  "cle_pdf": [
+   "A"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-100",
+  "chapitre": "Les muscles de la face",
+  "enonce": "les muscles grand et petit zygomatique :",
+  "options": {
+   "A": "Sont responsables du demi-sourire",
+   "B": "Sont responsables du sourire appuyé forcée",
+   "C": "Sont partis des muscles supraoraux",
+   "D": "Font partis des muscles infra-oraux",
+   "E": "Font partis des muscles latéraux oraux"
+  },
+  "cle_pdf": [
+   "B",
+   "C"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-101",
+  "chapitre": "Les muscles de la face",
+  "enonce": "la contraction répétée des muscles peauciers :",
+  "options": {
+   "A": "sont à l’origine d’une paralysie hémifaciale",
+   "B": "sont à l’origine des rides",
+   "C": "peuvent être traités par la chirurgie",
+   "D": "peuvent être traités par la toxine botulique (botox)",
+   "E": "peuvent être traités par une paralysie sectorielle des muscles peauciers"
+  },
+  "cle_pdf": [
+   "B",
+   "D",
+   "E"
+  ],
+  "avis_relecteur": "B, D, E sont vraies. Les rides peuvent aussi se traiter chirurgicalement (lifting), donc C est défendable ; le cours semble ne retenir que la toxine botulique."
+ },
+ {
+  "id": "U-102",
+  "chapitre": "Les muscles de la face",
+  "enonce": "les muscles profonds :",
+  "options": {
+   "A": "sont les muscles masticateurs",
+   "B": "sont les muscles de la fente orale",
+   "C": "sont des muscles abaisseurs du septum nasal",
+   "D": "mobilisent l’articulation temporo-mandibulaire",
+   "E": "participent à la mastication et à la parole"
+  },
+  "cle_pdf": [
+   "A",
+   "D",
+   "E"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-103",
+  "chapitre": "Les muscles de la face",
+  "enonce": "Le muscle masséter :",
+  "options": {
+   "A": "fait partie des muscles profonds",
+   "B": "fait partie des muscles masticateurs",
+   "C": "est tendu obliquement depuis le zygoma jusqu’à la face externe de l’angle mandibulaire",
+   "D": "a pour action élever la mandibule",
+   "E": "permet l’expression du visage"
+  },
+  "cle_pdf": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-104",
+  "chapitre": "Les muscles de la face",
+  "enonce": "Quels sont les muscles qui font partis des muscles masticateurs :",
+  "options": {
+   "A": "muscle temporal",
+   "B": "muscle masséter",
+   "C": "muscle ptérygoïdien médial",
+   "D": "muscle nasal",
+   "E": "muscle orbiculaire de la bouche"
+  },
+  "cle_pdf": [
+   "A",
+   "B",
+   "C"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-105",
+  "chapitre": "Les muscles de la face",
+  "enonce": "Les muscles peauciers comprennent :",
+  "options": {
+   "A": "Les muscles de l'oreille externe",
+   "B": "Les muscles de la pyramide nasale",
+   "C": "Les muscles masticateurs",
+   "D": "Les muscles de la fente palpébrale",
+   "E": "Les muscles de la fente orale"
+  },
+  "cle_pdf": [
+   "A",
+   "B",
+   "D",
+   "E"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-106",
+  "chapitre": "Les muscles de la face",
+  "enonce": "Le muscle orbiculaire de l'oeil :",
+  "options": {
+   "A": "Fait partie des muscles profonds delaface",
+   "B": "Sacontractionrépétéedéterminelesridesdelapatted'oie",
+   "C": "Est un muscle impair",
+   "D": "Est Un Muscle La Fente Palpébrale",
+   "E": "Ils sont péri-orificiels, situées autour des cavités internes de la face"
+  },
+  "cle_pdf": [
+   "B",
+   "D"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-107",
+  "chapitre": "Les muscles de la face",
+  "enonce": "Muscle Occipito-Frontal :",
+  "options": {
+   "A": "Muscle déterminant les rides verticales du front",
+   "B": "Muscle déterminant les rides horizontales du front",
+   "C": "Est un muscle digastrique aplati avec un ventre antérieur frontal uniquement",
+   "D": "Est le seul muscle non peauciers de la face",
+   "E": "Possède un ventre antérieur frontal et un ventre postérieur occipital"
+  },
+  "cle_pdf": [
+   "B",
+   "E"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-108",
+  "chapitre": "Les muscles de la face",
+  "enonce": "Muscle Corrugateur :",
+  "options": {
+   "A": "Estlemuscledelamoue,il abaisse et éverse la lèvre inférieure",
+   "B": "Rapproche les sourcils en délimitant les rides verticales du front",
+   "C": "Il est impair",
+   "D": "Est le muscle de l’air sévère",
+   "E": "Est un muscle de la fente orale"
+  },
+  "cle_pdf": [
+   "B",
+   "D"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-109",
+  "chapitre": "Les muscles de la face",
+  "enonce": "Les muscles de l’oreille externe comprennent :",
+  "options": {
+   "A": "Muscle auriculaire antérieur",
+   "B": "Muscle auriculaire inférieur",
+   "C": "Muscle auriculaire postérieur",
+   "D": "Muscle auriculaire supérieur",
+   "E": "Aussi développé chez l’humain que chez les animaux, ils permettent d’orienter les oreilles"
+  },
+  "cle_pdf": [
+   "A",
+   "C",
+   "D"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-110",
+  "chapitre": "Les muscles de la face",
+  "enonce": "Les muscles de la pyramide nasale comportent :",
+  "options": {
+   "A": "Muscle Procerus",
+   "B": "Le Muscle Auriculaire Interne",
+   "C": "Le Muscle Corrugateur",
+   "D": "Le Muscle Nasal",
+   "E": "Le muscle abaisseur du septum nasal"
+  },
+  "cle_pdf": [
+   "A",
+   "D",
+   "E"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-111",
+  "chapitre": "Les muscles de la face",
+  "enonce": "Le Muscle Orbiculaire de la bouche :",
+  "options": {
+   "A": "Est divisé En 2 Sous-muscles",
+   "B": "Impaire",
+   "C": "Le seul muscle innervé par les deux branches du 7",
+   "D": "Est Un Muscle La Fente Orale",
+   "E": "N'est pas un muscle peaucier"
+  },
+  "cle_pdf": [
+   "B",
+   "C",
+   "D"
+  ],
+  "avis_relecteur": "L'orbiculaire reçoit les deux branches du VII (temporo-faciale et cervico-faciale), mais « le seul » est contestable : le buccinateur aussi. Dépend de la phrase du cours."
+ },
+ {
+  "id": "U-112",
+  "chapitre": "Les muscles de la face",
+  "enonce": "Les muscles supra-oraux :",
+  "options": {
+   "A": "Sont Au Nombrede 4",
+   "B": "Comportentlesmuscleszygomatiquesetlemusclereleveurdelalèvreinf",
+   "C": "Sont tous impairs et innervés par le nerf facial",
+   "D": "Formentdesorbitesautourdumusclecentral",
+   "E": "Sont des muscles peauciers"
+  },
+  "cle_pdf": [
+   "A",
+   "D",
+   "E"
+  ],
+  "avis_relecteur": "A dépend du décompte du cours (souvent 5 releveurs, parfois 4). D « forment des orbites » est obscur : les muscles rayonnent autour de l'orbiculaire. E est vraie."
+ },
+ {
+  "id": "U-113",
+  "chapitre": "Les muscles de la face",
+  "enonce": "En ce qui concerne les muscles supra-oraux :",
+  "options": {
+   "A": "Musclerisoriusestlemuscledesourire",
+   "B": "Musclereleveurdel’angledelaboucheestlemuscledemenace",
+   "C": "Comportent le seul muscle impair des muscles peauciers",
+   "D": "Sont des muscles pairs",
+   "E": "Toutes les propositions sont fausses"
+  },
+  "cle_pdf": [
+   "B",
+   "D"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-114",
+  "chapitre": "Les muscles de la face",
+  "enonce": "Les muscles latéraux oraux :",
+  "options": {
+   "A": "Sont Le Muscle Buccinateur Mentonnier",
+   "B": "Sont Le Muscle Buccinateur Risorius",
+   "C": "Ont Une Insertion Cutanée",
+   "D": "Sont des muscles pair",
+   "E": "Sontdesmusclesprofond"
+  },
+  "cle_pdf": [
+   "B",
+   "C",
+   "D"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-115",
+  "chapitre": "Les muscles de la face",
+  "enonce": "Les muscles infra-oraux :",
+  "options": {
+   "A": "Sont au nombre de 4",
+   "B": "Font partie des muscles de la fente palpébrale",
+   "C": "Le muscle mentonnier est un muscle protecteur",
+   "D": "Sont au nombre de 3",
+   "E": "Comportent les muscles petit et grand zygomatiques"
+  },
+  "cle_pdf": [
+   "C",
+   "D"
+  ],
+  "avis_relecteur": "D vraie (3 muscles). C, « mentonnier muscle protecteur », n'est pas de l'anatomie classique (il relève le menton, expression du doute) ; dépend du cours."
+ }
+]

@@ -1,0 +1,1453 @@
+{
+ "U-35": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "selon le cours, c'est le muscle de ce mouvement ; son action principale est bien l'élévation du globe."
+   },
+   "B": {
+    "v": false,
+    "t": "le droit inférieur abaisse l'œil ; il n'est donc pas élévateur."
+   },
+   "C": {
+    "v": false,
+    "t": "le droit médial est adducteur : il porte l'œil en dedans, sans l'élever."
+   },
+   "D": {
+    "v": false,
+    "t": "le droit latéral est abducteur pur : il porte l'œil en dehors, sans l'élever."
+   },
+   "E": {
+    "v": false,
+    "t": "le releveur s'insère sur la paupière supérieure et ne mobilise pas le globe oculaire."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "droit supérieur"
+    }
+   ]
+  },
+  "retenir": "Droit supérieur : élévateur ; « élévation et abduction » selon le cours, mais anatomiquement il est adducteur.",
+  "nota": "Les muscles droits et obliques mobilisent le globe, le releveur mobilise la paupière. Chaque droit porte le nom de sa position. Les droits médial et latéral agissent dans le plan horizontal ; les droits supérieur et inférieur ont en plus des actions secondaires, car leur axe est oblique par rapport à celui du globe.",
+  "doute": "Anatomiquement, le droit supérieur est élévateur, adducteur et rotateur médial. Le muscle élévateur et abducteur est l'oblique inférieur, absent des propositions."
+ },
+ "U-36": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "l'angle supéro-médial répond à la trochlée du muscle oblique supérieur, pas à la glande lacrymale."
+   },
+   "B": {
+    "v": true,
+    "t": "la glande lacrymale occupe la fosse lacrymale de l'os frontal, en haut et en dehors de l'orbite."
+   },
+   "C": {
+    "v": false,
+    "t": "l'angle inféro-médial est proche du sac lacrymal, qui draine les larmes mais ne les produit pas."
+   },
+   "D": {
+    "v": false,
+    "t": "la glande lacrymale est en haut et en dehors, non en bas."
+   },
+   "E": {
+    "v": false,
+    "t": "l'angle médial contient les voies d'évacuation des larmes ; la glande est supéro-latérale."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "supéro-médial",
+     "fix": "supéro-latéral"
+    }
+   ],
+   "B": [
+    {
+     "t": "supéro-latéral"
+    }
+   ],
+   "C": [
+    {
+     "t": "inféro-médial",
+     "fix": "supéro-latéral"
+    }
+   ],
+   "D": [
+    {
+     "t": "inféro-latéral",
+     "fix": "supéro-latéral"
+    }
+   ],
+   "E": [
+    {
+     "t": "l'angle médial",
+     "fix": "l'angle supéro-latéral"
+    }
+   ]
+  },
+  "retenir": "Glande lacrymale en haut et en dehors ; voies lacrymales en dedans.",
+  "nota": "Les larmes sont produites par la glande lacrymale, en supéro-latéral. Elles balaient la face antérieure de l'œil vers l'angle médial, où les points puis les canalicules lacrymaux les recueillent vers le sac lacrymal et le conduit lacrymo-nasal.",
+  "doute": null
+ },
+ "U-37": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "la conjonctive palpébrale est la muqueuse qui revêt la face postérieure des paupières."
+   },
+   "B": {
+    "v": false,
+    "t": "les fornix sont les culs-de-sac de réflexion entre conjonctive palpébrale et conjonctive bulbaire."
+   },
+   "C": {
+    "v": false,
+    "t": "la conjonctive bulbaire recouvre la face antérieure du globe, pas les paupières."
+   },
+   "D": {
+    "v": false,
+    "t": "le plan fibro-élastique (tarses et septum orbitaire) est la charpente située dans l'épaisseur de la paupière."
+   },
+   "E": {
+    "v": false,
+    "t": "la peau recouvre la face antérieure des paupières, non leur face postérieure."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "palpébrale"
+    }
+   ],
+   "C": [
+    {
+     "t": "bulbaire",
+     "fix": "palpébrale"
+    }
+   ]
+  },
+  "retenir": "La face postérieure des paupières est tapissée par la conjonctive palpébrale.",
+  "nota": "D'avant en arrière, la paupière comprend la peau, un plan musculaire, un plan fibro-élastique et la conjonctive palpébrale. Celle-ci se réfléchit au niveau des fornix pour devenir la conjonctive bulbaire, appliquée sur le globe.",
+  "doute": null
+ },
+ "U-38": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "il est élévateur ; la fermeture des paupières revient à l'orbiculaire de l'œil."
+   },
+   "B": {
+    "v": true,
+    "t": "il relève la paupière supérieure et ouvre ainsi la fente palpébrale."
+   },
+   "C": {
+    "v": false,
+    "t": "il n'agit pas sur la paupière inférieure et il n'est pas abaisseur."
+   },
+   "D": {
+    "v": false,
+    "t": "son action porte uniquement sur la paupière supérieure."
+   },
+   "E": {
+    "v": false,
+    "t": "il mobilise la paupière et ne commande pas la contraction des muscles du globe."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "Abaisser",
+     "fix": "Élever"
+    }
+   ],
+   "B": [
+    {
+     "t": "Élever la paupière supérieure"
+    }
+   ],
+   "C": [
+    {
+     "t": "Abaisser la paupière inférieure",
+     "fix": "Élever la paupière supérieure"
+    }
+   ],
+   "D": [
+    {
+     "t": "inférieure",
+     "fix": "supérieure"
+    }
+   ],
+   "E": [
+    {
+     "t": "Contracter les muscles oculaires",
+     "fix": "Élever la paupière supérieure"
+    }
+   ]
+  },
+  "retenir": "Releveur : ouvre la paupière supérieure (III) ; orbiculaire : ferme les paupières (VII).",
+  "nota": "Le releveur de la paupière supérieure naît au fond de l'orbite et se termine dans la paupière supérieure. Innervé par le nerf oculomoteur (III), il s'oppose à l'orbiculaire de l'œil, innervé par le facial (VII). Son atteinte provoque un ptosis.",
+  "doute": null
+ },
+ "U-39": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "la choroïde appartient à la tunique moyenne, vasculaire, située en dedans de la sclère."
+   },
+   "B": {
+    "v": false,
+    "t": "le corps ciliaire fait partie de la tunique vasculaire, la tunique moyenne."
+   },
+   "C": {
+    "v": false,
+    "t": "la rétine est la tunique interne, nerveuse."
+   },
+   "D": {
+    "v": false,
+    "t": "selon le cours, la réponse est la cornée ; la sclère forme la partie postérieure, opaque, de la tunique externe."
+   },
+   "E": {
+    "v": true,
+    "t": "la cornée, transparente, est la partie la plus antérieure de la tunique fibreuse externe."
+   }
+  },
+  "hl": {
+   "E": [
+    {
+     "t": "Cornée"
+    }
+   ]
+  },
+  "retenir": "Tunique externe : cornée en avant, sclère en arrière.",
+  "nota": "L'œil a trois tuniques : une externe fibreuse (sclère et cornée), une moyenne vasculaire (choroïde, corps ciliaire, iris) et une interne nerveuse (rétine). La cornée fait saillie en avant et constitue la première surface traversée par la lumière.",
+  "doute": "Sclère et cornée forment ensemble la tunique externe. La cornée est seulement la plus antérieure. « La plus externe » ne permet pas d'exclure formellement D."
+ },
+ "U-40": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "la face postérieure des paupières est recouverte par la conjonctive palpébrale."
+   },
+   "B": {
+    "v": false,
+    "t": "les fornix sont les culs-de-sac où la conjonctive bulbaire se réfléchit ; ce n'est pas un rôle principal."
+   },
+   "C": {
+    "v": true,
+    "t": "elle revêt la partie antérieure de la sclère et s'arrête au limbe, au bord de la cornée."
+   },
+   "D": {
+    "v": false,
+    "t": "les larmes sont sécrétées principalement par la glande lacrymale."
+   },
+   "E": {
+    "v": false,
+    "t": "selon le cours, ce n'est pas son rôle principal : la réponse attendue est le revêtement de l'œil."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "face postérieure des paupières",
+     "fix": "face antérieure de la sclère"
+    }
+   ],
+   "C": [
+    {
+     "t": "face antérieure"
+    },
+    {
+     "t": "sauf la cornée"
+    }
+   ]
+  },
+  "retenir": "Conjonctive bulbaire : face antérieure du globe, jusqu'au limbe, cornée exclue.",
+  "nota": "La conjonctive est une muqueuse continue : palpébrale derrière les paupières, fornix à la réflexion, bulbaire sur le globe. La partie bulbaire recouvre la sclère antérieure et laisse la cornée libre, transparente pour le passage de la lumière.",
+  "doute": null
+ },
+ "U-41": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "la cornée laisse passer et réfracte la lumière, sans en régler la quantité."
+   },
+   "B": {
+    "v": true,
+    "t": "l'iris fait varier le diamètre de la pupille et dose ainsi la lumière qui entre."
+   },
+   "C": {
+    "v": false,
+    "t": "le cristallin assure la mise au point (accommodation), pas le dosage de la lumière."
+   },
+   "D": {
+    "v": false,
+    "t": "la choroïde est la membrane vasculaire nourricière de l'œil."
+   },
+   "E": {
+    "v": false,
+    "t": "la sclère est une enveloppe fibreuse opaque de protection."
+   }
+  },
+  "hl": {
+   "B": [
+    {
+     "t": "Iris"
+    }
+   ]
+  },
+  "retenir": "L'iris règle la lumière par la pupille : myosis et mydriase.",
+  "nota": "L'iris est un diaphragme percé de la pupille. Son muscle sphincter la rétrécit (parasympathique) et son muscle dilatateur l'agrandit (sympathique). La cornée et le cristallin réfractent ensuite la lumière vers la rétine.",
+  "doute": null
+ },
+ "U-42": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "la cornée est transparente et ne porte aucun photorécepteur."
+   },
+   "B": {
+    "v": false,
+    "t": "la choroïde est vasculaire ; la macula appartient à la rétine située en dedans d'elle."
+   },
+   "C": {
+    "v": true,
+    "t": "la macula est une zone de la rétine, au pôle postérieur, dévolue à la vision précise."
+   },
+   "D": {
+    "v": false,
+    "t": "l'iris est un diaphragme qui règle le diamètre pupillaire."
+   },
+   "E": {
+    "v": false,
+    "t": "le cristallin est une lentille transparente, sans cellules visuelles."
+   }
+  },
+  "hl": {
+   "C": [
+    {
+     "t": "Sur la rétine"
+    }
+   ],
+   "A": [
+    {
+     "t": "la cornée",
+     "fix": "la rétine"
+    }
+   ],
+   "B": [
+    {
+     "t": "la choroïde",
+     "fix": "la rétine"
+    }
+   ],
+   "D": [
+    {
+     "t": "l'iris",
+     "fix": "la rétine"
+    }
+   ],
+   "E": [
+    {
+     "t": "le cristallin",
+     "fix": "la rétine"
+    }
+   ]
+  },
+  "retenir": "Macula : zone de la rétine au pôle postérieur, avec la fovéa en son centre.",
+  "nota": "La rétine, tunique nerveuse interne, présente en arrière deux repères : la macula, près de l'axe visuel, riche en cônes, et en dedans d'elle la papille optique, point de départ du nerf optique, dépourvue de photorécepteurs.",
+  "doute": null
+ },
+ "U-43": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "les larmes proviennent de la glande lacrymale, hors du globe oculaire."
+   },
+   "B": {
+    "v": false,
+    "t": "la pression intraoculaire dépend surtout de la production et du drainage de l'humeur aqueuse."
+   },
+   "C": {
+    "v": false,
+    "t": "il est traversé par la lumière, mais la réfraction revient surtout à la cornée et au cristallin."
+   },
+   "D": {
+    "v": false,
+    "t": "la protection contre les infections relève notamment des larmes et de la conjonctive."
+   },
+   "E": {
+    "v": true,
+    "t": "sa masse gélatineuse remplit le globe en arrière du cristallin, maintient sa forme et applique la rétine."
+   }
+  },
+  "hl": {
+   "E": [
+    {
+     "t": "Maintenir la forme"
+    }
+   ]
+  },
+  "retenir": "Le corps vitré, gel transparent rétro-cristallinien, maintient la forme du globe.",
+  "nota": "Le corps vitré occupe la plus grande partie du volume oculaire, entre le cristallin et la rétine. Transparent, il laisse passer la lumière ; gélatineux, il soutient les parois du globe. En avant du cristallin, c'est l'humeur aqueuse qui circule.",
+  "doute": null
+ },
+ "U-44": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "la paupière supérieure est élevée par son muscle releveur, distinct des muscles droits."
+   },
+   "B": {
+    "v": false,
+    "t": "les muscles droits s'insèrent sur la sclère et ne mobilisent pas directement la paupière inférieure."
+   },
+   "C": {
+    "v": false,
+    "t": "la quantité de lumière est réglée par les muscles de l'iris."
+   },
+   "D": {
+    "v": true,
+    "t": "les quatre muscles droits s'insèrent sur la sclère et orientent le globe dans différentes directions."
+   },
+   "E": {
+    "v": false,
+    "t": "les larmes sont produites par la glande lacrymale, non par un muscle."
+   }
+  },
+  "hl": {
+   "D": [
+    {
+     "t": "Déplacer l'œil"
+    },
+    {
+     "t": "différentes directions"
+    }
+   ]
+  },
+  "retenir": "Les muscles droits orientent le globe oculaire.",
+  "nota": "Il existe quatre muscles droits (supérieur, inférieur, médial, latéral), tendus du fond de l'orbite à la sclère, et deux obliques. Leur coordination oriente les deux yeux. Parmi les droits, le III les innerve tous sauf le latéral, innervé par le VI.",
+  "doute": null
+ },
+ "U-46": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "la macula est la zone de vision précise ; le nerf optique part en dedans d'elle."
+   },
+   "B": {
+    "v": false,
+    "t": "la choroïde est la tunique vasculaire, traversée par le nerf mais elle n'en désigne pas la sortie."
+   },
+   "C": {
+    "v": false,
+    "t": "l'iris est un diaphragme antérieur, loin de la sortie du nerf optique."
+   },
+   "D": {
+    "v": true,
+    "t": "à la papille optique, les axones rétiniens convergent et quittent l'œil pour former le nerf optique."
+   },
+   "E": {
+    "v": false,
+    "t": "le cristallin est une lentille située dans la partie antérieure de l'œil."
+   }
+  },
+  "hl": {
+   "D": [
+    {
+     "t": "Papille optique"
+    }
+   ]
+  },
+  "retenir": "Le nerf optique quitte l'œil à la papille : c'est la tache aveugle.",
+  "nota": "Les fibres des cellules ganglionnaires de la rétine se rassemblent à la papille optique, en dedans de la macula. Dépourvue de cônes et de bâtonnets, cette zone ne voit pas. Les vaisseaux centraux de la rétine y passent aussi.",
+  "doute": null
+ },
+ "U-47": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "les larmes sont produites par la glande lacrymale ; les canalicules ne font que les évacuer."
+   },
+   "B": {
+    "v": true,
+    "t": "les canalicules conduisent les larmes des points lacrymaux jusqu'au sac lacrymal."
+   },
+   "C": {
+    "v": false,
+    "t": "l'humeur aqueuse est sécrétée par les procès du corps ciliaire."
+   },
+   "D": {
+    "v": false,
+    "t": "la pression intraoculaire dépend de l'humeur aqueuse, sans rapport avec les voies lacrymales."
+   },
+   "E": {
+    "v": false,
+    "t": "l'entrée de la lumière est réglée par l'iris."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "Produire",
+     "fix": "Drainer"
+    }
+   ],
+   "B": [
+    {
+     "t": "Drainage des larmes"
+    },
+    {
+     "t": "sac lacrymal"
+    }
+   ]
+  },
+  "retenir": "Points lacrymaux, canalicules, sac lacrymal, conduit lacrymo-nasal.",
+  "nota": "L'appareil lacrymal comprend une partie sécrétrice, la glande lacrymale en supéro-latéral, et une partie excrétrice en dedans. Les larmes gagnent les points lacrymaux, les canalicules, le sac, puis le conduit lacrymo-nasal qui s'ouvre au méat inférieur.",
+  "doute": null
+ },
+ "U-48": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "l'iris modifie le diamètre de la pupille, pas l'épaisseur du cristallin."
+   },
+   "B": {
+    "v": false,
+    "t": "la choroïde est une membrane vasculaire sans action directe sur le cristallin."
+   },
+   "C": {
+    "v": false,
+    "t": "le corps vitré remplit le globe et n'a pas de fonction contractile."
+   },
+   "D": {
+    "v": true,
+    "t": "le muscle ciliaire, en se contractant, relâche la zonule et le cristallin se bombe."
+   },
+   "E": {
+    "v": false,
+    "t": "la cornée réfracte la lumière mais sa courbure n'est pas réglée pour l'accommodation."
+   }
+  },
+  "hl": {
+   "D": [
+    {
+     "t": "Muscles ciliaires"
+    }
+   ]
+  },
+  "retenir": "Muscle ciliaire contracté : zonule relâchée, cristallin bombé, vision de près.",
+  "nota": "Le cristallin est suspendu au corps ciliaire par la zonule. Pour voir de près, le muscle ciliaire, d'innervation parasympathique, se contracte : la tension zonulaire diminue et le cristallin s'épaissit. L'iris, lui, ne règle que la lumière.",
+  "doute": null
+ },
+ "U-49": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "la cornée ne contient aucun photorécepteur."
+   },
+   "B": {
+    "v": false,
+    "t": "la choroïde nourrit les couches externes de la rétine mais ne porte pas la fovéa."
+   },
+   "C": {
+    "v": true,
+    "t": "la fovéa est une petite dépression de la rétine, au centre de la macula."
+   },
+   "D": {
+    "v": false,
+    "t": "l'iris est le diaphragme pigmenté situé devant le cristallin."
+   },
+   "E": {
+    "v": false,
+    "t": "le cristallin est une lentille transparente sans cellules visuelles."
+   }
+  },
+  "hl": {
+   "C": [
+    {
+     "t": "Sur la rétine"
+    }
+   ],
+   "A": [
+    {
+     "t": "la cornée",
+     "fix": "la rétine"
+    }
+   ],
+   "B": [
+    {
+     "t": "la choroïde",
+     "fix": "la rétine"
+    }
+   ],
+   "D": [
+    {
+     "t": "l'iris",
+     "fix": "la rétine"
+    }
+   ],
+   "E": [
+    {
+     "t": "le cristallin",
+     "fix": "la rétine"
+    }
+   ]
+  },
+  "retenir": "Fovéa : centre de la macula sur la rétine, acuité visuelle maximale.",
+  "nota": "La fovéa est creusée au centre de la macula, au pôle postérieur de la rétine. Elle contient essentiellement des cônes, très serrés, ce qui explique sa précision et sa vision des couleurs. L'œil s'oriente pour y former l'image fixée.",
+  "doute": null
+ },
+ "U-50": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "la cornée est baignée en arrière par l'humeur aqueuse mais ne la produit pas."
+   },
+   "B": {
+    "v": false,
+    "t": "l'iris sépare les deux chambres ; l'humeur aqueuse traverse la pupille, mais il ne la sécrète pas."
+   },
+   "C": {
+    "v": false,
+    "t": "le corps vitré est un gel situé en arrière du cristallin, distinct de l'humeur aqueuse."
+   },
+   "D": {
+    "v": false,
+    "t": "le cristallin est une lentille avasculaire, nourrie par l'humeur aqueuse qu'il ne produit pas."
+   },
+   "E": {
+    "v": true,
+    "t": "selon le cours, le corps ciliaire assure cette régulation ; ses procès ciliaires sécrètent l'humeur aqueuse."
+   }
+  },
+  "hl": {
+   "E": [
+    {
+     "t": "Corps ciliaire"
+    }
+   ]
+  },
+  "retenir": "Humeur aqueuse : sécrétée par les procès ciliaires, drainée à l'angle irido-cornéen.",
+  "nota": "L'humeur aqueuse, sécrétée dans la chambre postérieure, traverse la pupille vers la chambre antérieure puis s'évacue à l'angle irido-cornéen par le trabéculum et le canal de Schlemm. L'équilibre entre production et évacuation fixe la pression intraoculaire.",
+  "doute": "Le corps ciliaire produit l'humeur aqueuse, mais son drainage principal se fait à l'angle irido-cornéen (trabéculum, canal de Schlemm), et non par le corps ciliaire."
+ },
+ "U-51": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "la cornée réfracte la lumière mais ne peut pas en modifier la quantité admise."
+   },
+   "B": {
+    "v": true,
+    "t": "l'iris règle le diamètre de la pupille, donc la quantité de lumière entrante."
+   },
+   "C": {
+    "v": false,
+    "t": "le cristallin fait la mise au point sur la rétine."
+   },
+   "D": {
+    "v": false,
+    "t": "la choroïde assure la vascularisation et absorbe la lumière parasite, sans doser son entrée."
+   },
+   "E": {
+    "v": false,
+    "t": "la rétine reçoit la lumière et la transforme en message nerveux."
+   }
+  },
+  "hl": {
+   "B": [
+    {
+     "t": "Iris"
+    }
+   ]
+  },
+  "retenir": "Forte lumière : myosis ; faible lumière : mydriase.",
+  "nota": "L'iris agit comme le diaphragme d'un appareil photo. Le sphincter pupillaire, parasympathique, provoque le myosis ; le dilatateur, sympathique, la mydriase. La lumière ainsi dosée traverse le cristallin et le corps vitré jusqu'à la rétine.",
+  "doute": null
+ },
+ "U-52": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "la choroïde est la tunique vasculaire, profonde et pigmentée, cachée sous la sclère."
+   },
+   "B": {
+    "v": true,
+    "t": "la sclère est la membrane fibreuse blanche et opaque qui forme le blanc de l'œil."
+   },
+   "C": {
+    "v": false,
+    "t": "la cornée est la partie transparente de la tunique externe."
+   },
+   "D": {
+    "v": false,
+    "t": "le cristallin est une lentille transparente située à l'intérieur du globe."
+   },
+   "E": {
+    "v": false,
+    "t": "l'iris est la partie colorée de l'œil, visible à travers la cornée."
+   }
+  },
+  "hl": {
+   "B": [
+    {
+     "t": "Sclère"
+    }
+   ]
+  },
+  "retenir": "Sclère = blanc de l'œil ; cornée = fenêtre transparente.",
+  "nota": "La tunique fibreuse externe comprend la sclère, blanche et résistante, sur la plus grande partie du globe, et la cornée, transparente, en avant. Leur jonction est le limbe. Les muscles oculomoteurs s'insèrent sur la sclère.",
+  "doute": null
+ },
+ "U-53": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "l'iris règle la lumière entrante et ne transmet pas l'image."
+   },
+   "B": {
+    "v": false,
+    "t": "le cristallin focalise l'image sur la rétine mais ne la transmet pas au cerveau."
+   },
+   "C": {
+    "v": false,
+    "t": "la cornée réfracte la lumière à l'entrée de l'œil."
+   },
+   "D": {
+    "v": true,
+    "t": "le nerf optique conduit les messages nerveux de la rétine vers l'encéphale."
+   },
+   "E": {
+    "v": false,
+    "t": "la choroïde est une membrane vasculaire, sans fonction de conduction visuelle."
+   }
+  },
+  "hl": {
+   "D": [
+    {
+     "t": "Nerf optique"
+    }
+   ]
+  },
+  "retenir": "Nerf optique (II) : voie de la rétine vers le cerveau.",
+  "nota": "La rétine transforme la lumière en influx. Les axones de ses cellules ganglionnaires forment le nerf optique, qui rejoint le chiasma puis les tractus optiques, jusqu'aux corps géniculés latéraux et au cortex occipital. Les autres structures servent au trajet de la lumière ou à la nutrition.",
+  "doute": null
+ },
+ "U-54": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "l'iris est situé en avant du cristallin et n'est pas transparent."
+   },
+   "B": {
+    "v": false,
+    "t": "la choroïde est vasculaire, pigmentée, en dehors de la rétine."
+   },
+   "C": {
+    "v": true,
+    "t": "le corps vitré est le gel transparent qui remplit l'espace entre cristallin et rétine."
+   },
+   "D": {
+    "v": false,
+    "t": "le corps ciliaire est un épaississement de la tunique vasculaire, non transparent."
+   },
+   "E": {
+    "v": false,
+    "t": "la cornée est transparente mais située en avant de l'œil, devant l'iris."
+   }
+  },
+  "hl": {
+   "C": [
+    {
+     "t": "Corps vitré"
+    }
+   ]
+  },
+  "retenir": "Entre cristallin et rétine : le corps vitré.",
+  "nota": "Les milieux transparents sont, d'avant en arrière, la cornée, l'humeur aqueuse, le cristallin et le corps vitré. La lumière les traverse successivement avant d'atteindre la rétine. L'iris, la choroïde et le corps ciliaire appartiennent à la tunique vasculaire.",
+  "doute": null
+ },
+ "U-56": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "les os nasaux forment la partie haute, osseuse, de la pyramide nasale."
+   },
+   "B": {
+    "v": false,
+    "t": "le tiers inférieur est cartilagineux et fibreux, sans os nasal."
+   },
+   "C": {
+    "v": false,
+    "t": "les os nasaux n'occupent que le tiers supérieur, pas les deux tiers."
+   },
+   "D": {
+    "v": false,
+    "t": "les deux tiers inférieurs sont essentiellement cartilagineux."
+   },
+   "E": {
+    "v": false,
+    "t": "les os nasaux ne forment pas tout le squelette : seulement son tiers supérieur."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "1/3 supérieur"
+    }
+   ],
+   "B": [
+    {
+     "t": "inférieur",
+     "fix": "supérieur"
+    }
+   ],
+   "C": [
+    {
+     "t": "2/3",
+     "fix": "1/3"
+    }
+   ],
+   "D": [
+    {
+     "t": "2/3 inférieur",
+     "fix": "1/3 supérieur"
+    }
+   ],
+   "E": [
+    {
+     "t": "3/3",
+     "fix": "1/3"
+    }
+   ]
+  },
+  "retenir": "Os nasaux : tiers supérieur ; cartilages : deux tiers inférieurs.",
+  "nota": "La pyramide nasale a un squelette ostéo-cartilagineux. En haut, les os nasaux, avec les processus frontaux des maxillaires, forment la partie rigide. Plus bas, les cartilages septal, latéraux et alaires donnent la partie souple et la pointe.",
+  "doute": null
+ },
+ "U-57": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "l'os frontal participe à la partie antérieure de la paroi supérieure."
+   },
+   "B": {
+    "v": true,
+    "t": "la lame criblée de l'ethmoïde forme la partie moyenne du toit, traversée par les filets olfactifs."
+   },
+   "C": {
+    "v": true,
+    "t": "le corps du sphénoïde forme la partie postérieure du toit."
+   },
+   "D": {
+    "v": false,
+    "t": "le maxillaire participe au plancher et à la paroi latérale, pas au toit."
+   },
+   "E": {
+    "v": false,
+    "t": "le palatin participe au plancher et à la paroi latérale, non à la paroi supérieure décrite par le cours."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "frontal"
+    }
+   ],
+   "B": [
+    {
+     "t": "ethmoïde"
+    }
+   ],
+   "C": [
+    {
+     "t": "sphénoïde"
+    }
+   ]
+  },
+  "retenir": "Toit d'avant en arrière : (os nasal), frontal, ethmoïde, sphénoïde.",
+  "nota": "La paroi supérieure est une voûte étroite : en avant les os nasaux et le frontal, au milieu la lame criblée de l'ethmoïde, en arrière le corps du sphénoïde. Le plancher, lui, est formé par le processus palatin du maxillaire et la lame horizontale du palatin.",
+  "doute": null
+ },
+ "U-58": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "selon le cours, ce n'est pas la réponse : l'augmentation de surface est surtout attribuée aux cornets."
+   },
+   "B": {
+    "v": false,
+    "t": "les méats sont des espaces, non une cloison ; le méat moyen communique même avec le sinus maxillaire."
+   },
+   "C": {
+    "v": false,
+    "t": "la pointe du nez est soutenue par les cartilages alaires, sans rapport avec les méats."
+   },
+   "D": {
+    "v": false,
+    "t": "le transport de l'oxygène vers les tissus est assuré par le sang."
+   },
+   "E": {
+    "v": true,
+    "t": "selon le cours, les méats, espaces situés sous les cornets, facilitent le passage de l'air."
+   }
+  },
+  "hl": {
+   "E": [
+    {
+     "t": "passage de l'air"
+    }
+   ]
+  },
+  "retenir": "Selon le cours, les méats facilitent le passage de l'air ; ils drainent aussi les sinus.",
+  "nota": "Sur la paroi latérale, chaque cornet délimite sous lui un méat. Le méat inférieur reçoit le conduit lacrymo-nasal ; le méat moyen draine les sinus frontal, maxillaire et ethmoïdal antérieur ; les cellules ethmoïdales postérieures s'ouvrent au méat supérieur.",
+  "doute": "Les méats servent surtout au drainage des sinus, réponse absente. Augmenter la surface (A) relève plutôt des cornets. Question mal posée ; A et E se discutent."
+ },
+ "U-59": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "la paroi médiale est la cloison : ni le palatin ni le frontal n'en sont les constituants principaux."
+   },
+   "B": {
+    "v": false,
+    "t": "les cartilages alaires et latéraux appartiennent à la pyramide nasale ; ils ne composent pas la cloison avec le septal."
+   },
+   "C": {
+    "v": true,
+    "t": "la cloison associe une partie osseuse, dont le vomer, et une partie antérieure faite du cartilage septal."
+   },
+   "D": {
+    "v": false,
+    "t": "la lame criblée et le sphénoïde sont au toit ; le maxillaire forme le plancher et la paroi latérale."
+   },
+   "E": {
+    "v": false,
+    "t": "ces éléments appartiennent à la paroi latérale des fosses nasales."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "os palatin, os frontal",
+     "fix": "vomer, cartilage septal"
+    }
+   ],
+   "B": [
+    {
+     "t": "Cartilage alaire",
+     "fix": "Vomer"
+    },
+    {
+     "t": "cartilages latéraux",
+     "fix": "lame perpendiculaire de l'ethmoïde"
+    }
+   ],
+   "C": [
+    {
+     "t": "cartilage septal, vomer"
+    }
+   ],
+   "D": [
+    {
+     "t": "Lame criblée de l'éthmoïde, corps du sphénoïde, os maxillaire"
+    }
+   ],
+   "E": [
+    {
+     "t": "Processus frontal du maxillaire, os lacrymal, masse latérale de l'éthmoïde"
+    }
+   ]
+  },
+  "retenir": "Cloison nasale : lame perpendiculaire de l'ethmoïde, vomer, cartilage septal.",
+  "nota": "La paroi médiale, commune aux deux fosses nasales, est la cloison. En arrière, elle est osseuse : lame perpendiculaire de l'ethmoïde en haut, vomer en bas. En avant, elle est cartilagineuse (cartilage septal), prolongée par une partie mobile membraneuse.",
+  "doute": null
+ },
+ "U-60": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "le vestibule est la partie antérieure, revêtue de peau avec des poils (vibrisses)."
+   },
+   "B": {
+    "v": true,
+    "t": "la région respiratoire, sous la région olfactive, est tapissée d'un épithélium cilié à cellules caliciformes."
+   },
+   "C": {
+    "v": false,
+    "t": "la région olfactive est au-dessus et porte un épithélium sensoriel."
+   },
+   "D": {
+    "v": false,
+    "t": "« région nasale » ne désigne pas une subdivision de la muqueuse des fosses nasales."
+   },
+   "E": {
+    "v": false,
+    "t": "il n'existe pas de région maxillaire parmi les régions de la muqueuse nasale."
+   }
+  },
+  "hl": {
+   "B": [
+    {
+     "t": "Région respiratoire"
+    }
+   ],
+   "C": [
+    {
+     "t": "olfactive",
+     "fix": "respiratoire"
+    }
+   ]
+  },
+  "retenir": "Sous la région olfactive : la région respiratoire, à épithélium cilié.",
+  "nota": "Les fosses nasales comprennent le vestibule cutané en avant, la région olfactive en haut, près de la lame criblée, et la région respiratoire, la plus étendue, en dessous. Cette dernière réchauffe, humidifie et filtre l'air.",
+  "doute": null
+ },
+ "U-62": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "selon le cours, la réponse attendue est le mécanisme circulatoire ; la régulation thermique de l'air en découle."
+   },
+   "B": {
+    "v": false,
+    "t": "la muqueuse nasale ne sécrète pas d'enzymes digestives destinées à digérer les particules inhalées."
+   },
+   "C": {
+    "v": true,
+    "t": "ses plexus veineux se remplissent de sang et cèdent de la chaleur à l'air inhalé."
+   },
+   "D": {
+    "v": false,
+    "t": "cette muqueuse n'a pas de fonction endocrine de régulation hydrique."
+   },
+   "E": {
+    "v": false,
+    "t": "le mucus provient des cellules caliciformes et des glandes, non du tissu érectile."
+   }
+  },
+  "hl": {
+   "C": [
+    {
+     "t": "circulation sanguine"
+    },
+    {
+     "t": "réchauffement de l'air inhalé"
+    }
+   ]
+  },
+  "retenir": "Tissu érectile des cornets : afflux sanguin qui réchauffe l'air.",
+  "nota": "La muqueuse des cornets, surtout inférieurs, contient des plexus veineux capables de se gonfler. Leur débit, contrôlé par le système nerveux autonome, module le calibre des fosses nasales et les échanges de chaleur. Mucus et cils assurent la filtration.",
+  "doute": "A et C disent presque la même chose : le tissu érectile réchauffe et régule la température de l'air par son débit sanguin. Seul le choix d'une réponse unique favorise C."
+ },
+ "U-63": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "la branche latérale de la sphéno-palatine donne les artères nasales postéro-latérales, destinées aux cornets et méats."
+   },
+   "B": {
+    "v": false,
+    "t": "la branche médiale vascularise la cloison (artère septale)."
+   },
+   "C": {
+    "v": false,
+    "t": "les branches de la sphéno-palatine sont décrites comme latérale et médiale, non antérieure."
+   },
+   "D": {
+    "v": false,
+    "t": "il ne s'agit pas d'une branche dite postérieure : les artères postéro-latérales naissent de la branche latérale."
+   },
+   "E": {
+    "v": false,
+    "t": "aucune branche accessoire n'est décrite comme origine de ces artères."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "Branche latérale"
+    }
+   ],
+   "B": [
+    {
+     "t": "médiale",
+     "fix": "latérale"
+    }
+   ],
+   "C": [
+    {
+     "t": "antérieure",
+     "fix": "latérale"
+    }
+   ],
+   "D": [
+    {
+     "t": "postérieure",
+     "fix": "latérale"
+    }
+   ],
+   "E": [
+    {
+     "t": "accessoire",
+     "fix": "latérale"
+    }
+   ]
+  },
+  "retenir": "Sphéno-palatine : branche latérale (paroi latérale) et branche médiale (cloison).",
+  "nota": "L'artère sphéno-palatine, terminale de la maxillaire, entre par le trou sphéno-palatin. Sa branche latérale donne les artères nasales postéro-latérales pour la paroi latérale ; sa branche médiale gagne la cloison. La direction de chaque branche indique son territoire.",
+  "doute": null
+ },
+ "U-64": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "l'artère de la sous-cloison, issue du système facial, irrigue la partie antéro-inférieure."
+   },
+   "B": {
+    "v": true,
+    "t": "les ethmoïdales antérieure et postérieure, branches de l'ophtalmique, irriguent les parties hautes et antérieures."
+   },
+   "C": {
+    "v": false,
+    "t": "la sphéno-palatine irrigue surtout les parties postérieures et inférieures."
+   },
+   "D": {
+    "v": false,
+    "t": "les artères nasales externes sont destinées au nez externe."
+   },
+   "E": {
+    "v": false,
+    "t": "les artères septales, issues de la sphéno-palatine, ne sont pas la source principale des parties hautes et antérieures."
+   }
+  },
+  "hl": {
+   "B": [
+    {
+     "t": "éthmoïdales antérieure et postérieure"
+    }
+   ]
+  },
+  "retenir": "Haut et avant : ethmoïdales (ophtalmique) ; bas et arrière : sphéno-palatine.",
+  "nota": "Les fosses nasales reçoivent les deux systèmes carotidiens : interne par les artères ethmoïdales, externe par la sphéno-palatine et l'artère de la sous-cloison. Leurs anastomoses à la partie antéro-inférieure de la cloison forment la tache vasculaire, siège fréquent d'épistaxis.",
+  "doute": null
+ },
+ "U-65": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "le nerf olfactif porte la sensibilité sensorielle, c'est-à-dire l'odorat, depuis la muqueuse olfactive."
+   },
+   "B": {
+    "v": false,
+    "t": "V1 participe à la sensibilité générale (sensitive) de la partie antéro-supérieure, pas à la fonction sensorielle."
+   },
+   "C": {
+    "v": false,
+    "t": "V2 assure l'essentiel de la sensibilité générale (sensitive), et non sensorielle, des fosses nasales."
+   },
+   "D": {
+    "v": false,
+    "t": "le facial n'assure pas l'innervation sensorielle des fosses nasales ; ses fibres parasympathiques sont sécrétoires et vasomotrices."
+   },
+   "E": {
+    "v": false,
+    "t": "le troisième nerf crânien est l'oculomoteur, destiné à des muscles de l'orbite."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "Nerf olfactif"
+    }
+   ]
+  },
+  "retenir": "Sensoriel (odorat) : nerf I ; sensitif (sensibilité générale) : V1 et V2.",
+  "nota": "Il faut distinguer deux termes. L'innervation sensorielle est olfactive : les filets du nerf I traversent la lame criblée vers le bulbe olfactif. L'innervation sensitive, tactile et douloureuse, vient du trijumeau par ses branches V1 et V2.",
+  "doute": null
+ },
+ "U-66": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "le nerf olfactif est uniquement sensoriel (odorat), sans rôle vasomoteur."
+   },
+   "B": {
+    "v": false,
+    "t": "selon le cours, la réponse n'est pas V1, qui assure la sensibilité de la partie antéro-supérieure."
+   },
+   "C": {
+    "v": true,
+    "t": "selon le cours, la vasomotricité passe par V2, dont les branches nasales véhiculent des fibres autonomes."
+   },
+   "D": {
+    "v": false,
+    "t": "le facial fournit des fibres parasympathiques, mais elles atteignent la muqueuse en empruntant des branches de V2."
+   },
+   "E": {
+    "v": false,
+    "t": "selon le cours, la réponse est V2 ; les fibres sympathiques participent à la vasomotricité en empruntant ses branches."
+   }
+  },
+  "hl": {
+   "C": [
+    {
+     "t": "maxillaire (V2)"
+    }
+   ]
+  },
+  "retenir": "Selon le cours : vasomotricité des zones érectiles par les branches de V2.",
+  "nota": "La commande vasomotrice est autonome : sympathique vasoconstricteur et parasympathique vasodilatateur, ce dernier venant du facial. Les deux passent par la région du ganglion ptérygopalatin, puis se distribuent à la muqueuse avec les rameaux nasaux du nerf maxillaire.",
+  "doute": "La vasomotricité est autonome (sympathique et parasympathique), mais les fibres empruntent des branches de V2 via le ganglion ptérygopalatin. « Branche nerveuse » peut viser V2."
+ },
+ "U-67": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "le cartilage septal forme la partie antérieure de la cloison et soutient le dos du nez."
+   },
+   "B": {
+    "v": true,
+    "t": "les cartilages latéraux soutiennent la partie moyenne de la pyramide nasale."
+   },
+   "C": {
+    "v": true,
+    "t": "le cartilage alaire entoure la narine et donne sa forme à la pointe."
+   },
+   "D": {
+    "v": false,
+    "t": "il n'y a pas de cartilage ethmoïdal dans le nez : l'ethmoïde y intervient comme os."
+   },
+   "E": {
+    "v": false,
+    "t": "le cricoïde est un cartilage du larynx."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "septal"
+    }
+   ],
+   "B": [
+    {
+     "t": "latéraux"
+    }
+   ],
+   "C": [
+    {
+     "t": "alaire"
+    }
+   ],
+   "D": [
+    {
+     "t": "ethmoïdal"
+    }
+   ],
+   "E": [
+    {
+     "t": "cricoïde"
+    }
+   ]
+  },
+  "retenir": "Cartilages du nez : septal, latéraux, alaires.",
+  "nota": "Le squelette cartilagineux complète les os nasaux et les maxillaires. Le cartilage septal est médian ; les cartilages latéraux le prolongent de chaque côté ; les alaires, mobiles, maintiennent les narines ouvertes. Le cricoïde appartient au larynx.",
+  "doute": null
+ },
+ "U-69": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "le sinus frontal est creusé dans l'os frontal, près de la ligne médiane, au-dessus de la racine du nez."
+   },
+   "B": {
+    "v": false,
+    "t": "le sinus sphénoïdal est creusé dans le corps du sphénoïde."
+   },
+   "C": {
+    "v": false,
+    "t": "le sinus maxillaire est creusé dans l'os maxillaire."
+   },
+   "D": {
+    "v": false,
+    "t": "le sinus ethmoïdal est constitué des cellules des masses latérales de l'ethmoïde."
+   },
+   "E": {
+    "v": false,
+    "t": "la proposition A désigne correctement le sinus de l'os frontal."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "Sinus frontal"
+    }
+   ]
+  },
+  "retenir": "Partie inféro-médiale de l'os frontal : sinus frontal.",
+  "nota": "Les sinus paranasaux portent le nom de l'os qui les contient : frontal, sphénoïdal, maxillaire et ethmoïdal. Les sinus frontaux, souvent asymétriques, se drainent vers le méat moyen.",
+  "doute": null
+ },
+ "U-70": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "le sinus frontal est situé dans l'os frontal."
+   },
+   "B": {
+    "v": true,
+    "t": "le sinus sphénoïdal est creusé dans le corps du sphénoïde."
+   },
+   "C": {
+    "v": false,
+    "t": "le sinus maxillaire occupe le corps de l'os maxillaire."
+   },
+   "D": {
+    "v": false,
+    "t": "le sinus ethmoïdal est situé dans les masses latérales de l'ethmoïde."
+   },
+   "E": {
+    "v": false,
+    "t": "seule la proposition B est exacte."
+   }
+  },
+  "hl": {
+   "B": [
+    {
+     "t": "Sinus sphénoïdal"
+    }
+   ]
+  },
+  "retenir": "Corps du sphénoïde : sinus sphénoïdal.",
+  "nota": "Le sinus sphénoïdal occupe le corps du sphénoïde, en arrière des fosses nasales, où il s'ouvre dans le récessus sphéno-ethmoïdal. Au-dessus de lui se trouve la selle turcique avec l'hypophyse, d'où la voie d'abord transsphénoïdale.",
+  "doute": null
+ },
+ "U-71": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "les masses latérales contiennent aussi des cellules postérieures ; le mot « uniquement » est faux."
+   },
+   "B": {
+    "v": false,
+    "t": "les masses latérales contiennent aussi des cellules antérieures ; le mot « uniquement » est faux."
+   },
+   "C": {
+    "v": false,
+    "t": "selon le cours, on retient les groupes antérieur et postérieur ; les cellules moyennes ne sont pas retenues seules."
+   },
+   "D": {
+    "v": false,
+    "t": "on ne décrit pas de groupe de cellules ethmoïdales supérieures."
+   },
+   "E": {
+    "v": true,
+    "t": "selon le cours, aucune proposition précédente ne décrit correctement ces cavités, réparties en cellules antérieures et postérieures."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "uniquement",
+     "fix": "et postérieures"
+    }
+   ],
+   "B": [
+    {
+     "t": "uniquement",
+     "fix": "et antérieures"
+    }
+   ],
+   "C": [
+    {
+     "t": "moyennes",
+     "fix": "antérieures et postérieures"
+    }
+   ],
+   "D": [
+    {
+     "t": "supérieures",
+     "fix": "antérieures et postérieures"
+    }
+   ]
+  },
+  "retenir": "Selon le cours : cellules ethmoïdales antérieures (méat moyen) et postérieures (méat supérieur).",
+  "nota": "Les masses latérales de l'ethmoïde, ou labyrinthes ethmoïdaux, sont creusées de nombreuses cellules aériennes. La racine cloisonnante du cornet moyen sépare le groupe antérieur, drainé au méat moyen, du groupe postérieur, drainé au méat supérieur.",
+  "doute": "La description classique française admet des cellules antérieures, moyennes et postérieures (C vrai) ; la moderne n'en retient que deux groupes (E). Dépend du polycopié."
+ },
+ "U-72": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "l'artère sphéno-palatine traverse le trou du même nom pour entrer dans la fosse nasale."
+   },
+   "B": {
+    "v": false,
+    "t": "l'artère maxillaire se termine dans la fosse ptérygopalatine ; c'est sa terminale, la sphéno-palatine, qui franchit le trou."
+   },
+   "C": {
+    "v": false,
+    "t": "l'artère faciale n'envoie que des rameaux à la partie antérieure du nez."
+   },
+   "D": {
+    "v": false,
+    "t": "l'ophtalmique atteint la fosse nasale par ses branches ethmoïdales, non par le trou sphéno-palatin."
+   },
+   "E": {
+    "v": false,
+    "t": "seule la proposition A est exacte."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "sphéno-palatine"
+    }
+   ],
+   "B": [
+    {
+     "t": "maxillaire interne",
+     "fix": "sphéno-palatine"
+    }
+   ]
+  },
+  "retenir": "Trou sphéno-palatin : artère sphéno-palatine, terminale de la maxillaire.",
+  "nota": "Le trou sphéno-palatin fait communiquer la fosse ptérygopalatine avec la fosse nasale. L'artère maxillaire y devient sphéno-palatine, principale artère des fosses nasales. L'ophtalmique, par les ethmoïdales, et la faciale complètent la vascularisation.",
+  "doute": null
+ },
+ "U-73": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "le sinus frontal est nettement plus petit que le sinus maxillaire."
+   },
+   "B": {
+    "v": false,
+    "t": "le sinus sphénoïdal, dans le corps du sphénoïde, est moins volumineux."
+   },
+   "C": {
+    "v": true,
+    "t": "le sinus maxillaire, creusé dans le corps du maxillaire, est le plus grand des sinus paranasaux."
+   },
+   "D": {
+    "v": false,
+    "t": "les cellules ethmoïdales sont nombreuses mais petites."
+   },
+   "E": {
+    "v": false,
+    "t": "la proposition C est exacte."
+   }
+  },
+  "hl": {
+   "C": [
+    {
+     "t": "Sinus maxillaire"
+    }
+   ]
+  },
+  "retenir": "Le plus volumineux des sinus paranasaux : le sinus maxillaire.",
+  "nota": "Le sinus maxillaire occupe le corps du maxillaire, entre l'orbite en haut et les dents en bas. Son ostium, haut situé, s'ouvre au méat moyen : le drainage se fait mal par gravité, ce qui favorise les sinusites.",
+  "doute": null
+ }
+}

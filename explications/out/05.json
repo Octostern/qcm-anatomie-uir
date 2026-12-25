@@ -1,0 +1,2145 @@
+{
+ "U-156": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "à droite, la carotide commune naît du tronc artériel brachio-céphalique ; seule la gauche naît directement de l'arc aortique."
+   },
+   "B": {
+    "v": false,
+    "t": "la carotide commune gauche naît directement de l'arc aortique ; le tronc brachio-céphalique donne la carotide commune droite."
+   },
+   "C": {
+    "v": true,
+    "t": "ses branches terminales, les artères cérébrales, constituent la partie antérieure du polygone de Willis."
+   },
+   "D": {
+    "v": false,
+    "t": "la faciale est une collatérale de l'artère carotide externe ; la carotide commune ne donne aucune collatérale."
+   },
+   "E": {
+    "v": false,
+    "t": "la pharyngienne ascendante est une collatérale de l'artère carotide externe."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "de arc aortique",
+     "fix": "du tronc artériel brachio-céphalique"
+    }
+   ],
+   "B": [
+    {
+     "t": "du tronc artériel brachio céphalique",
+     "fix": "de l'arc aortique"
+    }
+   ],
+   "C": [
+    {
+     "t": "artère carotide interne"
+    },
+    {
+     "t": "Polygone de Willis"
+    }
+   ],
+   "D": [
+    {
+     "t": "carotide commune",
+     "fix": "carotide externe"
+    }
+   ],
+   "E": [
+    {
+     "t": "carotide interne",
+     "fix": "carotide externe"
+    }
+   ]
+  },
+  "retenir": "Carotide commune droite : tronc brachio-céphalique ; gauche : arc aortique. Faciale et pharyngienne ascendante viennent de la carotide externe.",
+  "nota": "La carotide commune se divise en carotide externe, qui irrigue surtout la face et le cou, et carotide interne, destinée à l'encéphale et à l'orbite. Les collatérales cervico-faciales viennent donc de la carotide externe. Seule la carotide interne rejoint le polygone de Willis.",
+  "doute": null
+ },
+ "U-158": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "la carotide externe n'atteint pas le polygone de Willis ; l'interne y participe avec le système vertébro-basilaire."
+   },
+   "B": {
+    "v": false,
+    "t": "elle donne des collatérales dans le crâne, comme l'artère ophtalmique et la communicante postérieure ; elle n'en donne pas au cou."
+   },
+   "C": {
+    "v": true,
+    "t": "elle naît de la bifurcation de la carotide commune, avec la carotide externe."
+   },
+   "D": {
+    "v": false,
+    "t": "elle se termine dans le crâne, surtout par les artères cérébrales antérieure et moyenne ; la carotide externe n'en est pas une branche."
+   },
+   "E": {
+    "v": true,
+    "t": "les branches de la carotide interne et de l'artère basilaire s'anastomosent pour former le polygone de Willis."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "artère carotide externe",
+     "fix": "artère basilaire"
+    }
+   ],
+   "B": [
+    {
+     "t": "N'a aucune collatérale",
+     "fix": "A des collatérales intracrâniennes"
+    }
+   ],
+   "C": [
+    {
+     "t": "l'artère carotide commun"
+    }
+   ],
+   "D": [
+    {
+     "t": "l'artère carotide externe",
+     "fix": "les artères cérébrales antérieure et moyenne"
+    }
+   ],
+   "E": [
+    {
+     "t": "l'artère basilaire"
+    },
+    {
+     "t": "Polygone de Willis"
+    }
+   ]
+  },
+  "retenir": "Carotide interne : née de la carotide commune, sans collatérale au cou, elle forme le polygone de Willis avec le système basilaire.",
+  "nota": "La carotide interne monte dans le cou sans donner de branche, traverse le rocher puis le sinus caverneux. Dans le crâne, elle donne notamment l'ophtalmique et se termine par les cérébrales antérieure et moyenne. Le polygone de Willis unit ce courant carotidien au courant vertébro-basilaire.",
+  "doute": null
+ },
+ "U-159": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "la dilatation située à sa terminaison est le sinus carotidien, et non un sinus thyroïdien."
+   },
+   "B": {
+    "v": true,
+    "t": "à droite, elle naît de la bifurcation du tronc artériel brachio-céphalique, avec la sous-clavière droite."
+   },
+   "C": {
+    "v": false,
+    "t": "elle ne rejoint pas le polygone de Willis ; c'est sa branche, la carotide interne, qui y participe."
+   },
+   "D": {
+    "v": false,
+    "t": "elle se termine par deux artères seulement : la carotide interne et la carotide externe."
+   },
+   "E": {
+    "v": true,
+    "t": "elle se divise en carotide interne et carotide externe."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "sinus thyroïdien",
+     "fix": "sinus carotidien"
+    }
+   ],
+   "B": [
+    {
+     "t": "tronc artériel brachio céphalique"
+    }
+   ],
+   "C": [
+    {
+     "t": "Participe à la formation",
+     "fix": "Ne participe pas directement à la formation"
+    }
+   ],
+   "D": [
+    {
+     "t": "3 artères",
+     "fix": "2 artères"
+    }
+   ],
+   "E": [
+    {
+     "t": "2 artères"
+    }
+   ]
+  },
+  "retenir": "La carotide commune se termine par deux branches, carotides interne et externe, au niveau du sinus carotidien.",
+  "nota": "La carotide commune est un tronc sans collatérale qui monte dans le cou. Son origine diffère à droite et à gauche. Vers le bord supérieur du cartilage thyroïde, elle se dilate en sinus carotidien puis bifurque ; seule la carotide interne gagne le polygone de Willis.",
+  "doute": null
+ },
+ "U-160": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "l'auriculaire postérieure est une collatérale de l'artère carotide externe."
+   },
+   "B": {
+    "v": true,
+    "t": "selon le cours, les artères carotidiennes existent à droite et à gauche."
+   },
+   "C": {
+    "v": false,
+    "t": "elles irriguent aussi la face, le cou, le cuir chevelu et l'orbite, pas seulement l'encéphale."
+   },
+   "D": {
+    "v": false,
+    "t": "la carotide externe a deux terminales : l'artère maxillaire et l'artère temporale superficielle."
+   },
+   "E": {
+    "v": false,
+    "t": "la thyroïdienne supérieure est une collatérale, la première de la carotide externe."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "une terminaison",
+     "fix": "une collatérale"
+    },
+    {
+     "t": "carotide interne",
+     "fix": "carotide externe"
+    }
+   ],
+   "B": [
+    {
+     "t": "sont paires"
+    }
+   ],
+   "C": [
+    {
+     "t": "seulement pour l'encéphale",
+     "fix": "à l'encéphale, la face et le cou"
+    }
+   ],
+   "D": [
+    {
+     "t": "l'unique terminaison",
+     "fix": "l'une des deux terminaisons"
+    }
+   ],
+   "E": [
+    {
+     "t": "une terminaison",
+     "fix": "une collatérale"
+    }
+   ]
+  },
+  "retenir": "Carotide externe : deux terminales, maxillaire et temporale superficielle ; toutes les autres branches sont des collatérales.",
+  "nota": "Le système carotidien est bilatéral et se distribue à l'encéphale, à l'orbite, à la face et au cou. La carotide externe donne des collatérales, comme la thyroïdienne supérieure ou l'auriculaire postérieure, puis se termine derrière le col de la mandibule.",
+  "doute": "L'artère communicante antérieure, rattachée au polygone de Willis, est impaire : « toutes paires » est à prendre au sens du cours."
+ },
+ "U-161": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "l'artère faciale irrigue les parties superficielles de la moitié correspondante de la face."
+   },
+   "B": {
+    "v": false,
+    "t": "elle n'a que deux terminales : l'artère maxillaire et l'artère temporale superficielle."
+   },
+   "C": {
+    "v": true,
+    "t": "la carotide interne et ses branches vascularisent une grande partie de l'encéphale."
+   },
+   "D": {
+    "v": false,
+    "t": "elle naît de la bifurcation de la carotide commune ; le tronc brachio-céphalique donne la carotide commune droite."
+   },
+   "E": {
+    "v": false,
+    "t": "la carotide commune n'entre pas dans le polygone ; c'est la carotide interne qui y participe."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "destinée à l`hémiface"
+    }
+   ],
+   "B": [
+    {
+     "t": "3 terminaisons",
+     "fix": "2 terminaisons"
+    }
+   ],
+   "C": [
+    {
+     "t": "destinés pour l'encéphale"
+    }
+   ],
+   "D": [
+    {
+     "t": "du tronc artériel brachio céphalique",
+     "fix": "de l'artère carotide commune"
+    }
+   ],
+   "E": [
+    {
+     "t": "carotide commune droit",
+     "fix": "carotide interne"
+    }
+   ]
+  },
+  "retenir": "La faciale vascularise l'hémiface, la carotide interne l'encéphale ; la carotide externe a deux terminales.",
+  "nota": "La carotide commune se divise en deux : la carotide externe, avec la faciale parmi ses collatérales, pour la face et le cou ; la carotide interne pour l'encéphale. Seule cette dernière atteint le crâne pour participer au polygone de Willis.",
+  "doute": null
+ },
+ "U-162": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "selon le cours, elle n'en donne aucune, et non 2 ; elle monte au cou sans se ramifier."
+   },
+   "B": {
+    "v": false,
+    "t": "selon le cours, elle n'en donne aucune, et non 7 ; elle monte au cou sans se ramifier."
+   },
+   "C": {
+    "v": true,
+    "t": "selon le cours, la carotide interne ne donne aucune collatérale : c'est vrai pour son trajet cervical."
+   },
+   "D": {
+    "v": false,
+    "t": "selon le cours, elle n'en donne aucune, et non 1 ; elle monte au cou sans se ramifier."
+   },
+   "E": {
+    "v": false,
+    "t": "selon le cours, elle n'en donne aucune, et non 3 ; elle monte au cou sans se ramifier."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "2",
+     "fix": "aucune"
+    }
+   ],
+   "B": [
+    {
+     "t": "7",
+     "fix": "aucune"
+    }
+   ],
+   "C": [
+    {
+     "t": "Aucune"
+    }
+   ],
+   "D": [
+    {
+     "t": "1",
+     "fix": "aucune"
+    }
+   ],
+   "E": [
+    {
+     "t": "3",
+     "fix": "aucune"
+    }
+   ]
+  },
+  "retenir": "Au cou, la carotide interne ne donne aucune collatérale.",
+  "nota": "L'absence de branche cervicale permet de distinguer la carotide interne de la carotide externe, qui en donne plusieurs. Les branches de la carotide interne naissent plus haut, dans le rocher et surtout dans le crâne, avant sa terminaison.",
+  "doute": "La carotide interne n'a pas de collatérale au cou, mais elle en a dans le crâne (ophtalmique, communicante postérieure, choroïdienne antérieure) ; la question ne le précise pas."
+ },
+ "U-163": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "le compte est six, et non 2 : thyroïdienne supérieure, linguale, faciale, pharyngienne ascendante, occipitale et auriculaire postérieure."
+   },
+   "B": {
+    "v": true,
+    "t": "thyroïdienne supérieure, linguale, faciale, pharyngienne ascendante, occipitale et auriculaire postérieure font six collatérales."
+   },
+   "C": {
+    "v": false,
+    "t": "le compte est six, et non 4 : thyroïdienne supérieure, linguale, faciale, pharyngienne ascendante, occipitale et auriculaire postérieure."
+   },
+   "D": {
+    "v": false,
+    "t": "le compte est six, et non 1 : thyroïdienne supérieure, linguale, faciale, pharyngienne ascendante, occipitale et auriculaire postérieure."
+   },
+   "E": {
+    "v": false,
+    "t": "le compte est six, et non 3 : thyroïdienne supérieure, linguale, faciale, pharyngienne ascendante, occipitale et auriculaire postérieure."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "2",
+     "fix": "6"
+    }
+   ],
+   "B": [
+    {
+     "t": "6"
+    }
+   ],
+   "C": [
+    {
+     "t": "4",
+     "fix": "6"
+    }
+   ],
+   "D": [
+    {
+     "t": "1",
+     "fix": "6"
+    }
+   ],
+   "E": [
+    {
+     "t": "3",
+     "fix": "6"
+    }
+   ]
+  },
+  "retenir": "Carotide externe : 6 collatérales et 2 terminales (maxillaire, temporale superficielle).",
+  "nota": "La carotide externe irrigue le cou et la face. En avant naissent la thyroïdienne supérieure, la linguale et la faciale ; en arrière l'occipitale et l'auriculaire postérieure ; en dedans la pharyngienne ascendante.",
+  "doute": null
+ },
+ "U-164": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "l'aorte abdominale est loin du cou ; la carotide commune droite naît du tronc artériel brachio-céphalique."
+   },
+   "B": {
+    "v": true,
+    "t": "le tronc brachio-céphalique se divise en carotide commune droite et sous-clavière droite."
+   },
+   "C": {
+    "v": false,
+    "t": "l'arc aortique donne directement la carotide commune gauche, pas la droite."
+   },
+   "D": {
+    "v": false,
+    "t": "l'artère radiale est une artère de l'avant-bras, sans rapport avec l'origine de la carotide."
+   },
+   "E": {
+    "v": false,
+    "t": "un tronc veineux ne donne pas d'artère ; l'origine est le tronc artériel brachio-céphalique."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "L’aorte abdominale",
+     "fix": "Le tronc artériel brachio-céphalique"
+    }
+   ],
+   "B": [
+    {
+     "t": "Tronc artériel brachio-céphalique"
+    }
+   ],
+   "C": [
+    {
+     "t": "Arc aortique",
+     "fix": "Tronc artériel brachio-céphalique"
+    }
+   ],
+   "D": [
+    {
+     "t": "Artère radiale",
+     "fix": "Tronc artériel brachio-céphalique"
+    }
+   ],
+   "E": [
+    {
+     "t": "Tronc veineux",
+     "fix": "Tronc artériel"
+    }
+   ]
+  },
+  "retenir": "Carotide commune droite : née du tronc artériel brachio-céphalique ; gauche : née de l'arc aortique.",
+  "nota": "L'arc aortique donne successivement le tronc artériel brachio-céphalique, la carotide commune gauche et la sous-clavière gauche. La carotide commune droite n'a donc qu'un trajet cervical, alors que la gauche a aussi un segment thoracique.",
+  "doute": null
+ },
+ "U-167": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "la carotide commune ne donne aucune collatérale importante ; elle se termine en deux branches."
+   },
+   "B": {
+    "v": true,
+    "t": "elle monte jusqu'à sa bifurcation sans donner de branche collatérale."
+   },
+   "C": {
+    "v": false,
+    "t": "à gauche, elle naît directement de l'arc aortique, dans le thorax."
+   },
+   "D": {
+    "v": true,
+    "t": "à droite, le tronc artériel brachio-céphalique bifurque à la base du cou en carotide commune et sous-clavière."
+   },
+   "E": {
+    "v": false,
+    "t": "l'origine diffère : tronc artériel brachio-céphalique à droite, arc aortique à gauche."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "5 collaterales",
+     "fix": "aucune collaterale"
+    }
+   ],
+   "B": [
+    {
+     "t": "n’a pas de collaterales"
+    }
+   ],
+   "C": [
+    {
+     "t": "a la base du cou, de la bifurcation du TABC",
+     "fix": "dans le thorax, de l’arc aortique"
+    }
+   ],
+   "D": [
+    {
+     "t": "a droite"
+    },
+    {
+     "t": "bifurcation du TABC"
+    }
+   ],
+   "E": [
+    {
+     "t": "la meme origine",
+     "fix": "une origine differente"
+    }
+   ]
+  },
+  "retenir": "Carotide commune : sans collatérale ; droite née du TABC, gauche née de l'arc aortique.",
+  "nota": "L'asymétrie vient de l'arc aortique : il n'existe qu'un tronc artériel brachio-céphalique, à droite. La carotide commune gauche est donc plus longue, avec un segment thoracique. Des deux côtés, l'artère ne se ramifie qu'à sa terminaison.",
+  "doute": null
+ },
+ "U-168": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "selon le cours, le glomus carotidien est un organe noble."
+   },
+   "B": {
+    "v": false,
+    "t": "il siège à la face postérieure de la bifurcation carotidienne, et non en avant du sinus."
+   },
+   "C": {
+    "v": false,
+    "t": "il n'est pas thermorégulateur : c'est un chémorécepteur sensible à l'oxygène, au gaz carbonique et au pH du sang."
+   },
+   "D": {
+    "v": true,
+    "t": "selon le cours, il participe à la régulation de la pression artérielle, par voie réflexe."
+   },
+   "E": {
+    "v": false,
+    "t": "il se trouve dans le cou, à la bifurcation carotidienne, loin du sinus maxillaire qui est dans la face."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "organe noble"
+    }
+   ],
+   "B": [
+    {
+     "t": "en avant",
+     "fix": "en arrière"
+    }
+   ],
+   "C": [
+    {
+     "t": "la régulation thermique",
+     "fix": "la chémoréception du sang"
+    }
+   ],
+   "D": [
+    {
+     "t": "régulation de la pression artérielle"
+    }
+   ],
+   "E": [
+    {
+     "t": "en arrière du sinus maxillaire",
+     "fix": "à la bifurcation carotidienne"
+    }
+   ]
+  },
+  "retenir": "Glomus carotidien : chémorécepteur à la bifurcation carotidienne ; sinus carotidien : barorécepteur.",
+  "nota": "Deux récepteurs voisins siègent à la bifurcation carotidienne : le sinus, dilatation de la paroi sensible à la pression, et le glomus, petit corps sensible à la composition chimique du sang. Leurs informations gagnent le tronc cérébral surtout par le nerf glosso-pharyngien.",
+  "doute": "« Organe noble » est un terme vague, invérifiable. Le glomus est surtout un chémorécepteur ; la pression artérielle dépend principalement du sinus carotidien, même si un effet réflexe du glomus existe."
+ },
+ "U-169": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "elle naît de l'artère sous-clavière et appartient au système sous-clavier, puis vertébro-basilaire."
+   },
+   "B": {
+    "v": true,
+    "t": "elle entre dans le crâne par le foramen magnum, puis s'unit à l'opposée pour former l'artère basilaire."
+   },
+   "C": {
+    "v": false,
+    "t": "selon le cours, le lobe temporal relève du système carotidien, surtout par l'artère cérébrale moyenne."
+   },
+   "D": {
+    "v": true,
+    "t": "elle vascularise le cervelet, notamment par l'artère cérébelleuse postéro-inférieure."
+   },
+   "E": {
+    "v": true,
+    "t": "elle naît de la sous-clavière à la base du cou : c'est l'une de ses collatérales cervicales."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "système carotidien",
+     "fix": "système sous-clavier"
+    }
+   ],
+   "B": [
+    {
+     "t": "foramen magnum"
+    }
+   ],
+   "C": [
+    {
+     "t": "lobe temporal"
+    }
+   ],
+   "D": [
+    {
+     "t": "vascularise le cervelet"
+    }
+   ],
+   "E": [
+    {
+     "t": "collatérales cervicales"
+    },
+    {
+     "t": "artere sous claviere"
+    }
+   ]
+  },
+  "retenir": "Vertébrale : branche de la sous-clavière, entre par le foramen magnum, vascularise notamment le cervelet.",
+  "nota": "L'artère vertébrale monte dans les foramens transversaires cervicaux, traverse le foramen magnum et rejoint son homologue pour former le tronc basilaire. Ce système irrigue le tronc cérébral, le cervelet et la partie postérieure du cerveau.",
+  "doute": "La partie inféro-médiale du lobe temporal est irriguée par l'artère cérébrale postérieure, issue du système vertébro-basilaire : la proposition C est discutable."
+ },
+ "U-170": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "le tronc costo-cervical donne l'artère cervicale profonde et l'artère intercostale suprême."
+   },
+   "B": {
+    "v": false,
+    "t": "il donne plusieurs artères, notamment la thyroïdienne inférieure, la cervicale ascendante, la suprascapulaire et la cervicale transverse."
+   },
+   "C": {
+    "v": false,
+    "t": "la cervicale ascendante vient du tronc thyro-bicervico-scapulaire, souvent par la thyroïdienne inférieure."
+   },
+   "D": {
+    "v": true,
+    "t": "toutes deux naissent du tronc costo-cervical."
+   },
+   "E": {
+    "v": false,
+    "t": "elle pénètre dans la boîte crânienne par le foramen magnum."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "tronc costo-cervical"
+    },
+    {
+     "t": "deux artères"
+    }
+   ],
+   "B": [
+    {
+     "t": "ne donne aucune artère",
+     "fix": "donne plusieurs artères"
+    }
+   ],
+   "C": [
+    {
+     "t": "de l’artere vertebrale",
+     "fix": "du tronc thyro-bicervico-scapulaire"
+    }
+   ],
+   "D": [
+    {
+     "t": "la même origine"
+    }
+   ],
+   "E": [
+    {
+     "t": "n’entre pas",
+     "fix": "entre"
+    }
+   ]
+  },
+  "retenir": "Tronc costo-cervical : deux branches, cervicale profonde et intercostale suprême.",
+  "nota": "La sous-clavière donne notamment la vertébrale, le tronc thyro-bicervico-scapulaire et le tronc costo-cervical. La vertébrale monte jusqu'à l'encéphale ; les deux troncs se distribuent à la thyroïde, au cou, à l'épaule et aux premiers espaces intercostaux.",
+  "doute": null
+ },
+ "U-171": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "on décrit deux réseaux veineux, superficiel et profond ; il n'y a pas de réseau intermédiaire."
+   },
+   "B": {
+    "v": true,
+    "t": "selon le cours, les veines décrites existent à droite et à gauche."
+   },
+   "C": {
+    "v": false,
+    "t": "la jugulaire interne est la principale veine du système profond."
+   },
+   "D": {
+    "v": true,
+    "t": "elles drainent le pôle inférieur de la glande thyroïde vers les troncs veineux brachio-céphaliques."
+   },
+   "E": {
+    "v": true,
+    "t": "la veine vertébrale, satellite de l'artère vertébrale, fait partie des veines profondes."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "3 réseaux",
+     "fix": "2 réseaux"
+    },
+    {
+     "t": "le superficiel, l'intermédiaire et le profond",
+     "fix": "le superficiel et le profond"
+    }
+   ],
+   "B": [
+    {
+     "t": "sont paires"
+    }
+   ],
+   "C": [
+    {
+     "t": "superficiel",
+     "fix": "profond"
+    }
+   ],
+   "D": [
+    {
+     "t": "veines thyroïdiennes inférieures"
+    },
+    {
+     "t": "pôle inférieur"
+    }
+   ],
+   "E": [
+    {
+     "t": "système veineux profond"
+    }
+   ]
+  },
+  "retenir": "Deux réseaux veineux cervico-céphaliques : superficiel (jugulaires externe et antérieure) et profond (jugulaire interne, vertébrale).",
+  "nota": "Le réseau superficiel chemine sous la peau et comprend les jugulaires externe et antérieure. Le réseau profond accompagne les axes artériels, avec la jugulaire interne et la vertébrale. Des anastomoses, dont la veine faciale, relient les deux.",
+  "doute": null
+ },
+ "U-172": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "la jugulaire externe se termine dans la veine sous-clavière, et non dans la veine vertébrale."
+   },
+   "B": {
+    "v": false,
+    "t": "elle naît dans la région parotidienne, près de l'angle de la mandibule, et non de la glande sous-maxillaire."
+   },
+   "C": {
+    "v": true,
+    "t": "la veine communicante intra-parotidienne unit la jugulaire externe au système de la veine faciale."
+   },
+   "D": {
+    "v": true,
+    "t": "selon le cours, cette anastomose avec la faciale passe par la veine communicante dite inter-parotidienne."
+   },
+   "E": {
+    "v": false,
+    "t": "selon le cours, la veine occipitale n'est pas une collatérale de la jugulaire externe ; son drainage est décrit de façon variable."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "la veine vertébrale",
+     "fix": "la veine sous-clavière"
+    }
+   ],
+   "B": [
+    {
+     "t": "la glande sous maxillaire",
+     "fix": "la région parotidienne"
+    }
+   ],
+   "C": [
+    {
+     "t": "communicante intra-parotidienne"
+    }
+   ],
+   "D": [
+    {
+     "t": "communicante inter-parotidienne"
+    }
+   ],
+   "E": [
+    {
+     "t": "une de ses collatérales"
+    }
+   ]
+  },
+  "retenir": "La jugulaire externe naît dans la région parotidienne, communique avec la faciale et se jette dans la sous-clavière.",
+  "nota": "La jugulaire externe est une veine superficielle : elle descend de la région parotidienne en croisant le muscle sterno-cléido-mastoïdien, puis perfore le fascia sus-claviculaire pour rejoindre la sous-clavière. Une veine communicante la relie à la veine faciale.",
+  "doute": "« Inter-parotidienne » (D) semble un doublon mal tapé d'« intra-parotidienne » (C). Le drainage de la veine occipitale superficielle dans la jugulaire externe (E) varie selon les auteurs."
+ },
+ "U-173": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "la veine faciale, superficielle, rejoint la jugulaire interne, profonde, et unit ainsi les deux réseaux."
+   },
+   "B": {
+    "v": true,
+    "t": "selon le cours, la veine jugulaire antérieure naît de la veine faciale."
+   },
+   "C": {
+    "v": false,
+    "t": "les jugulaires antérieure et externe sont superficielles ; seule la jugulaire interne est profonde."
+   },
+   "D": {
+    "v": false,
+    "t": "c'est la jugulaire interne qui forme ce tronc avec la sous-clavière ; l'externe se jette dans la sous-clavière."
+   },
+   "E": {
+    "v": true,
+    "t": "la réunion de la jugulaire interne et de la sous-clavière forme le tronc veineux brachio-céphalique."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "l’anastomose"
+    },
+    {
+     "t": "réseau veineux profond et superficiel"
+    }
+   ],
+   "B": [
+    {
+     "t": "naît de la veine faciale"
+    }
+   ],
+   "C": [
+    {
+     "t": "antérieures, externe et internes",
+     "fix": "internes seules"
+    }
+   ],
+   "D": [
+    {
+     "t": "externe",
+     "fix": "interne"
+    }
+   ],
+   "E": [
+    {
+     "t": "jugulaire interne"
+    },
+    {
+     "t": "tronc veineux brachio-céphalique"
+    }
+   ]
+  },
+  "retenir": "Jugulaire interne + sous-clavière = tronc veineux brachio-céphalique.",
+  "nota": "Des trois jugulaires, seule l'interne est profonde et forme, avec la sous-clavière, le tronc veineux brachio-céphalique. L'antérieure et l'externe, superficielles, sont des affluents situés en amont. La veine faciale établit un pont entre les deux réseaux.",
+  "doute": "Classiquement, la jugulaire antérieure naît de veines sus-hyoïdiennes (sous-mentales) ; le cours affirme pourtant qu'elle naît de la veine faciale (B)."
+ },
+ "U-174": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "elle reçoit des collatérales : les veines superficielles de la région cervicale antérieure."
+   },
+   "B": {
+    "v": true,
+    "t": "selon le cours, elle naît de la veine faciale."
+   },
+   "C": {
+    "v": false,
+    "t": "la veine communicante intra-parotidienne relie la veine faciale à la jugulaire externe, et non à l'antérieure."
+   },
+   "D": {
+    "v": false,
+    "t": "elle se jette dans la sous-clavière ou la jugulaire externe ; la jugulaire interne, elle, forme le tronc brachio-céphalique."
+   },
+   "E": {
+    "v": true,
+    "t": "elle draine les veines superficielles de la partie antérieure du cou."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "Ne possède pas de",
+     "fix": "Possède des"
+    }
+   ],
+   "B": [
+    {
+     "t": "veinefaciale"
+    }
+   ],
+   "C": [
+    {
+     "t": "veine communicante intra-parotidienne"
+    }
+   ],
+   "D": [
+    {
+     "t": "jugulaire interne",
+     "fix": "jugulaire externe"
+    }
+   ],
+   "E": [
+    {
+     "t": "veines superficielles"
+    },
+    {
+     "t": "région cervicale antérieure"
+    }
+   ]
+  },
+  "retenir": "Jugulaire antérieure : veine superficielle qui draine la région cervicale antérieure (origine faciale selon le cours).",
+  "nota": "La jugulaire antérieure descend près de la ligne médiane, à la face antérieure du cou, en collectant les veines superficielles. À la base du cou, elle s'oriente en dehors pour rejoindre la sous-clavière ou la jugulaire externe.",
+  "doute": "Classiquement, la jugulaire antérieure naît de veines sus-hyoïdiennes (sous-mentales), avec des anastomoses faciales ; le cours dit « de la veine faciale » (B)."
+ },
+ "U-175": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "la veine vertébrale appartient au système veineux profond."
+   },
+   "B": {
+    "v": true,
+    "t": "elle accompagne l'artère carotide commune puis interne, avec le nerf vague : c'est l'axe vasculaire du cou."
+   },
+   "C": {
+    "v": true,
+    "t": "le tronc thyro-linguo-facial et la thyroïdienne moyenne sont des affluents de la jugulaire interne."
+   },
+   "D": {
+    "v": false,
+    "t": "elles sont paires, présentes à droite et à gauche, comme les jugulaires internes et les vertébrales."
+   },
+   "E": {
+    "v": true,
+    "t": "elles drainent le bas de la glande thyroïde vers les troncs veineux brachio-céphaliques."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "n’en fait pas partie",
+     "fix": "en fait partie"
+    }
+   ],
+   "B": [
+    {
+     "t": "système carotidien"
+    },
+    {
+     "t": "axe vasculaire du cou"
+    }
+   ],
+   "C": [
+    {
+     "t": "collatérales de la veine jugulaire interne"
+    }
+   ],
+   "D": [
+    {
+     "t": "impaires",
+     "fix": "paires"
+    }
+   ],
+   "E": [
+    {
+     "t": "veines thyroïdiennes inférieures"
+    },
+    {
+     "t": "pôle inférieur"
+    }
+   ]
+  },
+  "retenir": "La jugulaire interne, collectrice profonde principale, forme avec la carotide l'axe vasculaire du cou.",
+  "nota": "Le système profond comprend surtout la jugulaire interne et la veine vertébrale. La jugulaire interne reçoit le tronc thyro-linguo-facial et la thyroïdienne moyenne, tandis que les thyroïdiennes inférieures descendent vers les troncs brachio-céphaliques.",
+  "doute": null
+ },
+ "U-176": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "le groupe occipital draine la région occipitale."
+   },
+   "B": {
+    "v": false,
+    "t": "selon le cours, le groupe mastoïdien draine la région temporale et l'oreille externe."
+   },
+   "C": {
+    "v": true,
+    "t": "le groupe parotidien reçoit la lymphe de la partie latérale de l'hémiface."
+   },
+   "D": {
+    "v": false,
+    "t": "le groupe submandibulaire draine les paupières, le nez, les lèvres et la cavité orale."
+   },
+   "E": {
+    "v": false,
+    "t": "le groupe submental draine la lèvre inférieure, le menton et la partie antérieure de la cavité orale."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "occipital",
+     "fix": "parotidien"
+    }
+   ],
+   "B": [
+    {
+     "t": "mastoïdien",
+     "fix": "parotidien"
+    }
+   ],
+   "C": [
+    {
+     "t": "Groupe parotidien"
+    }
+   ],
+   "D": [
+    {
+     "t": "submandibulaire",
+     "fix": "parotidien"
+    }
+   ],
+   "E": [
+    {
+     "t": "submental",
+     "fix": "parotidien"
+    }
+   ]
+  },
+  "retenir": "La partie latérale de l'hémiface se draine vers le groupe parotidien.",
+  "nota": "Les groupes du cercle péri-cervical drainent chacun le territoire voisin : occipital en arrière, mastoïdien derrière l'oreille, parotidien pour la face latérale, submandibulaire pour la face médiane et la bouche, submental pour le menton.",
+  "doute": null
+ },
+ "U-177": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "le groupe occipital est pair : il existe de chaque côté."
+   },
+   "B": {
+    "v": false,
+    "t": "le groupe mastoïdien est pair : il existe de chaque côté."
+   },
+   "C": {
+    "v": false,
+    "t": "le groupe parotidien est pair : il existe de chaque côté."
+   },
+   "D": {
+    "v": false,
+    "t": "le groupe submandibulaire est pair : il existe de chaque côté."
+   },
+   "E": {
+    "v": true,
+    "t": "situé sur la ligne médiane, sous le menton, le groupe submental est le seul impair."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "occipital",
+     "fix": "submental"
+    }
+   ],
+   "B": [
+    {
+     "t": "mastoïdien",
+     "fix": "submental"
+    }
+   ],
+   "C": [
+    {
+     "t": "parotidien",
+     "fix": "submental"
+    }
+   ],
+   "D": [
+    {
+     "t": "submandibulaire",
+     "fix": "submental"
+    }
+   ],
+   "E": [
+    {
+     "t": "Groupe submental"
+    }
+   ]
+  },
+  "retenir": "Seul le groupe submental, médian, est impair.",
+  "nota": "Les nœuds submentaux occupent l'espace médian sous le menton, entre les ventres antérieurs des deux digastriques. Les autres groupes sont latéraux et symétriques, donc présents à droite et à gauche.",
+  "doute": null
+ },
+ "U-178": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "la chaîne jugulaire interne est satellite de la veine jugulaire interne."
+   },
+   "B": {
+    "v": true,
+    "t": "la chaîne jugulaire externe suit le trajet de la veine jugulaire externe."
+   },
+   "C": {
+    "v": false,
+    "t": "la chaîne jugulaire antérieure accompagne la veine jugulaire antérieure."
+   },
+   "D": {
+    "v": false,
+    "t": "la chaîne profonde suit la jugulaire interne, et non la veine jugulaire externe."
+   },
+   "E": {
+    "v": false,
+    "t": "la réponse B est juste : la chaîne jugulaire externe accompagne la veine du même nom."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "interne",
+     "fix": "externe"
+    }
+   ],
+   "B": [
+    {
+     "t": "Jugulaire externe"
+    }
+   ],
+   "C": [
+    {
+     "t": "antérieure",
+     "fix": "externe"
+    }
+   ],
+   "D": [
+    {
+     "t": "profonde",
+     "fix": "externe"
+    }
+   ]
+  },
+  "retenir": "Chaque chaîne jugulaire porte le nom de la veine qu'elle accompagne.",
+  "nota": "Les chaînes lymphatiques du cou suivent les axes veineux. La chaîne jugulaire externe, superficielle, longe la veine sur le sterno-cléido-mastoïdien ; la chaîne jugulaire interne, profonde, est la principale voie collectrice.",
+  "doute": null
+ },
+ "U-179": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "selon le cours, cette voie y aboutit aussi ; seule D est retenue car elle regroupe A, B et C."
+   },
+   "B": {
+    "v": false,
+    "t": "selon le cours, cette voie y aboutit aussi ; seule D est retenue car elle regroupe A, B et C."
+   },
+   "C": {
+    "v": false,
+    "t": "selon le cours, cette voie y aboutit aussi ; seule D est retenue car elle regroupe A, B et C."
+   },
+   "D": {
+    "v": true,
+    "t": "les voies jugulaire interne, sus-claviculaire et récurrentielle aboutissent toutes à cette région veineuse."
+   },
+   "E": {
+    "v": false,
+    "t": "faux, car les voies citées aboutissent bien au tronc veineux brachio-céphalique selon le cours."
+   }
+  },
+  "hl": {},
+  "retenir": "Jugulaire interne, sus-claviculaire et récurrentielle : les trois voies aboutissent au tronc veineux brachio-céphalique.",
+  "nota": "La lymphe de la tête et du cou retourne au sang à la base du cou, près de la réunion des veines jugulaire interne et sous-clavière, où commence le tronc brachio-céphalique. Les différentes voies collectrices y convergent.",
+  "doute": "D étant « toutes justes », A, B et C sont chacune exactes ; elles ne sont comptées fausses que parce que la grille attend la seule réponse D."
+ },
+ "U-180": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "le réseau cervico-céphalique ne draine que son territoire, pas l'ensemble du corps."
+   },
+   "B": {
+    "v": false,
+    "t": "la respiration n'est pas une fonction lymphatique ; ce réseau draine la lymphe des tissus."
+   },
+   "C": {
+    "v": false,
+    "t": "la circulation sanguine dépend du cœur et des vaisseaux sanguins ; les lymphatiques transportent la lymphe."
+   },
+   "D": {
+    "v": true,
+    "t": "ce réseau collecte la lymphe des tissus céphaliques et cervicaux et la ramène vers le sang veineux."
+   },
+   "E": {
+    "v": false,
+    "t": "faux, car la réponse D décrit correctement la fonction principale."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "du corps",
+     "fix": "de la tête et du cou"
+    }
+   ],
+   "B": [
+    {
+     "t": "Participer à la respiration"
+    }
+   ],
+   "C": [
+    {
+     "t": "la circulation sanguine",
+     "fix": "le drainage de la lymphe"
+    }
+   ],
+   "D": [
+    {
+     "t": "Drainer"
+    },
+    {
+     "t": "de la tête et du cou"
+    }
+   ]
+  },
+  "retenir": "Fonction principale : drainer la lymphe des tissus de la tête et du cou.",
+  "nota": "Les vaisseaux lymphatiques recueillent le liquide interstitiel et le font passer par des nœuds qui le filtrent et participent à la défense immunitaire. La lymphe rejoint ensuite la circulation veineuse à la base du cou.",
+  "doute": null
+ },
+ "U-181": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "le groupe occipital est situé en arrière, dans la région occipitale."
+   },
+   "B": {
+    "v": false,
+    "t": "le groupe mastoïdien est situé derrière l'oreille, sur la mastoïde."
+   },
+   "C": {
+    "v": false,
+    "t": "le groupe parotidien est situé dans la région parotidienne, en avant de l'oreille."
+   },
+   "D": {
+    "v": false,
+    "t": "le groupe submandibulaire est latéral, contre la glande submandibulaire, sous la mandibule."
+   },
+   "E": {
+    "v": true,
+    "t": "il occupe le triangle submental, entre les ventres antérieurs droit et gauche des digastriques."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "occipital",
+     "fix": "submental"
+    }
+   ],
+   "B": [
+    {
+     "t": "mastoïdien",
+     "fix": "submental"
+    }
+   ],
+   "C": [
+    {
+     "t": "parotidien",
+     "fix": "submental"
+    }
+   ],
+   "D": [
+    {
+     "t": "submandibulaire",
+     "fix": "submental"
+    }
+   ],
+   "E": [
+    {
+     "t": "Groupe submental"
+    }
+   ]
+  },
+  "retenir": "Entre les deux ventres antérieurs des digastriques : le groupe submental.",
+  "nota": "Le triangle submental est limité de chaque côté par le ventre antérieur du digastrique et en bas par l'os hyoïde. Ses nœuds, médians, drainent le menton, la lèvre inférieure et l'avant de la bouche.",
+  "doute": null
+ },
+ "U-182": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "selon le cours, ce n'est pas la réponse attendue ; à droite, c'est le canal lymphatique droit."
+   },
+   "B": {
+    "v": false,
+    "t": "selon le cours, à droite, la terminaison veineuse attendue est celle du canal lymphatique droit."
+   },
+   "C": {
+    "v": false,
+    "t": "selon le cours, ce n'est pas la voie terminale droite attendue, qui est le canal lymphatique droit."
+   },
+   "D": {
+    "v": true,
+    "t": "le canal lymphatique droit s'abouche à droite au confluent des veines jugulaire interne et sous-clavière."
+   },
+   "E": {
+    "v": false,
+    "t": "le canal thoracique se termine à gauche, au confluent jugulo-sous-clavier gauche."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "Voie jugulaire interne",
+     "fix": "Canal lymphatique droit"
+    }
+   ],
+   "B": [
+    {
+     "t": "Voie sus-claviculaire",
+     "fix": "Canal lymphatique droit"
+    }
+   ],
+   "C": [
+    {
+     "t": "Voie récurrentielle",
+     "fix": "Canal lymphatique droit"
+    }
+   ],
+   "D": [
+    {
+     "t": "lymphatique droit"
+    }
+   ],
+   "E": [
+    {
+     "t": "Canal thoracique",
+     "fix": "Canal lymphatique droit"
+    }
+   ]
+  },
+  "retenir": "À droite : canal lymphatique droit ; à gauche : canal thoracique.",
+  "nota": "Le canal lymphatique droit, très court, draine le quart supérieur droit du corps. Le canal thoracique, beaucoup plus long, draine le reste. Tous deux rejoignent le sang veineux à la base du cou, là où naît le tronc brachio-céphalique.",
+  "doute": null
+ },
+ "U-183": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "elle longe la veine jugulaire interne, sur le côté du cou, et non au-dessus de la clavicule."
+   },
+   "B": {
+    "v": true,
+    "t": "située au-dessus de la clavicule, elle reçoit la chaîne spinale et des lymphatiques du membre supérieur et du thorax."
+   },
+   "C": {
+    "v": false,
+    "t": "elle accompagne la veine jugulaire externe, plus haut dans le cou."
+   },
+   "D": {
+    "v": false,
+    "t": "elle accompagne la veine jugulaire antérieure, à la face antérieure du cou."
+   },
+   "E": {
+    "v": false,
+    "t": "la chaîne spinale suit le nerf accessoire ; sa lymphe se draine vers la chaîne sus-claviculaire."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "jugulaire interne",
+     "fix": "sus-claviculaire"
+    }
+   ],
+   "B": [
+    {
+     "t": "sus-claviculaire"
+    }
+   ],
+   "C": [
+    {
+     "t": "jugulaire externe",
+     "fix": "sus-claviculaire"
+    }
+   ],
+   "D": [
+    {
+     "t": "jugulaire antérieure",
+     "fix": "sus-claviculaire"
+    }
+   ],
+   "E": [
+    {
+     "t": "spinale",
+     "fix": "sus-claviculaire"
+    }
+   ]
+  },
+  "retenir": "La chaîne sus-claviculaire, ou cervicale transverse, reçoit la lymphe spinale, du membre supérieur et du thorax.",
+  "nota": "La chaîne sus-claviculaire forme la base du triangle lymphatique du cou, avec la chaîne jugulaire interne en avant et la chaîne spinale en arrière. Un nœud sus-claviculaire palpable peut révéler une atteinte thoracique ou abdominale.",
+  "doute": null
+ },
+ "U-184": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "selon le cours, les lymphatiques de la tête et du cou forment un ensemble fonctionnel unique."
+   },
+   "B": {
+    "v": false,
+    "t": "selon le cours, ils forment une seule unité, et non trois."
+   },
+   "C": {
+    "v": false,
+    "t": "selon le cours, ils forment une seule unité, et non deux."
+   },
+   "D": {
+    "v": false,
+    "t": "selon le cours, ils forment une seule unité, et non plusieurs."
+   },
+   "E": {
+    "v": false,
+    "t": "selon le cours, ils forment une seule unité, et non quatre."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "Une seule unité"
+    }
+   ],
+   "B": [
+    {
+     "t": "Trois unités distinctes",
+     "fix": "Une seule unité"
+    }
+   ],
+   "C": [
+    {
+     "t": "Deux unités distinctes",
+     "fix": "Une seule unité"
+    }
+   ],
+   "D": [
+    {
+     "t": "Plusieurs unités",
+     "fix": "Une seule unité"
+    }
+   ],
+   "E": [
+    {
+     "t": "Quatre unités distinctes",
+     "fix": "Une seule unité"
+    }
+   ]
+  },
+  "retenir": "Les lymphatiques de la tête et du cou constituent une seule unité.",
+  "nota": "Les groupes et chaînes de la tête et du cou sont interconnectés : le cercle péri-cervical draine vers les chaînes du cou, qui convergent à la base du cou. On les étudie donc comme un seul ensemble.",
+  "doute": null
+ },
+ "U-185": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "le cercle péri-cervical comprend six groupes, et non 4."
+   },
+   "B": {
+    "v": true,
+    "t": "il réunit les groupes occipital, mastoïdien, parotidien, submandibulaire, submental et buccal."
+   },
+   "C": {
+    "v": false,
+    "t": "le cercle péri-cervical comprend six groupes, et non 8."
+   },
+   "D": {
+    "v": false,
+    "t": "le cercle péri-cervical comprend six groupes, et non 12."
+   },
+   "E": {
+    "v": false,
+    "t": "le cercle péri-cervical comprend six groupes, et non 10."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "4",
+     "fix": "6"
+    }
+   ],
+   "B": [
+    {
+     "t": "6"
+    }
+   ],
+   "C": [
+    {
+     "t": "8",
+     "fix": "6"
+    }
+   ],
+   "D": [
+    {
+     "t": "12",
+     "fix": "6"
+    }
+   ],
+   "E": [
+    {
+     "t": "10",
+     "fix": "6"
+    }
+   ]
+  },
+  "retenir": "Cercle péri-cervical : 6 groupes (occipital, mastoïdien, parotidien, submandibulaire, submental, buccal).",
+  "nota": "Le cercle lymphatique péri-cervical entoure la jonction entre la tête et le cou. Il constitue le premier relais de la lymphe du cuir chevelu et de la face avant les chaînes cervicales. Le groupe buccal est inconstant.",
+  "doute": null
+ },
+ "U-186": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "le groupe occipital draine la région qui porte son nom, à l'arrière du crâne."
+   },
+   "B": {
+    "v": false,
+    "t": "la région buccale est située en avant, hors du territoire du groupe occipital."
+   },
+   "C": {
+    "v": false,
+    "t": "la région submandibulaire se draine vers les nœuds submandibulaires, pas occipitaux."
+   },
+   "D": {
+    "v": false,
+    "t": "la région parotidienne relève du groupe parotidien."
+   },
+   "E": {
+    "v": false,
+    "t": "selon le cours, la région temporale se draine vers le groupe mastoïdien."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "région occipitale"
+    }
+   ],
+   "B": [
+    {
+     "t": "buccale",
+     "fix": "occipitale"
+    }
+   ],
+   "C": [
+    {
+     "t": "sub-mandibulaire",
+     "fix": "occipitale"
+    }
+   ],
+   "D": [
+    {
+     "t": "parotidienne",
+     "fix": "occipitale"
+    }
+   ],
+   "E": [
+    {
+     "t": "temporale",
+     "fix": "occipitale"
+    }
+   ]
+  },
+  "retenir": "Groupe occipital : région occipitale.",
+  "nota": "Les nœuds occipitaux, près de l'insertion supérieure du trapèze, reçoivent la lymphe de la partie postérieure du cuir chevelu. Ils se drainent ensuite vers les chaînes du cou.",
+  "doute": null
+ },
+ "U-187": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "la région submandibulaire relève des nœuds submandibulaires, pas mastoïdiens."
+   },
+   "B": {
+    "v": true,
+    "t": "les nœuds mastoïdiens, derrière l'oreille, drainent la région temporale et l'oreille externe."
+   },
+   "C": {
+    "v": false,
+    "t": "la région parotidienne relève du groupe parotidien."
+   },
+   "D": {
+    "v": false,
+    "t": "la région buccale est antérieure, loin des nœuds mastoïdiens."
+   },
+   "E": {
+    "v": false,
+    "t": "la région occipitale est drainée par le groupe occipital."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "La région sub-mandibulaire",
+     "fix": "La région temporale et de l'oreille externe"
+    }
+   ],
+   "B": [
+    {
+     "t": "région temporale"
+    },
+    {
+     "t": "l'oreille externe"
+    }
+   ],
+   "C": [
+    {
+     "t": "La région parotidienne",
+     "fix": "La région temporale et de l'oreille externe"
+    }
+   ],
+   "D": [
+    {
+     "t": "La région buccale",
+     "fix": "La région temporale et de l'oreille externe"
+    }
+   ],
+   "E": [
+    {
+     "t": "La région occipitale",
+     "fix": "La région temporale et de l'oreille externe"
+    }
+   ]
+  },
+  "retenir": "Groupe mastoïdien : région temporale et oreille externe.",
+  "nota": "Les nœuds mastoïdiens, ou rétro-auriculaires, reposent sur le processus mastoïde. Ils reçoivent la lymphe de la partie voisine du cuir chevelu et du pavillon de l'oreille, puis la transmettent aux chaînes cervicales.",
+  "doute": null
+ },
+ "U-188": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "la région occipitale est drainée par le groupe occipital."
+   },
+   "B": {
+    "v": false,
+    "t": "selon le cours, la région buccale n'est pas le territoire attendu du groupe parotidien."
+   },
+   "C": {
+    "v": false,
+    "t": "la région submandibulaire se draine vers les nœuds submandibulaires."
+   },
+   "D": {
+    "v": true,
+    "t": "le groupe parotidien draine la partie latérale de la face."
+   },
+   "E": {
+    "v": false,
+    "t": "selon le cours, la région temporale et l'oreille externe sont le territoire du groupe mastoïdien."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "La région occipitale",
+     "fix": "La lymphe latérale de l'hémiface"
+    }
+   ],
+   "B": [
+    {
+     "t": "La région buccale",
+     "fix": "La lymphe latérale de l'hémiface"
+    }
+   ],
+   "C": [
+    {
+     "t": "La région sub-mandibulaire",
+     "fix": "La lymphe latérale de l'hémiface"
+    }
+   ],
+   "D": [
+    {
+     "t": "latérale de l'hémiface"
+    }
+   ],
+   "E": [
+    {
+     "t": "La région temporale et de l'oreille externe",
+     "fix": "La lymphe latérale de l'hémiface"
+    }
+   ]
+  },
+  "retenir": "Groupe parotidien : partie latérale de l'hémiface.",
+  "nota": "Les nœuds parotidiens sont situés dans la loge parotidienne et autour d'elle, en avant de l'oreille. Ils reçoivent la lymphe latérale de la face puis la conduisent vers les chaînes cervicales.",
+  "doute": "En anatomie classique, les nœuds parotidiens drainent aussi la région temporale et une partie de l'oreille externe : la proposition E n'est pas franchement fausse."
+ },
+ "U-189": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "la région submandibulaire relève des nœuds submandibulaires, pas du groupe buccal."
+   },
+   "B": {
+    "v": true,
+    "t": "selon le cours, le groupe buccal est inconstant et disposé autour de l'artère faciale."
+   },
+   "C": {
+    "v": false,
+    "t": "la lymphe latérale de l'hémiface va au groupe parotidien."
+   },
+   "D": {
+    "v": false,
+    "t": "selon le cours, ce territoire appartient au groupe mastoïdien."
+   },
+   "E": {
+    "v": false,
+    "t": "la région occipitale est drainée par le groupe occipital."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "La région sub-mandibulaire",
+     "fix": "Inconstant, disposé autour de l'artère faciale"
+    }
+   ],
+   "B": [
+    {
+     "t": "Inconstant"
+    },
+    {
+     "t": "autour de l'artère faciale"
+    }
+   ],
+   "C": [
+    {
+     "t": "La lymphe latérale de l'hémiface",
+     "fix": "Inconstant, disposé autour de l'artère faciale"
+    }
+   ],
+   "D": [
+    {
+     "t": "La région temporale et de l'oreille externe",
+     "fix": "Inconstant, disposé autour de l'artère faciale"
+    }
+   ],
+   "E": [
+    {
+     "t": "La région occipitale",
+     "fix": "Inconstant, disposé autour de l'artère faciale"
+    }
+   ]
+  },
+  "retenir": "Groupe buccal : inconstant, autour de l'artère faciale.",
+  "nota": "Le groupe buccal, ou facial, est formé de petits nœuds inconstants placés sur le trajet des vaisseaux faciaux, au niveau de la joue. Il sert de relais sur le drainage de la face vers les nœuds submandibulaires.",
+  "doute": "La question demande une région drainée, mais la réponse attendue (B) décrit la situation du groupe buccal, pas son territoire."
+ },
+ "U-190": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "selon le cours, ce territoire appartient au groupe mastoïdien."
+   },
+   "B": {
+    "v": false,
+    "t": "la lymphe latérale de l'hémiface va au groupe parotidien."
+   },
+   "C": {
+    "v": false,
+    "t": "cette description correspond au groupe buccal, pas au groupe submandibulaire."
+   },
+   "D": {
+    "v": true,
+    "t": "les nœuds submandibulaires drainent la partie médiane de la face et la cavité orale."
+   },
+   "E": {
+    "v": false,
+    "t": "la région occipitale est drainée par le groupe occipital."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "La région temporale et de l'oreille externe",
+     "fix": "Les paupières, le nez, les lèvres et la cavité orale"
+    }
+   ],
+   "B": [
+    {
+     "t": "La lymphe latérale de l'hémiface",
+     "fix": "Les paupières, le nez, les lèvres et la cavité orale"
+    }
+   ],
+   "C": [
+    {
+     "t": "Inconstant, disposé autour de l'artère faciale",
+     "fix": "Les paupières, le nez, les lèvres et la cavité orale"
+    }
+   ],
+   "D": [
+    {
+     "t": "Les paupières, le nez"
+    },
+    {
+     "t": "la cavité orale"
+    }
+   ],
+   "E": [
+    {
+     "t": "La région occipitale",
+     "fix": "Les paupières, le nez, les lèvres et la cavité orale"
+    }
+   ]
+  },
+  "retenir": "Groupe submandibulaire : paupières, nez, lèvres et cavité orale.",
+  "nota": "Les nœuds submandibulaires, le long du bord inférieur de la mandibule, forment un grand relais pour la face antérieure et la bouche. Le bout du menton et le milieu de la lèvre inférieure gagnent surtout les nœuds submentaux.",
+  "doute": null
+ },
+ "U-191": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "la région occipitale est drainée par le groupe occipital."
+   },
+   "B": {
+    "v": true,
+    "t": "les nœuds submentaux, sous le menton, reçoivent la lymphe de ces territoires antérieurs et médians."
+   },
+   "C": {
+    "v": false,
+    "t": "cette description correspond au groupe buccal."
+   },
+   "D": {
+    "v": false,
+    "t": "la lymphe latérale de l'hémiface va au groupe parotidien."
+   },
+   "E": {
+    "v": false,
+    "t": "selon le cours, ce territoire appartient au groupe mastoïdien."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "La région occipitale",
+     "fix": "La lèvre inférieure, le menton et la partie antérieure de la cavité orale"
+    }
+   ],
+   "B": [
+    {
+     "t": "La lèvre inférieure, le menton"
+    },
+    {
+     "t": "partie antérieure de la cavité orale"
+    }
+   ],
+   "C": [
+    {
+     "t": "Inconstant, disposé autour de l'artère faciale",
+     "fix": "La lèvre inférieure, le menton et la partie antérieure de la cavité orale"
+    }
+   ],
+   "D": [
+    {
+     "t": "La lymphe latérale de l'hémiface",
+     "fix": "La lèvre inférieure, le menton et la partie antérieure de la cavité orale"
+    }
+   ],
+   "E": [
+    {
+     "t": "La région temporale et de l'oreille externe",
+     "fix": "La lèvre inférieure, le menton et la partie antérieure de la cavité orale"
+    }
+   ]
+  },
+  "retenir": "Groupe submental : lèvre inférieure, menton, partie antérieure de la cavité orale.",
+  "nota": "Le groupe submental, médian et impair, est placé entre les ventres antérieurs des digastriques. Il draine les structures proches de la ligne médiane en bas de la face, puis se déverse vers les nœuds submandibulaires et jugulaires internes.",
+  "doute": null
+ },
+ "U-192": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "la classification du cours oppose chaînes superficielles et profondes, pas externes et internes."
+   },
+   "B": {
+    "v": false,
+    "t": "latérales et centrales ne sont pas les deux catégories retenues : on oppose superficielles et profondes."
+   },
+   "C": {
+    "v": false,
+    "t": "antérieures et postérieures ne sont pas les deux catégories retenues par le cours."
+   },
+   "D": {
+    "v": false,
+    "t": "supérieures et inférieures ne sont pas les deux catégories retenues par le cours."
+   },
+   "E": {
+    "v": true,
+    "t": "on distingue les chaînes superficielles et les chaînes profondes du cou."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "Les chaînes externes et les chaînes internes",
+     "fix": "Les chaînes superficielles et les chaînes profondes"
+    }
+   ],
+   "B": [
+    {
+     "t": "Les chaînes latérales et les chaînes centrales",
+     "fix": "Les chaînes superficielles et les chaînes profondes"
+    }
+   ],
+   "C": [
+    {
+     "t": "Les chaînes antérieures et les chaînes postérieures",
+     "fix": "Les chaînes superficielles et les chaînes profondes"
+    }
+   ],
+   "D": [
+    {
+     "t": "Les chaînes supérieures et les chaînes inférieures",
+     "fix": "Les chaînes superficielles et les chaînes profondes"
+    }
+   ],
+   "E": [
+    {
+     "t": "superficielles"
+    },
+    {
+     "t": "profondes"
+    }
+   ]
+  },
+  "retenir": "Au cou : chaînes lymphatiques superficielles et profondes.",
+  "nota": "La distinction repose sur le fascia cervical. Les chaînes superficielles accompagnent les veines jugulaires externe et antérieure ; les chaînes profondes, dont la jugulaire interne, reçoivent l'essentiel de la lymphe avant son retour au sang.",
+  "doute": null
+ },
+ "U-193": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "elle accompagne la veine jugulaire interne."
+   },
+   "B": {
+    "v": false,
+    "t": "elle chemine au-dessus de la clavicule, avec les vaisseaux cervicaux transverses."
+   },
+   "C": {
+    "v": true,
+    "t": "elle suit la veine jugulaire externe, comme son nom l'indique."
+   },
+   "D": {
+    "v": false,
+    "t": "la chaîne spinale est satellite du nerf accessoire."
+   },
+   "E": {
+    "v": false,
+    "t": "elle accompagne la veine jugulaire antérieure."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "interne",
+     "fix": "externe"
+    }
+   ],
+   "B": [
+    {
+     "t": "La chaîne sus-claviculaire",
+     "fix": "La chaîne jugulaire externe"
+    }
+   ],
+   "C": [
+    {
+     "t": "jugulaire externe"
+    }
+   ],
+   "D": [
+    {
+     "t": "La chaîne spinale",
+     "fix": "La chaîne jugulaire externe"
+    }
+   ],
+   "E": [
+    {
+     "t": "antérieure",
+     "fix": "externe"
+    }
+   ]
+  },
+  "retenir": "La veine jugulaire externe est accompagnée par la chaîne jugulaire externe.",
+  "nota": "La chaîne jugulaire externe est superficielle et comporte peu de nœuds, près de la partie haute de la veine, sous la parotide. Elle se draine vers la chaîne jugulaire interne, profonde.",
+  "doute": null
+ },
+ "U-194": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "selon le cours, la réponse attendue à droite est le canal lymphatique droit."
+   },
+   "B": {
+    "v": false,
+    "t": "selon le cours, ce n'est pas la voie attendue à droite, qui est le canal lymphatique droit."
+   },
+   "C": {
+    "v": false,
+    "t": "selon le cours, la voie récurrentielle n'est pas la réponse attendue à droite."
+   },
+   "D": {
+    "v": true,
+    "t": "il s'ouvre à droite à la jonction des veines jugulaire interne et sous-clavière, origine du tronc brachio-céphalique."
+   },
+   "E": {
+    "v": false,
+    "t": "le canal thoracique se termine du côté gauche."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "Voie jugulaire interne",
+     "fix": "Canal lymphatique droit"
+    }
+   ],
+   "B": [
+    {
+     "t": "Voie sus-claviculaire",
+     "fix": "Canal lymphatique droit"
+    }
+   ],
+   "C": [
+    {
+     "t": "Voie récurrentielle",
+     "fix": "Canal lymphatique droit"
+    }
+   ],
+   "D": [
+    {
+     "t": "lymphatique droit"
+    }
+   ],
+   "E": [
+    {
+     "t": "Canal thoracique",
+     "fix": "Canal lymphatique droit"
+    }
+   ]
+  },
+  "retenir": "Terminaison lymphatique droite : le canal lymphatique droit.",
+  "nota": "Le canal lymphatique droit collecte la lymphe de la moitié droite de la tête et du cou, du membre supérieur droit et de la moitié droite du thorax. Il la rend au sang au confluent veineux droit.",
+  "doute": null
+ },
+ "U-195": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "selon le cours, la réponse attendue à gauche est le canal thoracique."
+   },
+   "B": {
+    "v": false,
+    "t": "selon le cours, ce n'est pas la voie attendue à gauche, qui est le canal thoracique."
+   },
+   "C": {
+    "v": false,
+    "t": "selon le cours, la voie récurrentielle n'est pas la réponse attendue à gauche."
+   },
+   "D": {
+    "v": false,
+    "t": "le canal lymphatique droit se termine du côté droit."
+   },
+   "E": {
+    "v": true,
+    "t": "il se termine à gauche, au confluent des veines jugulaire interne et sous-clavière."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "Voie jugulaire interne",
+     "fix": "Canal thoracique"
+    }
+   ],
+   "B": [
+    {
+     "t": "Voie sus-claviculaire",
+     "fix": "Canal thoracique"
+    }
+   ],
+   "C": [
+    {
+     "t": "Voie récurrentielle",
+     "fix": "Canal thoracique"
+    }
+   ],
+   "D": [
+    {
+     "t": "Canal lymphatique droit",
+     "fix": "Canal thoracique"
+    }
+   ],
+   "E": [
+    {
+     "t": "Canal thoracique"
+    }
+   ]
+  },
+  "retenir": "Terminaison lymphatique gauche : le canal thoracique.",
+  "nota": "Le canal thoracique naît dans l'abdomen, monte dans le thorax et forme une crosse à la base gauche du cou avant de s'ouvrir dans le confluent veineux. Il draine la plus grande partie de la lymphe du corps.",
+  "doute": null
+ }
+}

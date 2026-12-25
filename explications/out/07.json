@@ -1,0 +1,2110 @@
+{
+ "U-230": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "les extrinsèques n'ont qu'une insertion sur le larynx ; l'autre est sur un élément voisin."
+   },
+   "B": {
+    "v": false,
+    "t": "selon le cours, les extrinsèques sont protecteurs ; le rôle fonctionnel revient aux muscles intrinsèques."
+   },
+   "C": {
+    "v": true,
+    "t": "leurs deux insertions, origine et terminaison, sont sur le larynx : c'est la définition d'un muscle intrinsèque."
+   },
+   "D": {
+    "v": true,
+    "t": "selon le cours, ils mobilisent le larynx en totalité, notamment pour le protéger lors de la déglutition."
+   },
+   "E": {
+    "v": false,
+    "t": "les muscles fonctionnels (intrinsèques) sont pairs pour la plupart, donc pas tous impairs."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "en totalité",
+     "fix": "en partie seulement"
+    }
+   ],
+   "B": [
+    {
+     "t": "fonctionnels",
+     "fix": "protecteurs"
+    }
+   ],
+   "C": [
+    {
+     "t": "en totalité"
+    },
+    {
+     "t": "sur les éléments du larynx"
+    }
+   ],
+   "D": [
+    {
+     "t": "protecteurs"
+    }
+   ],
+   "E": [
+    {
+     "t": "tous impaires",
+     "fix": "pour la plupart pairs"
+    }
+   ]
+  },
+  "retenir": "Intrinsèques : deux insertions sur le larynx, fonctionnels ; extrinsèques : une seule, protecteurs (selon le cours).",
+  "nota": "Les muscles intrinsèques naissent et se terminent sur le larynx et agissent sur les cordes vocales et la glotte. Les muscles extrinsèques relient le larynx aux structures voisines et le déplacent en masse, en particulier pendant la déglutition.",
+  "doute": "L'opposition « extrinsèques protecteurs / intrinsèques fonctionnels » est une convention du cours : les muscles intrinsèques participent aussi à la protection en fermant la glotte."
+ },
+ "U-231": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "elle vascularise surtout la partie supérieure (étage sus-glottique) du larynx, et non un tiers postérieur."
+   },
+   "B": {
+    "v": true,
+    "t": "elle naît de l'artère thyroïdienne supérieure et perfore la membrane thyro-hyoïdienne avec le nerf laryngé supérieur."
+   },
+   "C": {
+    "v": true,
+    "t": "branche de l'artère thyroïdienne inférieure, elle monte avec le nerf récurrent vers la face postérieure du larynx."
+   },
+   "D": {
+    "v": false,
+    "t": "la partie antérieure dépend de branches de l'artère thyroïdienne supérieure, et non de l'inférieure."
+   },
+   "E": {
+    "v": false,
+    "t": "faux : les propositions B et C sont justes."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "du 1/3 postérieur",
+     "fix": "de l’étage supérieur"
+    }
+   ],
+   "B": [
+    {
+     "t": "branche de l’artère thyroïdienne supérieure"
+    }
+   ],
+   "C": [
+    {
+     "t": "la partie postérieure"
+    }
+   ],
+   "D": [
+    {
+     "t": "thyroïdienne inférieure",
+     "fix": "thyroïdienne supérieure"
+    }
+   ]
+  },
+  "retenir": "Laryngée supérieure : de la thyroïdienne supérieure ; laryngée inférieure : de la thyroïdienne inférieure, en arrière.",
+  "nota": "Le larynx est vascularisé par deux systèmes. La thyroïdienne supérieure donne la laryngée supérieure et des branches antérieures. La thyroïdienne inférieure donne la laryngée inférieure, destinée à la partie postérieure et satellite du nerf récurrent.",
+  "doute": null
+ },
+ "U-233": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "il occupe la partie antérieure et médiane de la loge viscérale du cou, en avant du pharynx."
+   },
+   "B": {
+    "v": false,
+    "t": "il a trois fonctions : la respiration, la déglutition (protection des voies aériennes) et la phonation."
+   },
+   "C": {
+    "v": true,
+    "t": "le bord inférieur du cartilage cricoïde se continue avec la trachée."
+   },
+   "D": {
+    "v": false,
+    "t": "l'endolarynx comporte 3 étages : sus-glottique (vestibule), glottique et sous-glottique."
+   },
+   "E": {
+    "v": false,
+    "t": "faux : les propositions B et D sont fausses."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "la loge viscérale du cou"
+    }
+   ],
+   "B": [
+    {
+     "t": "2 fonctions seulement",
+     "fix": "3 fonctions, avec la respiration"
+    }
+   ],
+   "C": [
+    {
+     "t": "en bas avec la trachée"
+    }
+   ],
+   "D": [
+    {
+     "t": "2 étages",
+     "fix": "3 étages"
+    }
+   ]
+  },
+  "retenir": "Larynx : loge viscérale du cou, 3 fonctions, 3 étages, continu en bas avec la trachée.",
+  "nota": "Le larynx est un conduit de la loge viscérale du cou, ouvert en haut dans le pharynx et continu en bas avec la trachée. Sa région glottique le divise en trois étages et lui permet d'assurer respiration, phonation et protection pendant la déglutition.",
+  "doute": null
+ },
+ "U-234": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "c'est un organe cervical, placé à la partie antérieure du cou."
+   },
+   "B": {
+    "v": false,
+    "t": "on en décrit classiquement 9 : 3 impairs (thyroïde, cricoïde, épiglotte) et 3 paires (aryténoïdes, corniculés, cunéiformes)."
+   },
+   "C": {
+    "v": true,
+    "t": "le cartilage thyroïde est le plus grand des cartilages du larynx et forme la saillie laryngée."
+   },
+   "D": {
+    "v": true,
+    "t": "le cricoïde, en forme de bague à chaton, est situé sous le thyroïde et au-dessus de la trachée."
+   },
+   "E": {
+    "v": false,
+    "t": "faux : les propositions A, C et D sont justes."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "entièrement dans le cou"
+    }
+   ],
+   "B": [
+    {
+     "t": "6 cartilages",
+     "fix": "9 cartilages (classiquement)"
+    }
+   ],
+   "C": [
+    {
+     "t": "le plus volumineux"
+    }
+   ],
+   "D": [
+    {
+     "t": "sous le cartilage thyroïde"
+    }
+   ]
+  },
+  "retenir": "Le thyroïde est le plus volumineux ; le cricoïde est juste en dessous.",
+  "nota": "Le squelette du larynx associe des cartilages impairs (thyroïde, cricoïde, épiglotte) et pairs, dont les principaux sont les aryténoïdes. Le thyroïde protège l'avant ; le cricoïde, sous lui, forme l'anneau qui se continue avec la trachée.",
+  "doute": "Le nombre de cartilages varie selon le décompte des cartilages accessoires, inconstants : vérifier le chiffre retenu par le professeur."
+ },
+ "U-235": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "les cartilages accessoires (corniculés, cunéiformes, etc.) sont de petite taille et peuvent manquer."
+   },
+   "B": {
+    "v": false,
+    "t": "c'est l'inverse : l'apophyse antérieure est vocale et l'apophyse postéro-latérale est musculaire."
+   },
+   "C": {
+    "v": true,
+    "t": "le cartilage thyroïde est unique et médian, formé de deux lames réunies en avant."
+   },
+   "D": {
+    "v": false,
+    "t": "c'est l'inverse : le cricoïde a un anneau (arc) antérieur et un chaton postérieur."
+   },
+   "E": {
+    "v": true,
+    "t": "les deux aryténoïdes reposent sur le bord supérieur du chaton cricoïdien, formant les articulations crico-aryténoïdiennes."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "petits et inconstants"
+    }
+   ],
+   "B": [
+    {
+     "t": "musculaire",
+     "fix": "vocale"
+    },
+    {
+     "t": "vocale",
+     "fix": "musculaire"
+    }
+   ],
+   "C": [
+    {
+     "t": "impaire"
+    }
+   ],
+   "D": [
+    {
+     "t": "chaton",
+     "fix": "anneau"
+    },
+    {
+     "t": "anneau",
+     "fix": "chaton"
+    }
+   ],
+   "E": [
+    {
+     "t": "bord sup du chaton"
+    },
+    {
+     "t": "les 2 aryténoïde"
+    }
+   ]
+  },
+  "retenir": "Aryténoïde : apophyse vocale en avant, musculaire en arrière ; cricoïde : anneau en avant, chaton en arrière.",
+  "nota": "Le cricoïde porte en arrière, sur le bord supérieur de son chaton, les deux aryténoïdes. Ceux-ci donnent insertion en avant au ligament vocal (apophyse vocale) et latéralement à des muscles (apophyse musculaire). Le thyroïde, impair, les protège en avant.",
+  "doute": null
+ },
+ "U-237": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "ce sont les trois fonctions classiques : respiration, déglutition (protection) et phonation."
+   },
+   "B": {
+    "v": false,
+    "t": "le larynx se continue en bas par la trachée ; c'est le pharynx qui se continue par l'œsophage."
+   },
+   "C": {
+    "v": true,
+    "t": "le ligament vocal s'insère sur l'apophyse vocale de l'aryténoïde et la prolonge jusqu'au cartilage thyroïde."
+   },
+   "D": {
+    "v": false,
+    "t": "c'est le cartilage thyroïde qui est formé de deux lames réunies en avant, créant la saillie laryngée."
+   },
+   "E": {
+    "v": false,
+    "t": "c'est l'épiglotte qui bascule et ferme l'orifice supérieur du larynx lors de la déglutition."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "la respiration, la déglutition et la phonation"
+    }
+   ],
+   "B": [
+    {
+     "t": "l’œsophage",
+     "fix": "la trachée"
+    }
+   ],
+   "C": [
+    {
+     "t": "prolongent l’apophyse vocale"
+    }
+   ],
+   "D": [
+    {
+     "t": "cricoïde",
+     "fix": "thyroïde"
+    }
+   ],
+   "E": [
+    {
+     "t": "Les cartilages aryténoïdes ferment",
+     "fix": "L’épiglotte ferme"
+    }
+   ]
+  },
+  "retenir": "Pomme d'Adam = thyroïde ; fermeture à la déglutition = épiglotte ; suite en bas = trachée.",
+  "nota": "Chaque cartilage a son rôle : le thyroïde, fait de deux lames, forme la saillie antérieure ; les aryténoïdes mobilisent les cordes vocales ; l'épiglotte protège l'entrée du larynx. Sous le cricoïde commence la trachée.",
+  "doute": null
+ },
+ "U-238": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "le larynx fait suite au pharynx et se prolonge en bas par la trachée."
+   },
+   "B": {
+    "v": false,
+    "t": "il ne se compose pas seulement de paires : il a aussi 3 cartilages impairs (thyroïde, cricoïde, épiglotte)."
+   },
+   "C": {
+    "v": true,
+    "t": "elles font basculer thyroïde et cricoïde l'un sur l'autre, ce qui modifie la longueur et la tension des cordes vocales."
+   },
+   "D": {
+    "v": true,
+    "t": "selon le cours, les ligaments vestibulaires et vocaux en sont les principales formations."
+   },
+   "E": {
+    "v": false,
+    "t": "faux : la proposition B est fausse."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "par la trachée"
+    }
+   ],
+   "B": [
+    {
+     "t": "3 paires de cartilage",
+     "fix": "cartilages impairs et pairs"
+    }
+   ],
+   "C": [
+    {
+     "t": "la tension et le relâchement"
+    }
+   ],
+   "D": [
+    {
+     "t": "ligaments vestibulaires et vocaux"
+    }
+   ]
+  },
+  "retenir": "L'articulation crico-thyroïdienne règle la tension des cordes vocales.",
+  "nota": "Le larynx associe des cartilages impairs et pairs, unis par des articulations, des ligaments et des membranes. Les articulations crico-thyroïdiennes règlent la tension des cordes vocales ; la membrane fibro-élastique, épaissie en ligaments vestibulaires et vocaux, double la muqueuse.",
+  "doute": "D est discutable : la membrane fibro-élastique comprend la membrane quadrangulaire et le cône élastique, dont les ligaments vestibulaires et vocaux ne sont que des épaississements. La réponse dépend du cours."
+ },
+ "U-239": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "les aryténoïdes reposent sur le bord supérieur du chaton cricoïdien."
+   },
+   "B": {
+    "v": false,
+    "t": "le cricoïde est un cartilage unique : impair et médian."
+   },
+   "C": {
+    "v": false,
+    "t": "les cartilages accessoires sont inconstants et leur nombre est variable : on ne retient pas le chiffre de 5."
+   },
+   "D": {
+    "v": true,
+    "t": "la respiration est l'une des fonctions du larynx, avec la phonation et la déglutition."
+   },
+   "E": {
+    "v": false,
+    "t": "faux : la proposition D est juste."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "inférieur",
+     "fix": "supérieur"
+    }
+   ],
+   "B": [
+    {
+     "t": "pair",
+     "fix": "impair"
+    }
+   ],
+   "C": [
+    {
+     "t": "au nombre de 5",
+     "fix": "inconstants, en nombre variable"
+    }
+   ],
+   "D": [
+    {
+     "t": "la respiration"
+    }
+   ]
+  },
+  "retenir": "Aryténoïdes sur le bord supérieur du chaton ; cricoïde impair et médian.",
+  "nota": "Le cricoïde, anneau impair avec un chaton postérieur, sert de socle aux deux aryténoïdes. Les cartilages accessoires sont petits et variables. Cet ensemble permet au larynx d'assurer la respiration, la phonation et la protection des voies aériennes.",
+  "doute": null
+ },
+ "U-240": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "un muscle intrinsèque a son origine et sa terminaison sur le larynx."
+   },
+   "B": {
+    "v": false,
+    "t": "le dilatateur de la glotte, le crico-aryténoïdien postérieur, est un muscle intrinsèque."
+   },
+   "C": {
+    "v": false,
+    "t": "l'ary-épiglottique est innervé par le laryngé inférieur ; c'est le crico-thyroïdien qui dépend du laryngé supérieur."
+   },
+   "D": {
+    "v": true,
+    "t": "le crico-thyroïdien est innervé par le laryngé supérieur (rameau externe) ; les autres muscles intrinsèques par le récurrent."
+   },
+   "E": {
+    "v": false,
+    "t": "selon le cours, le muscle tenseur est le crico-thyroïdien : un seul de chaque côté."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "en totalité"
+    },
+    {
+     "t": "sur les éléments du larynx"
+    }
+   ],
+   "B": [
+    {
+     "t": "extrinsèques",
+     "fix": "intrinsèques"
+    }
+   ],
+   "C": [
+    {
+     "t": "Le muscle ary-épiglottique",
+     "fix": "Le muscle crico-thyroïdien"
+    }
+   ],
+   "D": [
+    {
+     "t": "crico-thyroïdien"
+    },
+    {
+     "t": "nerf laryngé supérieur"
+    }
+   ],
+   "E": [
+    {
+     "t": "deux muscles",
+     "fix": "un seul muscle"
+    }
+   ]
+  },
+  "retenir": "Crico-thyroïdien : seul muscle du laryngé supérieur ; tous les autres intrinsèques dépendent du récurrent.",
+  "nota": "Les muscles intrinsèques dilatent, ferment ou tendent la glotte. Le crico-aryténoïdien postérieur la dilate, le crico-thyroïdien tend les cordes vocales. Leur innervation motrice vient du X : laryngé supérieur pour le crico-thyroïdien, récurrent pour les autres.",
+  "doute": "E : certains auteurs comptent aussi le muscle vocal parmi les tenseurs des cordes vocales ; le cours ne semble retenir que le crico-thyroïdien."
+ },
+ "U-241": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "l'articulation crico-thyroïdienne permet un mouvement de bascule entre le cricoïde et le thyroïde."
+   },
+   "B": {
+    "v": true,
+    "t": "en basculant, elle éloigne les insertions du ligament vocal et tend les cordes vocales."
+   },
+   "C": {
+    "v": true,
+    "t": "le mouvement de bascule inverse rapproche les insertions et relâche les cordes vocales."
+   },
+   "D": {
+    "v": true,
+    "t": "la rotation et le glissement des aryténoïdes rapprochent les apophyses vocales, donc les cordes vocales."
+   },
+   "E": {
+    "v": false,
+    "t": "elle permet l'adduction et l'abduction des cordes vocales, pas leur flexion."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "la bascule du cartilage cricoïde"
+    }
+   ],
+   "B": [
+    {
+     "t": "la tension des cordes vocales"
+    }
+   ],
+   "C": [
+    {
+     "t": "le relâchement"
+    }
+   ],
+   "D": [
+    {
+     "t": "l’adduction des cordes vocales"
+    }
+   ],
+   "E": [
+    {
+     "t": "la flexion",
+     "fix": "l’abduction"
+    }
+   ]
+  },
+  "retenir": "Crico-thyroïdienne : tension et relâchement ; crico-aryténoïdienne : adduction et abduction.",
+  "nota": "Deux articulations règlent les cordes vocales. La crico-thyroïdienne, par bascule, modifie leur tension. La crico-aryténoïdienne, par rotation et glissement des aryténoïdes, les rapproche (phonation) ou les écarte (respiration).",
+  "doute": null
+ },
+ "U-242": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "selon le cours, on décrit trois membranes fibreuses."
+   },
+   "B": {
+    "v": true,
+    "t": "ces membranes unissent les cartilages entre eux et stabilisent le squelette laryngé."
+   },
+   "C": {
+    "v": true,
+    "t": "les ligaments vestibulaires soulèvent les plis vestibulaires, appelés fausses cordes vocales."
+   },
+   "D": {
+    "v": true,
+    "t": "selon le cours, les cordes vocales correspondent aux ligaments vocaux."
+   },
+   "E": {
+    "v": false,
+    "t": "faux : les propositions A à D sont justes."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "trois membranes fibreuses"
+    }
+   ],
+   "B": [
+    {
+     "t": "les pièces cartilagineuses entre elles"
+    }
+   ],
+   "C": [
+    {
+     "t": "les fausses cordes vocales"
+    }
+   ],
+   "D": [
+    {
+     "t": "les ligaments vocaux"
+    }
+   ]
+  },
+  "retenir": "Ligaments vestibulaires = fausses cordes vocales ; ligaments vocaux = cordes vocales.",
+  "nota": "Les membranes fibreuses unissent les pièces cartilagineuses. À l'intérieur, deux paires de ligaments soulèvent la muqueuse : en haut les ligaments vestibulaires (fausses cordes vocales), en bas les ligaments vocaux (cordes vocales).",
+  "doute": "D simplifie : la corde vocale (pli vocal) comprend le ligament vocal, mais aussi le muscle vocal et la muqueuse."
+ },
+ "U-244": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "les ligaments vestibulaires forment les fausses cordes vocales ; les vraies contiennent les ligaments vocaux."
+   },
+   "B": {
+    "v": false,
+    "t": "la membrane fibro-élastique double la muqueuse sur une hauteur bien plus grande que la moitié, presque en totalité."
+   },
+   "C": {
+    "v": false,
+    "t": "elle double la muqueuse ; ce sont les membranes extrinsèques qui relient les cartilages aux structures voisines."
+   },
+   "D": {
+    "v": true,
+    "t": "les membranes fibreuses unissent les cartilages du larynx entre eux."
+   },
+   "E": {
+    "v": false,
+    "t": "faux : la proposition D est juste."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "les cordes vocales",
+     "fix": "les fausses cordes vocales"
+    }
+   ],
+   "B": [
+    {
+     "t": "la moitié de sa hauteur",
+     "fix": "presque toute sa hauteur"
+    }
+   ],
+   "C": [
+    {
+     "t": "la membrane fibro-élastique relie",
+     "fix": "les membranes extrinsèques relient"
+    }
+   ],
+   "D": [
+    {
+     "t": "les pièces cartilagineuses entre elles"
+    }
+   ]
+  },
+  "retenir": "Les membranes fibreuses relient les cartilages entre eux ; la fibro-élastique double la muqueuse.",
+  "nota": "Il faut distinguer les membranes qui unissent les cartilages entre eux ou à leur voisinage de la membrane fibro-élastique, située sous la muqueuse. Cette dernière s'épaissit en ligaments vestibulaires en haut et vocaux en bas.",
+  "doute": null
+ },
+ "U-245": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "la région glottique sépare l'endolarynx en 3 étages : sus-glottique, glottique et sous-glottique."
+   },
+   "B": {
+    "v": false,
+    "t": "le vestibule est l'étage situé au-dessus des bandes ventriculaires (plis vestibulaires)."
+   },
+   "C": {
+    "v": true,
+    "t": "l'étage sous-glottique se continue directement avec la lumière de la trachée."
+   },
+   "D": {
+    "v": false,
+    "t": "il s'ouvre dans la trachée ; l'œsophage, lui, fait suite au pharynx."
+   },
+   "E": {
+    "v": false,
+    "t": "faux : la proposition C est juste."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "2 étages",
+     "fix": "3 étages"
+    }
+   ],
+   "B": [
+    {
+     "t": "au dessous",
+     "fix": "au-dessus"
+    }
+   ],
+   "C": [
+    {
+     "t": "dans la trachée"
+    }
+   ],
+   "D": [
+    {
+     "t": "l'œsophage",
+     "fix": "la trachée"
+    }
+   ]
+  },
+  "retenir": "Trois étages : vestibule au-dessus, glotte, sous-glotte qui se continue par la trachée.",
+  "nota": "La cavité laryngée se divise en trois étages autour des plis. Le vestibule s'étend de l'orifice supérieur aux bandes ventriculaires ; l'étage glottique répond aux cordes vocales ; l'étage sous-glottique se poursuit par la trachée.",
+  "doute": null
+ },
+ "U-246": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "le crico-thyroïdien est le muscle tenseur des cordes vocales, pas un constricteur."
+   },
+   "B": {
+    "v": true,
+    "t": "selon le cours, il est constricteur : il rétrécit l'entrée du larynx."
+   },
+   "C": {
+    "v": false,
+    "t": "le crico-aryténoïdien postérieur est le dilatateur de la glotte ; le constricteur est le latéral."
+   },
+   "D": {
+    "v": true,
+    "t": "le thyro-aryténoïdien rapproche les aryténoïdes du thyroïde et participe à la fermeture de la glotte."
+   },
+   "E": {
+    "v": false,
+    "t": "faux : les propositions B et D sont justes."
+   }
+  },
+  "hl": {
+   "B": [
+    {
+     "t": "Ary-Epiglottique"
+    }
+   ],
+   "C": [
+    {
+     "t": "postérieur",
+     "fix": "latéral"
+    }
+   ],
+   "D": [
+    {
+     "t": "Thyro-Arytenoidien"
+    }
+   ]
+  },
+  "retenir": "Le crico-aryténoïdien postérieur dilate la glotte ; le latéral et le thyro-aryténoïdien la ferment.",
+  "nota": "Les muscles de la glotte s'opposent : un seul dilatateur, le crico-aryténoïdien postérieur, et des constricteurs (crico-aryténoïdien latéral, thyro-aryténoïdien, aryténoïdiens). Le crico-thyroïdien agit à part comme tenseur.",
+  "doute": "B : l'ary-épiglottique resserre l'orifice supérieur du larynx, pas strictement la glotte ; certains cours le classent pourtant parmi les constricteurs."
+ },
+ "U-247": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "le larynx est entièrement situé dans le cou."
+   },
+   "B": {
+    "v": false,
+    "t": "il a trois fonctions : la respiration s'ajoute à la phonation et à la déglutition."
+   },
+   "C": {
+    "v": true,
+    "t": "son armature cartilagineuse est unie par des articulations, des ligaments et des membranes."
+   },
+   "D": {
+    "v": true,
+    "t": "de petits muscles, les muscles intrinsèques et extrinsèques, s'insèrent sur ses cartilages."
+   },
+   "E": {
+    "v": true,
+    "t": "il est dans la loge viscérale du cou, en avant du pharynx."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "partiellement",
+     "fix": "entièrement"
+    }
+   ],
+   "B": [
+    {
+     "t": "2 fonctions",
+     "fix": "3 fonctions, avec la respiration"
+    }
+   ],
+   "C": [
+    {
+     "t": "cartilage, d’articulations, de ligaments"
+    },
+    {
+     "t": "de membranes"
+    }
+   ],
+   "D": [
+    {
+     "t": "petits muscles"
+    }
+   ],
+   "E": [
+    {
+     "t": "la loge viscérale du cou"
+    }
+   ]
+  },
+  "retenir": "Larynx : organe cervical de la loge viscérale, fait de cartilages, articulations, ligaments, membranes et muscles.",
+  "nota": "Le larynx est un conduit entièrement cervical, logé dans la loge viscérale. Ses cartilages, mobiles grâce aux articulations et mus par de petits muscles, lui permettent d'assurer respiration, phonation et déglutition.",
+  "doute": null
+ },
+ "U-248": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "l'épiglotte est un cartilage unique : impair et médian."
+   },
+   "B": {
+    "v": true,
+    "t": "le cartilage thyroïde est unique, placé sur la ligne médiane en avant."
+   },
+   "C": {
+    "v": false,
+    "t": "c'est l'inverse : l'apophyse antérieure est vocale et la postéro-latérale musculaire."
+   },
+   "D": {
+    "v": false,
+    "t": "les cartilages accessoires sont petits et inconstants."
+   },
+   "E": {
+    "v": true,
+    "t": "il a un anneau étroit en avant et un chaton large en arrière."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "paire",
+     "fix": "impaire"
+    }
+   ],
+   "B": [
+    {
+     "t": "impair et médian"
+    }
+   ],
+   "C": [
+    {
+     "t": "musculaire",
+     "fix": "vocale"
+    },
+    {
+     "t": "vocale",
+     "fix": "musculaire"
+    }
+   ],
+   "D": [
+    {
+     "t": "grands et constants",
+     "fix": "petits et inconstants"
+    }
+   ],
+   "E": [
+    {
+     "t": "bague à chaton"
+    }
+   ]
+  },
+  "retenir": "Impairs : thyroïde, cricoïde, épiglotte ; aryténoïde : apophyse vocale en avant.",
+  "nota": "Les trois grands cartilages impairs et médians sont le thyroïde, le cricoïde (en bague à chaton) et l'épiglotte. Les aryténoïdes, pairs, portent une apophyse vocale antérieure et une apophyse musculaire ; les accessoires sont petits et inconstants.",
+  "doute": null
+ },
+ "U-249": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "selon le cours, les muscles du larynx sont tous pairs."
+   },
+   "B": {
+    "v": false,
+    "t": "selon le cours, les extrinsèques sont protecteurs ; les intrinsèques sont les muscles fonctionnels."
+   },
+   "C": {
+    "v": true,
+    "t": "selon le cours, ils mobilisent le larynx en totalité et participent à sa protection à la déglutition."
+   },
+   "D": {
+    "v": true,
+    "t": "leur origine et leur terminaison sont toutes deux sur le larynx."
+   },
+   "E": {
+    "v": false,
+    "t": "le plan superficiel sous-hyoïdien ne s'insère pas sur le larynx ; sterno-thyroïdien et thyro-hyoïdien appartiennent au plan profond."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "tous pairs"
+    }
+   ],
+   "B": [
+    {
+     "t": "fonctionnels",
+     "fix": "protecteurs"
+    }
+   ],
+   "C": [
+    {
+     "t": "protecteurs"
+    }
+   ],
+   "D": [
+    {
+     "t": "en totalité"
+    },
+    {
+     "t": "sur les éléments du larynx"
+    }
+   ],
+   "E": [
+    {
+     "t": "superficiel",
+     "fix": "profond"
+    }
+   ]
+  },
+  "retenir": "Muscles sous-hyoïdiens attachés au larynx (sterno-thyroïdien, thyro-hyoïdien) : plan profond.",
+  "nota": "Les muscles intrinsèques, fixés seulement au larynx, commandent la glotte et les cordes vocales. Les muscles extrinsèques le relient aux structures voisines, dont l'os hyoïde et le sternum, et le mobilisent en masse.",
+  "doute": "A : anatomiquement l'aryténoïdien transverse est impair, donc la proposition est fausse ; le cours affirme pourtant « tous pairs ». Retenir l'exception et répondre selon le professeur."
+ },
+ "U-250": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "la laryngée supérieure naît de la thyroïdienne supérieure."
+   },
+   "B": {
+    "v": false,
+    "t": "la laryngée inférieure est destinée à la partie postérieure du larynx."
+   },
+   "C": {
+    "v": true,
+    "t": "la lymphe du larynx se draine vers les chaînes jugulaires internes et récurrentielles."
+   },
+   "D": {
+    "v": false,
+    "t": "le laryngé inférieur (récurrent) est une branche du nerf vague (X), pas du glosso-pharyngien."
+   },
+   "E": {
+    "v": true,
+    "t": "le laryngé supérieur est une branche du nerf vague, sensitive surtout et motrice pour le crico-thyroïdien."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "thyroïdienne supérieure"
+    }
+   ],
+   "B": [
+    {
+     "t": "antérieure",
+     "fix": "postérieure"
+    }
+   ],
+   "C": [
+    {
+     "t": "jugulaires internes et récurrentielles"
+    }
+   ],
+   "D": [
+    {
+     "t": "IX",
+     "fix": "X"
+    }
+   ],
+   "E": [
+    {
+     "t": "naît du X"
+    }
+   ]
+  },
+  "retenir": "Les deux nerfs laryngés viennent du X ; laryngée inférieure = partie postérieure.",
+  "nota": "Artères : laryngée supérieure (de la thyroïdienne supérieure) et laryngée inférieure (de la thyroïdienne inférieure). Nerfs : laryngés supérieur et inférieur, tous deux issus du X. Lymphatiques : chaînes jugulaires internes et récurrentielles.",
+  "doute": null
+ },
+ "U-251": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "le pharynx a 3 parties : rhinopharynx, oropharynx et laryngopharynx."
+   },
+   "B": {
+    "v": true,
+    "t": "l'isthme du gosier fait communiquer la cavité orale avec l'oropharynx."
+   },
+   "C": {
+    "v": false,
+    "t": "le laryngopharynx est situé derrière le larynx ; derrière la cavité orale se trouve l'oropharynx."
+   },
+   "D": {
+    "v": true,
+    "t": "le rhinopharynx prolonge les fosses nasales en arrière, avec lesquelles il communique par les choanes."
+   },
+   "E": {
+    "v": false,
+    "t": "faux : les propositions B et D sont justes."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "2 parties",
+     "fix": "3 parties"
+    }
+   ],
+   "B": [
+    {
+     "t": "l'isthme du Gosier"
+    }
+   ],
+   "C": [
+    {
+     "t": "la cavité oral",
+     "fix": "le larynx"
+    }
+   ],
+   "D": [
+    {
+     "t": "derrière les fosses nasales"
+    }
+   ]
+  },
+  "retenir": "Rhinopharynx derrière le nez, oropharynx derrière la bouche, laryngopharynx derrière le larynx.",
+  "nota": "Le pharynx se divise en trois étages selon la cavité située en avant : les fosses nasales (par les choanes), la cavité orale (par l'isthme du gosier) et le larynx.",
+  "doute": null
+ },
+ "U-252": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "la jonction avec l'œsophage se fait au niveau du sphincter supérieur de l'œsophage, pas inférieur."
+   },
+   "B": {
+    "v": false,
+    "t": "le rhinopharynx est le pharynx nasal ; le pharynx oral est l'oropharynx."
+   },
+   "C": {
+    "v": true,
+    "t": "l'isthme du gosier est le passage entre la cavité orale et l'oropharynx."
+   },
+   "D": {
+    "v": true,
+    "t": "il limite en arrière la cavité buccale, qui s'y ouvre dans l'oropharynx."
+   },
+   "E": {
+    "v": false,
+    "t": "l'hypopharynx est derrière le larynx ; derrière les fosses nasales se trouve le rhinopharynx."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "inférieur",
+     "fix": "supérieur"
+    }
+   ],
+   "B": [
+    {
+     "t": "oral",
+     "fix": "nasal"
+    }
+   ],
+   "C": [
+    {
+     "t": "la cavité orale et l'oro-pharynx"
+    }
+   ],
+   "D": [
+    {
+     "t": "l'orifice postérieur"
+    }
+   ],
+   "E": [
+    {
+     "t": "les fosses nasales",
+     "fix": "le larynx"
+    }
+   ]
+  },
+  "retenir": "L'isthme du gosier : sortie postérieure de la bouche, entrée dans l'oropharynx.",
+  "nota": "Le pharynx a trois étages : nasal, oral et laryngé, chacun situé derrière la cavité correspondante. L'oropharynx reçoit la bouche par l'isthme du gosier, et le bas du pharynx se poursuit par l'œsophage à son sphincter supérieur.",
+  "doute": null
+ },
+ "U-261": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "la jonction avec l'œsophage se fait au niveau du sphincter supérieur de l'œsophage, pas inférieur."
+   },
+   "B": {
+    "v": false,
+    "t": "le rhinopharynx est le pharynx nasal ; le pharynx oral est l'oropharynx."
+   },
+   "C": {
+    "v": true,
+    "t": "l'isthme du gosier est le passage entre la cavité orale et l'oropharynx."
+   },
+   "D": {
+    "v": true,
+    "t": "il limite en arrière la cavité buccale, qui s'y ouvre dans l'oropharynx."
+   },
+   "E": {
+    "v": false,
+    "t": "l'hypopharynx est derrière le larynx ; derrière les fosses nasales se trouve le rhinopharynx."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "inférieur",
+     "fix": "supérieur"
+    }
+   ],
+   "B": [
+    {
+     "t": "oral",
+     "fix": "nasal"
+    }
+   ],
+   "C": [
+    {
+     "t": "la cavité orale et l'oro-pharynx"
+    }
+   ],
+   "D": [
+    {
+     "t": "l'orifice postérieur"
+    }
+   ],
+   "E": [
+    {
+     "t": "les fosses nasales",
+     "fix": "le larynx"
+    }
+   ]
+  },
+  "retenir": "Œsophage : sphincter supérieur ; rhinopharynx = nasal ; hypopharynx derrière le larynx.",
+  "nota": "Le pharynx fait suite en avant aux fosses nasales, à la bouche et au larynx, d'où ses trois étages. L'isthme du gosier marque la limite entre cavité buccale et oropharynx ; en bas, l'œsophage commence à son sphincter supérieur.",
+  "doute": null
+ },
+ "U-253": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "l'hypopharynx s'ouvre en avant dans le larynx."
+   },
+   "B": {
+    "v": false,
+    "t": "le pharynx est situé en avant du rachis cervical."
+   },
+   "C": {
+    "v": true,
+    "t": "on nomme ses étages d'après les cavités situées en avant : fosses nasales, cavité orale et larynx."
+   },
+   "D": {
+    "v": false,
+    "t": "il est subdivisé en 3 parties : rhinopharynx, oropharynx et laryngopharynx."
+   },
+   "E": {
+    "v": true,
+    "t": "les voies aérienne et digestive s'y croisent."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "avec le larynx"
+    }
+   ],
+   "B": [
+    {
+     "t": "en arrière",
+     "fix": "en avant"
+    }
+   ],
+   "C": [
+    {
+     "t": "en avant de lui"
+    },
+    {
+     "t": "communiquent avec lui"
+    }
+   ],
+   "D": [
+    {
+     "t": "4 parties",
+     "fix": "3 parties"
+    }
+   ],
+   "E": [
+    {
+     "t": "carrefour aéro-digestif"
+    }
+   ]
+  },
+  "retenir": "Pharynx : carrefour aéro-digestif, en avant du rachis, divisé en 3 parties.",
+  "nota": "Placé devant le rachis, le pharynx est ouvert en avant sur les fosses nasales, la cavité orale et le larynx. Ces trois communications définissent ses trois étages et en font le carrefour des voies aérienne et digestive.",
+  "doute": null
+ },
+ "U-254": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "la gouttière pharyngienne est ouverte en avant, sur les fosses nasales, la bouche et le larynx."
+   },
+   "B": {
+    "v": true,
+    "t": "ses parois s'attachent aux reliefs osseux et cartilagineux de la face et du cou."
+   },
+   "C": {
+    "v": true,
+    "t": "sa musculature comprend des muscles constricteurs et des muscles élévateurs."
+   },
+   "D": {
+    "v": false,
+    "t": "c'est une gouttière musculo-membraneuse, et non osseuse."
+   },
+   "E": {
+    "v": false,
+    "t": "faux : les propositions B et C sont justes."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "en arrière",
+     "fix": "en avant"
+    }
+   ],
+   "B": [
+    {
+     "t": "éléments osseux et cartilagineux"
+    }
+   ],
+   "C": [
+    {
+     "t": "constricteurs et élévateurs"
+    }
+   ],
+   "D": [
+    {
+     "t": "osseuse",
+     "fix": "musculo-membraneuse"
+    }
+   ]
+  },
+  "retenir": "Pharynx : gouttière musculo-membraneuse ouverte en avant.",
+  "nota": "Le pharynx n'a pas de squelette propre : sa gouttière musculo-membraneuse, ouverte en avant, prend appui sur les os et cartilages voisins. Des muscles constricteurs et élévateurs assurent la déglutition.",
+  "doute": null
+ },
+ "U-256": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "les muscles du pharynx sont pairs : il y en a un de chaque côté."
+   },
+   "B": {
+    "v": true,
+    "t": "constricteurs et élévateurs existent à droite et à gauche."
+   },
+   "C": {
+    "v": false,
+    "t": "tous les muscles du pharynx sont pairs : aucun n'est impair."
+   },
+   "D": {
+    "v": true,
+    "t": "on distingue les constricteurs, qui rétrécissent le pharynx, et les élévateurs, qui le soulèvent."
+   },
+   "E": {
+    "v": false,
+    "t": "faux : les propositions B et D sont justes."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "impairs",
+     "fix": "pairs"
+    }
+   ],
+   "B": [
+    {
+     "t": "tous pairs"
+    }
+   ],
+   "C": [
+    {
+     "t": "d’autres impairs"
+    }
+   ],
+   "D": [
+    {
+     "t": "constricteurs"
+    },
+    {
+     "t": "élévateurs"
+    }
+   ]
+  },
+  "retenir": "Muscles du pharynx : tous pairs, constricteurs ou élévateurs.",
+  "nota": "La paroi musculaire du pharynx est symétrique. Les constricteurs, de chaque côté, se rejoignent en arrière sur le raphé médian ; les élévateurs, plus longitudinaux, soulèvent le pharynx pendant la déglutition.",
+  "doute": null
+ },
+ "U-257": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "c'est le premier des trois constricteurs, le plus haut situé."
+   },
+   "B": {
+    "v": false,
+    "t": "il n'existe pas de constricteur moyen du larynx : le muscle concerné appartient au pharynx."
+   },
+   "C": {
+    "v": true,
+    "t": "c'est le troisième constricteur, le plus bas situé."
+   },
+   "D": {
+    "v": true,
+    "t": "c'est le deuxième constricteur, placé entre le supérieur et l'inférieur."
+   },
+   "E": {
+    "v": false,
+    "t": "faux : les propositions A, C et D sont justes."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "constricteur supérieur du pharynx"
+    }
+   ],
+   "B": [
+    {
+     "t": "larynx",
+     "fix": "pharynx"
+    }
+   ],
+   "C": [
+    {
+     "t": "constricteur inférieur du pharynx"
+    }
+   ],
+   "D": [
+    {
+     "t": "constricteur moyen du pharynx"
+    }
+   ]
+  },
+  "retenir": "Trois constricteurs du pharynx : supérieur, moyen et inférieur.",
+  "nota": "Les constricteurs supérieur, moyen et inférieur du pharynx s'étagent de haut en bas et se recouvrent partiellement. Leur contraction successive pousse le bol alimentaire vers l'œsophage.",
+  "doute": null
+ },
+ "U-258": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "supérieur, moyen et inférieur sont étagés et se recouvrent de bas en haut."
+   },
+   "B": {
+    "v": false,
+    "t": "leurs fibres se rejoignent sur un raphé médian postérieur, et non latéral."
+   },
+   "C": {
+    "v": true,
+    "t": "leurs insertions antérieures et leur réunion en arrière dessinent une gouttière ouverte en avant."
+   },
+   "D": {
+    "v": true,
+    "t": "les muscles des deux côtés s'unissent sur la ligne médiane en arrière."
+   },
+   "E": {
+    "v": false,
+    "t": "faux : les propositions A, C et D sont justes."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "3 muscles empilés"
+    }
+   ],
+   "B": [
+    {
+     "t": "latéral",
+     "fix": "médian postérieur"
+    }
+   ],
+   "C": [
+    {
+     "t": "ouverte en avant"
+    }
+   ],
+   "D": [
+    {
+     "t": "raphé médian postérieur"
+    }
+   ]
+  },
+  "retenir": "Trois constricteurs empilés, unis en arrière sur le raphé médian, gouttière ouverte en avant.",
+  "nota": "Chaque constricteur part de structures antérieures, contourne le pharynx et rejoint son homologue sur le raphé médian postérieur. Leur superposition forme une gouttière ouverte en avant sur les cavités nasale, orale et laryngée.",
+  "doute": null
+ },
+ "U-259": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "l'os hyoïde est l'origine du constricteur moyen, pas du supérieur."
+   },
+   "B": {
+    "v": true,
+    "t": "il naît de la lame médiale du processus ptérygoïde et du ligament (raphé) ptérygo-mandibulaire."
+   },
+   "C": {
+    "v": false,
+    "t": "il entoure le tiers supérieur du pharynx, et non le tiers inférieur."
+   },
+   "D": {
+    "v": true,
+    "t": "son corps quadrilatère contourne le tiers supérieur du pharynx."
+   },
+   "E": {
+    "v": false,
+    "t": "faux : les propositions B et D sont justes."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "l’os hyoïde",
+     "fix": "le processus ptérygoïde"
+    }
+   ],
+   "B": [
+    {
+     "t": "la lame médiale du processus ptérygoïde"
+    },
+    {
+     "t": "ligament ptérygo mandibulaire"
+    }
+   ],
+   "C": [
+    {
+     "t": "inférieur",
+     "fix": "supérieur"
+    }
+   ],
+   "D": [
+    {
+     "t": "1⁄3 supérieur du pharynx"
+    }
+   ]
+  },
+  "retenir": "Constricteur supérieur : processus ptérygoïde et ligament ptérygo-mandibulaire, tiers supérieur.",
+  "nota": "Le constricteur supérieur naît en avant de la lame médiale du processus ptérygoïde et du ligament ptérygo-mandibulaire. Ses fibres forment une lame quadrilatère autour du tiers supérieur du pharynx et rejoignent le raphé postérieur. Le constricteur moyen, lui, part de l'os hyoïde.",
+  "doute": null
+ },
+ "U-262": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "lors de la déglutition, cette communication se ferme pour protéger les voies aériennes."
+   },
+   "B": {
+    "v": true,
+    "t": "l'épiglotte bascule et couvre l'entrée du larynx pendant que celui-ci s'élève."
+   },
+   "C": {
+    "v": true,
+    "t": "le voile du palais s'élève et isole le rhinopharynx, empêchant le reflux nasal."
+   },
+   "D": {
+    "v": true,
+    "t": "un défaut de coordination pharyngée laisse passer des aliments vers les voies aériennes : ce sont les fausses routes."
+   },
+   "E": {
+    "v": false,
+    "t": "faux : les propositions B, C et D sont justes."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "ouverte",
+     "fix": "fermée"
+    }
+   ],
+   "B": [
+    {
+     "t": "fermée par l'épiglotte"
+    }
+   ],
+   "C": [
+    {
+     "t": "par le voile du palais"
+    }
+   ],
+   "D": [
+    {
+     "t": "perturbations pharyngées"
+    },
+    {
+     "t": "fosses routes"
+    }
+   ]
+  },
+  "retenir": "Déglutition : le voile ferme le rhinopharynx, l'épiglotte ferme le larynx.",
+  "nota": "Pendant la déglutition, le pharynx isole les voies aériennes du trajet alimentaire : le voile du palais ferme le haut, l'épiglotte protège le larynx en bas. Un trouble de ce mécanisme provoque reflux nasal ou fausses routes.",
+  "doute": null
+ },
+ "U-263": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "la muqueuse n'est pas directement au contact de la musculeuse : la sous-muqueuse s'interpose."
+   },
+   "B": {
+    "v": false,
+    "t": "selon le cours, l'endopharynx ne se résume pas « seulement » à ces deux tuniques ; la réponse dépend de la définition retenue."
+   },
+   "C": {
+    "v": true,
+    "t": "la muqueuse du pharynx est en continuité avec celle de toutes les cavités qui s'y abouchent et de l'œsophage."
+   },
+   "D": {
+    "v": true,
+    "t": "la sous-muqueuse, épaisse et fibreuse en haut, constitue le fascia pharyngo-basilaire."
+   },
+   "E": {
+    "v": false,
+    "t": "faux : les propositions C et D sont justes."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "directement de la musculeuse",
+     "fix": "de la sous-muqueuse"
+    }
+   ],
+   "B": [
+    {
+     "t": "seulement"
+    }
+   ],
+   "C": [
+    {
+     "t": "se continue avec celle"
+    }
+   ],
+   "D": [
+    {
+     "t": "fascia pharyngo-basilaire"
+    },
+    {
+     "t": "la sous muqueuse"
+    }
+   ]
+  },
+  "retenir": "Le fascia pharyngo-basilaire est la sous-muqueuse du pharynx.",
+  "nota": "La paroi pharyngienne est tapissée en dedans par une muqueuse continue avec celle des fosses nasales, de la cavité buccale, du larynx et de l'œsophage. Sous elle, le fascia pharyngo-basilaire forme la couche sous-muqueuse, avant les muscles.",
+  "doute": "B dépend de la définition d'« endopharynx » retenue par le cours : s'il désigne le revêtement muqueux et sous-muqueux, B serait vrai. La clé du PDF le donne faux."
+ },
+ "U-265": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "ce sont les trois étages classiques du pharynx."
+   },
+   "B": {
+    "v": true,
+    "t": "de dedans en dehors : muqueuse, fascia pharyngo-basilaire, muscles puis fascia exo-pharyngé."
+   },
+   "C": {
+    "v": false,
+    "t": "les tenseurs des cordes vocales sont des muscles du larynx, pas du pharynx."
+   },
+   "D": {
+    "v": false,
+    "t": "le palato-pharyngien est un muscle élévateur du pharynx, pas un constricteur."
+   },
+   "E": {
+    "v": false,
+    "t": "faux : les propositions C et D sont fausses."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "rhino –pharynx, l’oropharynx"
+    },
+    {
+     "t": "l’hypo-pharynx"
+    }
+   ],
+   "B": [
+    {
+     "t": "fascia pharyngo-basilaire"
+    },
+    {
+     "t": "fascia exo-pharyngé"
+    }
+   ],
+   "C": [
+    {
+     "t": "tenseurs des cordes vocales",
+     "fix": "élévateurs"
+    }
+   ],
+   "D": [
+    {
+     "t": "muscle palato-pharyngien",
+     "fix": "muscle constricteur moyen"
+    }
+   ]
+  },
+  "retenir": "Paroi : muqueuse, fascia pharyngo-basilaire, muscles, fascia exo-pharyngé ; palato-pharyngien = élévateur.",
+  "nota": "Le pharynx a trois étages et quatre plans de paroi. Ses muscles sont des constricteurs (supérieur, moyen, inférieur) et des élévateurs, dont le palato-pharyngien. Les muscles des cordes vocales appartiennent au larynx.",
+  "doute": null
+ },
+ "U-266": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "on lui décrit deux faisceaux, latéral et médial."
+   },
+   "B": {
+    "v": true,
+    "t": "il élève le pharynx et le larynx lors de la déglutition."
+   },
+   "C": {
+    "v": false,
+    "t": "c'est la description du constricteur supérieur ; le palato-pharyngien est longitudinal, tendu du voile au pharynx."
+   },
+   "D": {
+    "v": true,
+    "t": "le plexus pharyngé, formé par des rameaux des nerfs IX et X, assure son innervation."
+   },
+   "E": {
+    "v": false,
+    "t": "faux : les propositions A, B et D sont justes."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "latéral et médial"
+    }
+   ],
+   "B": [
+    {
+     "t": "muscle élévateur"
+    }
+   ],
+   "C": [
+    {
+     "t": "disposé en quadrilatère autour du 1/3 supérieur du pharynx",
+     "fix": "longitudinal, du voile au pharynx"
+    }
+   ],
+   "D": [
+    {
+     "t": "plexus pharyngé"
+    },
+    {
+     "t": "du 9 et du 10"
+    }
+   ]
+  },
+  "retenir": "Palato-pharyngien : élévateur, 2 faisceaux, plexus pharyngé (IX et X).",
+  "nota": "Le palato-pharyngien descend du voile du palais vers la paroi du pharynx et le cartilage thyroïde. Ses deux faisceaux en font un élévateur, à distinguer des constricteurs qui encerclent le pharynx. Il reçoit son innervation du plexus pharyngé.",
+  "doute": null
+ },
+ "U-267": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "sa paroi associe des muscles et des lames fibreuses autour d'un conduit."
+   },
+   "B": {
+    "v": false,
+    "t": "il est en arrière des fosses nasales et de la bouche, mais aussi en arrière du larynx."
+   },
+   "C": {
+    "v": false,
+    "t": "il se prolonge par l'œsophage au niveau du sphincter supérieur de celui-ci."
+   },
+   "D": {
+    "v": false,
+    "t": "la gouttière pharyngienne est ouverte en avant."
+   },
+   "E": {
+    "v": true,
+    "t": "selon le cours, sa charpente est musculaire, soutenue par le fascia pharyngo-basilaire."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "conduit musculo-membraneux"
+    }
+   ],
+   "B": [
+    {
+     "t": "en avant du larynx",
+     "fix": "en arrière du larynx"
+    }
+   ],
+   "C": [
+    {
+     "t": "inférieur",
+     "fix": "supérieur"
+    }
+   ],
+   "D": [
+    {
+     "t": "en arrièr",
+     "fix": "en avant"
+    }
+   ],
+   "E": [
+    {
+     "t": "charpente musculair"
+    }
+   ]
+  },
+  "retenir": "Pharynx : conduit musculo-membraneux, derrière nez, bouche et larynx, ouvert en avant.",
+  "nota": "Le pharynx est une gouttière musculo-membraneuse ouverte en avant, située derrière les fosses nasales, la cavité buccale et le larynx. Carrefour aéro-digestif, il se poursuit en bas par l'œsophage au niveau du sphincter supérieur.",
+  "doute": "E est tronquée et discutable : la « charpente » du pharynx désigne classiquement le fascia pharyngo-basilaire (fibreux), même si la paroi est surtout musculaire."
+ },
+ "U-268": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "les élévateurs sont pairs, comme les constricteurs."
+   },
+   "B": {
+    "v": false,
+    "t": "les deux faisceaux, latéral et médial, sont ceux du palato-pharyngien."
+   },
+   "C": {
+    "v": false,
+    "t": "les élévateurs élèvent et raccourcissent le pharynx ; le rétrécir est le rôle des constricteurs."
+   },
+   "D": {
+    "v": false,
+    "t": "le stylo-pharyngien s'insinue entre le constricteur supérieur et le constricteur moyen."
+   },
+   "E": {
+    "v": true,
+    "t": "les quatre propositions précédentes sont fausses."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "impairs contrairement aux",
+     "fix": "pairs comme les"
+    }
+   ],
+   "B": [
+    {
+     "t": "Stylo-Pharyngien",
+     "fix": "Palato-Pharyngien"
+    }
+   ],
+   "C": [
+    {
+     "t": "de rétrécir",
+     "fix": "d’élever et raccourcir"
+    }
+   ],
+   "D": [
+    {
+     "t": "le moyen et l’inférieur",
+     "fix": "le supérieur et le moyen"
+    }
+   ]
+  },
+  "retenir": "Stylo-pharyngien : entre constricteurs supérieur et moyen ; les 2 faisceaux sont au palato-pharyngien.",
+  "nota": "Les élévateurs, pairs et longitudinaux, soulèvent le pharynx à la déglutition. Le stylo-pharyngien vient du processus styloïde et pénètre entre les constricteurs supérieur et moyen ; le palato-pharyngien vient du voile avec deux faisceaux.",
+  "doute": null
+ },
+ "U-269": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "tous les muscles du pharynx décrits existent à droite et à gauche."
+   },
+   "B": {
+    "v": false,
+    "t": "les trois constricteurs forment une gouttière ouverte en avant."
+   },
+   "C": {
+    "v": true,
+    "t": "les muscles des deux côtés, notamment les constricteurs, se réunissent sur ce raphé."
+   },
+   "D": {
+    "v": false,
+    "t": "de dedans en dehors on trouve la muqueuse, le fascia pharyngo-basilaire, les muscles puis le fascia exopharyngé."
+   },
+   "E": {
+    "v": false,
+    "t": "faux : les propositions A et C sont justes."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "paires"
+    }
+   ],
+   "B": [
+    {
+     "t": "en arrière",
+     "fix": "en avant"
+    }
+   ],
+   "C": [
+    {
+     "t": "raphé médian postérieur"
+    }
+   ],
+   "D": [
+    {
+     "t": "de dedans en dehors",
+     "fix": "de dehors en dedans"
+    }
+   ]
+  },
+  "retenir": "De dedans en dehors : muqueuse, fascia pharyngo-basilaire, muscles, fascia exopharyngé.",
+  "nota": "Les muscles pharyngiens sont pairs et forment, avec leurs homologues unis sur le raphé médian postérieur, une gouttière ouverte en avant. Ils sont pris entre le fascia pharyngo-basilaire en dedans et le fascia exopharyngé en dehors.",
+  "doute": null
+ },
+ "U-270": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "les constricteurs sont 3 : supérieur, moyen et inférieur."
+   },
+   "B": {
+    "v": true,
+    "t": "selon le cours : constricteurs supérieur, moyen et inférieur, et élévateurs stylo-pharyngien et palato-pharyngien."
+   },
+   "C": {
+    "v": false,
+    "t": "c'est l'inverse : 3 constricteurs et 2 élévateurs."
+   },
+   "D": {
+    "v": true,
+    "t": "stylo-pharyngien et palato-pharyngien existent de chaque côté."
+   },
+   "E": {
+    "v": false,
+    "t": "faux : les propositions B et D sont justes."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "2 muscles constricteurs",
+     "fix": "3 muscles constricteurs"
+    }
+   ],
+   "B": [
+    {
+     "t": "3 muscles constricteurs"
+    },
+    {
+     "t": "2 muscles élévateurs"
+    }
+   ],
+   "C": [
+    {
+     "t": "2 muscles constricteurs",
+     "fix": "3 muscles constricteurs"
+    },
+    {
+     "t": "3 muscles élévateurs",
+     "fix": "2 muscles élévateurs"
+    }
+   ],
+   "D": [
+    {
+     "t": "sont pairs"
+    }
+   ]
+  },
+  "retenir": "Selon le cours : 3 constricteurs et 2 élévateurs, tous pairs.",
+  "nota": "Les trois constricteurs, étagés, rétrécissent le pharynx. Les élévateurs retenus par le cours, stylo-pharyngien et palato-pharyngien, sont longitudinaux et soulèvent le pharynx. Tous sont pairs.",
+  "doute": "L'anatomie classique décrit aussi un troisième élévateur, le salpingo-pharyngien (souvent rattaché au palato-pharyngien) ; le cours n'en retient que deux."
+ },
+ "U-271": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "il n'est pas seulement membraneux : c'est un conduit musculo-membraneux."
+   },
+   "B": {
+    "v": true,
+    "t": "les voies aérienne et digestive s'y croisent."
+   },
+   "C": {
+    "v": false,
+    "t": "il est situé en arrière des fosses nasales."
+   },
+   "D": {
+    "v": true,
+    "t": "à sa partie basse, il se continue par l'œsophage."
+   },
+   "E": {
+    "v": false,
+    "t": "un organe ne peut être en avant de lui-même ; le pharynx est situé en arrière du larynx."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "membraneux",
+     "fix": "musculo-membraneux"
+    }
+   ],
+   "B": [
+    {
+     "t": "carrefour aéro-digestif"
+    }
+   ],
+   "C": [
+    {
+     "t": "en avant",
+     "fix": "en arrière"
+    }
+   ],
+   "D": [
+    {
+     "t": "par l’oesophage"
+    }
+   ],
+   "E": [
+    {
+     "t": "en avant du pharynx",
+     "fix": "en arrière du larynx"
+    }
+   ]
+  },
+  "retenir": "Pharynx : carrefour aéro-digestif musculo-membraneux, continué par l'œsophage.",
+  "nota": "Le pharynx est un conduit musculo-membraneux placé derrière les fosses nasales, la cavité orale et le larynx. L'air et les aliments s'y croisent, puis les aliments rejoignent l'œsophage.",
+  "doute": "E est mal rédigée (« en avant du pharynx » à propos du pharynx) : probablement une coquille."
+ },
+ "U-272": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "rhinopharynx, oropharynx et laryngopharynx."
+   },
+   "B": {
+    "v": true,
+    "t": "pharynx nasal et rhinopharynx désignent le même étage, le plus haut."
+   },
+   "C": {
+    "v": false,
+    "t": "le laryngopharynx est la partie basse du pharynx, située en arrière du larynx."
+   },
+   "D": {
+    "v": true,
+    "t": "les choanes sont les orifices postérieurs des fosses nasales, ouverts dans le rhinopharynx."
+   },
+   "E": {
+    "v": false,
+    "t": "l'oropharynx est le pharynx oral, au-dessus du laryngopharynx."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "3 parties"
+    }
+   ],
+   "B": [
+    {
+     "t": "rhino-pharynx"
+    }
+   ],
+   "C": [
+    {
+     "t": "en avant du pharynx",
+     "fix": "en arrière du larynx"
+    }
+   ],
+   "D": [
+    {
+     "t": "à travers les choanes"
+    }
+   ],
+   "E": [
+    {
+     "t": "le laryngopharynx",
+     "fix": "le pharynx oral"
+    }
+   ]
+  },
+  "retenir": "De haut en bas : rhinopharynx (choanes), oropharynx, laryngopharynx.",
+  "nota": "Les trois parties du pharynx se succèdent verticalement et portent le nom de la cavité située en avant. Le rhinopharynx communique avec les fosses nasales par les choanes, l'oropharynx avec la bouche, le laryngopharynx avec le larynx.",
+  "doute": null
+ },
+ "U-273": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "tous les muscles du pharynx existent des deux côtés."
+   },
+   "B": {
+    "v": false,
+    "t": "il y a 3 constricteurs de chaque côté : supérieur, moyen et inférieur."
+   },
+   "C": {
+    "v": true,
+    "t": "les constricteurs droits et gauches s'unissent sur ce raphé."
+   },
+   "D": {
+    "v": true,
+    "t": "leur innervation motrice passe par le plexus pharyngien."
+   },
+   "E": {
+    "v": true,
+    "t": "le plexus pharyngien reçoit des rameaux du glosso-pharyngien (IX) et du vague (X)."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "tous pairs"
+    }
+   ],
+   "B": [
+    {
+     "t": "1 muscle constricteurs",
+     "fix": "3 muscles constricteurs"
+    }
+   ],
+   "C": [
+    {
+     "t": "raphé médian postérieur"
+    }
+   ],
+   "D": [
+    {
+     "t": "le plexus pharyngien"
+    }
+   ],
+   "E": [
+    {
+     "t": "du IX et du X"
+    }
+   ]
+  },
+  "retenir": "3 constricteurs de chaque côté, unis au raphé médian, innervés par le plexus pharyngien (IX, X).",
+  "nota": "Les muscles du pharynx sont symétriques. De chaque côté, trois constricteurs rejoignent en arrière le raphé médian postérieur. Ils sont innervés par le plexus pharyngien, issu des nerfs glosso-pharyngien et vague.",
+  "doute": null
+ },
+ "U-274": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "le pharynx nasal est situé derrière les fosses nasales, avec lesquelles il communique par les choanes."
+   },
+   "B": {
+    "v": true,
+    "t": "l'oropharynx est derrière la cavité orale et communique avec elle par l'isthme du gosier."
+   },
+   "C": {
+    "v": false,
+    "t": "rhinopharynx est l'autre nom du pharynx nasal, derrière les fosses nasales."
+   },
+   "D": {
+    "v": false,
+    "t": "le laryngopharynx est situé derrière le larynx et communique avec lui."
+   },
+   "E": {
+    "v": false,
+    "t": "hypopharynx est l'autre nom du laryngopharynx, situé derrière le larynx."
+   }
+  },
+  "hl": {
+   "B": [
+    {
+     "t": "Oropharynx"
+    }
+   ]
+  },
+  "retenir": "Isthme du gosier = porte entre cavité orale et oropharynx.",
+  "nota": "Chaque étage du pharynx répond à une cavité antérieure : le rhinopharynx aux fosses nasales, l'oropharynx à la cavité orale par l'isthme du gosier, le laryngopharynx (ou hypopharynx) au larynx.",
+  "doute": null
+ }
+}

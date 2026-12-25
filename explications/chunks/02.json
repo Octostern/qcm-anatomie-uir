@@ -1,0 +1,566 @@
+[
+ {
+  "id": "U-35",
+  "chapitre": "L’œil",
+  "enonce": "Quel muscle oculaire est responsable de l'élévation et de l'abduction de l'œil ?",
+  "options": {
+   "A": "Muscle droit supérieur",
+   "B": "Muscle droit inférieur",
+   "C": "Muscle droit médial",
+   "D": "Muscle droit latéral",
+   "E": "Muscle releveur de la paupière supérieure"
+  },
+  "cle_pdf": [
+   "A"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-36",
+  "chapitre": "L’œil",
+  "enonce": "Où est située la glande lacrymale ?",
+  "options": {
+   "A": "Dans l'angle supéro-médial de la cavité orbitaire",
+   "B": "Dans l'angle supéro-latéral de la cavité orbitaire",
+   "C": "Dans l'angle inféro-médial de la cavité orbitaire",
+   "D": "Dans l'angle inféro-latéral de la cavité orbitaire",
+   "E": "Dans l'angle médial de la cavité orbitaire"
+  },
+  "cle_pdf": [
+   "B"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-37",
+  "chapitre": "L’œil",
+  "enonce": "Quelle structure tapisse la face postérieure des paupières ?",
+  "options": {
+   "A": "Conjonctive palpébrale",
+   "B": "Fornix conjonctivaux",
+   "C": "Conjonctive bulbaire",
+   "D": "Plan fibro-élastique",
+   "E": "Peau"
+  },
+  "cle_pdf": [
+   "A"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-38",
+  "chapitre": "L’œil",
+  "enonce": "Quel est le rôle du muscle releveur de la paupière supérieure ?",
+  "options": {
+   "A": "Abaisser la paupière supérieure",
+   "B": "Élever la paupière supérieure",
+   "C": "Abaisser la paupière inférieure",
+   "D": "Élever la paupière inférieure",
+   "E": "Contracter les muscles oculaires"
+  },
+  "cle_pdf": [
+   "B"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-39",
+  "chapitre": "L’œil",
+  "enonce": "Quelle est la partie la plus externe de l'œil ?",
+  "options": {
+   "A": "Choroïde",
+   "B": "Corps ciliaire",
+   "C": "Rétine",
+   "D": "Sclère",
+   "E": "Cornée"
+  },
+  "cle_pdf": [
+   "E"
+  ],
+  "avis_relecteur": "Sclère et cornée forment ensemble la tunique externe. La cornée est seulement la plus antérieure. « La plus externe » ne permet pas d'exclure formellement D."
+ },
+ {
+  "id": "U-40",
+  "chapitre": "L’œil",
+  "enonce": "Quel est le rôle principal de la conjonctive bulbaire ?",
+  "options": {
+   "A": "Recouvrir la face postérieure des paupières",
+   "B": "Former un cul-de-sac avec les fornix conjonctivaux",
+   "C": "Tapisser toute la face antérieure de l'œil sauf la cornée",
+   "D": "Sécréter les larmes",
+   "E": "Protéger l'œil contre les infections"
+  },
+  "cle_pdf": [
+   "C"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-41",
+  "chapitre": "L’œil",
+  "enonce": "Quelle est la structure responsable de la régulation de l'entrée de la lumière dans l'œil ?",
+  "options": {
+   "A": "Cornée",
+   "B": "Iris",
+   "C": "Cristallin",
+   "D": "Choroïde",
+   "E": "Sclère"
+  },
+  "cle_pdf": [
+   "B"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-42",
+  "chapitre": "L’œil",
+  "enonce": "Où se situe la macula dans l'œil ?",
+  "options": {
+   "A": "Sur la cornée",
+   "B": "Sur la choroïde",
+   "C": "Sur la rétine",
+   "D": "Sur l'iris",
+   "E": "Sur le cristallin"
+  },
+  "cle_pdf": [
+   "C"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-43",
+  "chapitre": "L’œil",
+  "enonce": "Quel est le rôle principal du corps vitré ?",
+  "options": {
+   "A": "Produire les larmes",
+   "B": "Réguler la pression intraoculaire",
+   "C": "Réfracter la lumière",
+   "D": "Protéger l'œil contre les infections",
+   "E": "Maintenir la forme de l'œil"
+  },
+  "cle_pdf": [
+   "E"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-44",
+  "chapitre": "L’œil",
+  "enonce": "Quelle est la fonction principale des muscles droits de l'œil ?",
+  "options": {
+   "A": "Élever la paupière supérieure",
+   "B": "Abaisser la paupière inférieure",
+   "C": "Réguler l'entrée de la lumière dans l'œil",
+   "D": "Déplacer l'œil dans différentes directions",
+   "E": "Produire les larmes"
+  },
+  "cle_pdf": [
+   "D"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-46",
+  "chapitre": "L’œil",
+  "enonce": "Où se trouve la zone de sortie du nerf optique dans l'œil ?",
+  "options": {
+   "A": "Macula",
+   "B": "Choroïde",
+   "C": "Iris",
+   "D": "Papille optique",
+   "E": "Cristallin"
+  },
+  "cle_pdf": [
+   "D"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-47",
+  "chapitre": "L’œil",
+  "enonce": "Quelle est la fonction principale des canalicules lacrymaux ?",
+  "options": {
+   "A": "Produire les larmes",
+   "B": "Drainage des larmes vers le sac lacrymal",
+   "C": "Sécréter l'humeur aqueuse",
+   "D": "Contrôler la pression intraoculaire",
+   "E": "Contrôler l'entrée de la lumière dans l'œil"
+  },
+  "cle_pdf": [
+   "B"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-48",
+  "chapitre": "L’œil",
+  "enonce": "Quelle est la structure qui permet la régulation de l'épaisseur du cristallin pour l'accommodation ?",
+  "options": {
+   "A": "Iris",
+   "B": "Choroïde",
+   "C": "Corps vitré",
+   "D": "Muscles ciliaires",
+   "E": "Cornée"
+  },
+  "cle_pdf": [
+   "D"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-49",
+  "chapitre": "L’œil",
+  "enonce": "Où se situe la fovéa dans l'œil ?",
+  "options": {
+   "A": "Sur la cornée",
+   "B": "Sur la choroïde",
+   "C": "Sur la rétine",
+   "D": "Sur l'iris",
+   "E": "Sur le cristallin"
+  },
+  "cle_pdf": [
+   "C"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-50",
+  "chapitre": "L’œil",
+  "enonce": "Quelle est la structure qui régule la pression intraoculaire en produisant et en drainant l'humeur aqueuse ?",
+  "options": {
+   "A": "Cornée",
+   "B": "Iris",
+   "C": "Corps vitré",
+   "D": "Cristallin",
+   "E": "Corps ciliaire"
+  },
+  "cle_pdf": [
+   "E"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-51",
+  "chapitre": "L’œil",
+  "enonce": "Quelle partie de l'œil est responsable de la régulation de la quantité de lumière entrant dans l'œil ?",
+  "options": {
+   "A": "Cornée",
+   "B": "Iris",
+   "C": "Cristallin",
+   "D": "Choroïde",
+   "E": "Rétine"
+  },
+  "cle_pdf": [
+   "B"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-52",
+  "chapitre": "L’œil",
+  "enonce": "Quelle est la structure externe de l'œil appelée \"le blanc de l'œil\" ?",
+  "options": {
+   "A": "Choroïde",
+   "B": "Sclère",
+   "C": "Cornée",
+   "D": "Cristallin",
+   "E": "Iris"
+  },
+  "cle_pdf": [
+   "B"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-53",
+  "chapitre": "L’œil",
+  "enonce": "Quelle est la structure qui permet la transmission des images de la rétine au cerveau ?",
+  "options": {
+   "A": "Iris",
+   "B": "Cristallin",
+   "C": "Cornée",
+   "D": "Nerf optique",
+   "E": "Choroïde"
+  },
+  "cle_pdf": [
+   "D"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-54",
+  "chapitre": "L’œil",
+  "enonce": "Quelle est la structure transparente qui se trouve entre la rétine et le cristallin ?",
+  "options": {
+   "A": "Iris",
+   "B": "Choroïde",
+   "C": "Corps vitré",
+   "D": "Corps ciliaire",
+   "E": "Cornée"
+  },
+  "cle_pdf": [
+   "C"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-56",
+  "chapitre": "Le nez",
+  "enonce": "Quelle partie du squelette du nez est formée des os nasaux?",
+  "options": {
+   "A": "1/3 supérieur",
+   "B": "1/3 inférieur",
+   "C": "2/3 supérieur",
+   "D": "2/3 inférieur",
+   "E": "3/3 supérieur"
+  },
+  "cle_pdf": [
+   "A"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-57",
+  "chapitre": "Le nez",
+  "enonce": "Quels sont les composants de la paroi supérieure des fosses nasales?",
+  "options": {
+   "A": "Os frontal",
+   "B": "Os ethmoïde",
+   "C": "Os sphénoïde",
+   "D": "Os maxillaire",
+   "E": "Os palatin"
+  },
+  "cle_pdf": [
+   "A",
+   "B",
+   "C"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-58",
+  "chapitre": "Le nez",
+  "enonce": "Quelle est la fonction principale des méats nasaux?",
+  "options": {
+   "A": "Augmenter la surface pour l'humidification et le réchauffement de l'air inhalé",
+   "B": "Séparer la fosse nasale du sinus maxillaire",
+   "C": "Constituer la pointe du nez",
+   "D": "Transporter l'oxygène vers les tissus",
+   "E": "Faciliter le passage de l'air dans les fosses nasales"
+  },
+  "cle_pdf": [
+   "E"
+  ],
+  "avis_relecteur": "Les méats servent surtout au drainage des sinus, réponse absente. Augmenter la surface (A) relève plutôt des cornets. Question mal posée ; A et E se discutent."
+ },
+ {
+  "id": "U-59",
+  "chapitre": "Le nez",
+  "enonce": "Quelle est la composition des parois médiales des fosses nasales?",
+  "options": {
+   "A": "Os ethmoïde, os palatin, os frontal",
+   "B": "Cartilage alaire, cartilage septal, cartilages latéraux",
+   "C": "Septum osseux, cartilage septal, vomer",
+   "D": "Lame criblée de l'éthmoïde, corps du sphénoïde, os maxillaire",
+   "E": "Processus frontal du maxillaire, os lacrymal, masse latérale de l'éthmoïde"
+  },
+  "cle_pdf": [
+   "C"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-60",
+  "chapitre": "Le nez",
+  "enonce": "Quelle région du nez est située au-dessous de la région olfactive et est caractérisée par un épithélium de type respiratoire?",
+  "options": {
+   "A": "Région vestibulaire",
+   "B": "Région respiratoire",
+   "C": "Région olfactive",
+   "D": "Région nasale",
+   "E": "Région maxillaire"
+  },
+  "cle_pdf": [
+   "B"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-62",
+  "chapitre": "Le nez",
+  "enonce": "Quel est le rôle de la muqueuse érectile dans les cornets nasaux?",
+  "options": {
+   "A": "Réguler la température de l'air inhalé",
+   "B": "Sécréter des enzymes digestives pour la digestion des particules inhalées",
+   "C": "Faciliter la circulation sanguine pour le réchauffement de l'air inhalé",
+   "D": "Produire des hormones régulant l'équilibre hydrique",
+   "E": "Sécréter du mucus pour protéger la muqueuse nasale"
+  },
+  "cle_pdf": [
+   "C"
+  ],
+  "avis_relecteur": "A et C disent presque la même chose : le tissu érectile réchauffe et régule la température de l'air par son débit sanguin. Seul le choix d'une réponse unique favorise C."
+ },
+ {
+  "id": "U-63",
+  "chapitre": "Le nez",
+  "enonce": "Quelle branche de l'artère sphéno-palatine se divise en artères nasales postéro-latérales?",
+  "options": {
+   "A": "Branche latérale",
+   "B": "Branche médiale",
+   "C": "Branche antérieure",
+   "D": "Branche postérieure",
+   "E": "Branche accessoire"
+  },
+  "cle_pdf": [
+   "A"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-64",
+  "chapitre": "Le nez",
+  "enonce": "Quelles artères irriguent principalement les parties hautes et antérieures des fosses nasales?",
+  "options": {
+   "A": "Artères de la sous cloison",
+   "B": "Artères éthmoïdales antérieure et postérieure",
+   "C": "Artères sphéno-palatines",
+   "D": "Artères nasales externes",
+   "E": "Artères septales"
+  },
+  "cle_pdf": [
+   "B"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-65",
+  "chapitre": "Le nez",
+  "enonce": "Quel est le nerf responsable de l'innervation sensorielle des fosses nasales?",
+  "options": {
+   "A": "Nerf olfactif (I)",
+   "B": "Nerf ophtalmique (V1)",
+   "C": "Nerf maxillaire (V2)",
+   "D": "Nerf facial (VII)",
+   "E": "Nerf troisième (III)"
+  },
+  "cle_pdf": [
+   "A"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-66",
+  "chapitre": "Le nez",
+  "enonce": "Quelle branche nerveuse assure la vasomotricité dans les zones érectiles des fosses nasales?",
+  "options": {
+   "A": "Nerf olfactif (I)",
+   "B": "Nerf ophtalmique (V1)",
+   "C": "Nerf maxillaire (V2)",
+   "D": "Nerf facial (VII)",
+   "E": "Nerf sympathique"
+  },
+  "cle_pdf": [
+   "C"
+  ],
+  "avis_relecteur": "La vasomotricité est autonome (sympathique et parasympathique), mais les fibres empruntent des branches de V2 via le ganglion ptérygopalatin. « Branche nerveuse » peut viser V2."
+ },
+ {
+  "id": "U-67",
+  "chapitre": "Le nez",
+  "enonce": "Quels sont les composants du squelette cartilagineux du nez?",
+  "options": {
+   "A": "Cartilage septal",
+   "B": "Cartilages latéraux",
+   "C": "Cartilage alaire",
+   "D": "Cartilage ethmoïdal",
+   "E": "Cartilage cricoïde"
+  },
+  "cle_pdf": [
+   "A",
+   "B",
+   "C"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-69",
+  "chapitre": "Le nez",
+  "enonce": "Quels sinus sont situés dans la partie inféro-médiale de l'os frontal?",
+  "options": {
+   "A": "Sinus frontal",
+   "B": "Sinus sphénoïdal",
+   "C": "Sinus maxillaire",
+   "D": "Sinus ethmoïdal",
+   "E": "Aucune réponse n’est juste"
+  },
+  "cle_pdf": [
+   "A"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-70",
+  "chapitre": "Le nez",
+  "enonce": "Quel est le sinus situé dans le corps sphénoïdal?",
+  "options": {
+   "A": "Sinus frontal",
+   "B": "Sinus sphénoïdal",
+   "C": "Sinus maxillaire",
+   "D": "Sinus ethmoïdal",
+   "E": "Toutes les réponses sont justes"
+  },
+  "cle_pdf": [
+   "B"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-71",
+  "chapitre": "Le nez",
+  "enonce": "Quelles cavités sont creusées dans les masses latérales de l'éthmoïde?",
+  "options": {
+   "A": "Cellules ethmoïdales antérieures uniquement",
+   "B": "Cellules ethmoïdales postérieures uniquement",
+   "C": "Cellules ethmoïdales moyennes",
+   "D": "Cellules ethmoïdales supérieures",
+   "E": "Aucune des ces réponses n’est juste"
+  },
+  "cle_pdf": [
+   "E"
+  ],
+  "avis_relecteur": "La description classique française admet des cellules antérieures, moyennes et postérieures (C vrai) ; la moderne n'en retient que deux groupes (E). Dépend du polycopié."
+ },
+ {
+  "id": "U-72",
+  "chapitre": "Le nez",
+  "enonce": "Quelle artère pénètre dans la fosse nasale par le trou sphéno-palatin?",
+  "options": {
+   "A": "Artère sphéno-palatine",
+   "B": "Artère maxillaire interne",
+   "C": "Artère faciale",
+   "D": "Artère ophtalmique",
+   "E": "Tous les réponses sont justes"
+  },
+  "cle_pdf": [
+   "A"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-73",
+  "chapitre": "Le nez",
+  "enonce": "Quel est le sinus le plus volumineux parmi les sinus para nasaux?",
+  "options": {
+   "A": "Sinus frontal",
+   "B": "Sinus sphénoïdal",
+   "C": "Sinus maxillaire",
+   "D": "Sinus ethmoïdal",
+   "E": "Toutes les réponses sont fausses"
+  },
+  "cle_pdf": [
+   "C"
+  ],
+  "avis_relecteur": null
+ }
+]

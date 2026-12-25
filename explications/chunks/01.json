@@ -1,0 +1,520 @@
+[
+ {
+  "id": "U-1",
+  "chapitre": "L’oreille",
+  "enonce": "L’Oreille :",
+  "options": {
+   "A": "est entièrement situé dans le rocher",
+   "B": "comprend 3 parties",
+   "C": "comprend 4 parties",
+   "D": "est l’organe de l’audition et de l’équilibre",
+   "E": "Toutes les réponses sont fausse"
+  },
+  "cle_pdf": [
+   "B",
+   "D"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-3",
+  "chapitre": "L’oreille",
+  "enonce": "L’Auricule :",
+  "options": {
+   "A": "Comporte 2 faces anterieur et posterieur",
+   "B": "est un cartilage hyalin",
+   "C": "fixé au crâne par sa partie moy de son 1⁄3 post",
+   "D": "Est en avant de l’articulation temporo mandibulaire",
+   "E": "Toutes les réponses sont fausses"
+  },
+  "cle_pdf": [
+   "E"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-4",
+  "chapitre": "L’oreille",
+  "enonce": "L’auricule",
+  "options": {
+   "A": "Est entièrement recouvert de peau",
+   "B": "Présente deux ligaments médial et latéraL",
+   "C": "Présente deux saillies dans sa face latéral, l’hélix et l'anthélix au dessus du lobule",
+   "D": "L'anthélix est une saillie qui délimite la fosse triangulaire",
+   "E": "Présente 2 zones dans sa face médiale"
+  },
+  "cle_pdf": [
+   "A",
+   "D",
+   "E"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-5",
+  "chapitre": "L’oreille",
+  "enonce": "L’auricule",
+  "options": {
+   "A": "est un fibrocartilage partiellement recouvert de peau",
+   "B": "Possede 2 ligaments",
+   "C": "Possede 2muscles peauciers",
+   "D": "Possede 3 ligaments",
+   "E": "Possède 3 muscles peauciers"
+  },
+  "cle_pdf": [
+   "B",
+   "E"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-6",
+  "chapitre": "L’oreille",
+  "enonce": "L’Auricule",
+  "options": {
+   "A": "Presente 4 saillies sur sa face lateral",
+   "B": "Presente 3 saillies sur sa face medial",
+   "C": "Presente 3 zones sur sa face medial",
+   "D": "Presente 2 zones sur sa face lateral",
+   "E": "Toutes les réponses sont fausses"
+  },
+  "cle_pdf": [
+   "A"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-7",
+  "chapitre": "L’oreille",
+  "enonce": "L’auricule",
+  "options": {
+   "A": "Présente 4 saillies dans sa face médial",
+   "B": "Tout le pavillon est occupé par une lame élastique",
+   "C": "La face médial présente 2 zones : une adhérente et une libre",
+   "D": "Il est recouvert de peau et de muqueuse",
+   "E": "Dans le tragus on a une dépression qui est un peu plus sur le centre qui est la fosse triangulaire"
+  },
+  "cle_pdf": [
+   "C"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-8",
+  "chapitre": "L’oreille",
+  "enonce": "Le Conduit Auditif Externe",
+  "options": {
+   "A": "est revêtu partiellement par un prolongement de la peau de l’auricule",
+   "B": "est revêtu entièrement par une peau très mince et adhérente",
+   "C": "Presente des poils",
+   "D": "est long de 5cm",
+   "E": "Presente uniquement des poils et des glandes sébacées cérumineuses"
+  },
+  "cle_pdf": [
+   "B",
+   "C",
+   "E"
+  ],
+  "avis_relecteur": "Poils et glandes sébacées et cérumineuses sont bien les annexes citées par le cours ; « uniquement » pris à la lettre est excessif. Tout dépend de ce mot."
+ },
+ {
+  "id": "U-9",
+  "chapitre": "L’oreille",
+  "enonce": "Le Conduit auditif externe",
+  "options": {
+   "A": "Est en forme de S iliaque",
+   "B": "est constitué d’une charpente Fibro-cartilagineuse en 1/3 latéral",
+   "C": "est constitue d’une charpente Fibro-Cartilagineuse en 2/3 Latéral",
+   "D": "est constitue d’une charpente osseuse en 1/3 Médial",
+   "E": "est constitue d’une charpente osseuse en 2/3 Medial"
+  },
+  "cle_pdf": [
+   "A",
+   "B",
+   "E"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-11",
+  "chapitre": "L’oreille",
+  "enonce": "L’Oreille Moyenne",
+  "options": {
+   "A": "Contient 3 parties",
+   "B": "Contient 2 parties",
+   "C": "Les osselets en font parties",
+   "D": "Le Pavillon en fait partie",
+   "E": "La trompe d’Eustache en fait parti"
+  },
+  "cle_pdf": [
+   "A",
+   "C",
+   "E"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-12",
+  "chapitre": "L’oreille",
+  "enonce": "L’Oreille Moyenne",
+  "options": {
+   "A": "Est tapissé de muqueuse et vide d’air",
+   "B": "Est tapissé de muqueuse et remplie d’air",
+   "C": "Contient le cavité tympanique contenant 3 parties",
+   "D": "Contient la cavité tympanique où le contenant possède de 3 parois",
+   "E": "Toutes les réponses sont fausses"
+  },
+  "cle_pdf": [
+   "B",
+   "C"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-13",
+  "chapitre": "L’oreille",
+  "enonce": "Paroi Latérale de la Caisse du Tympan",
+  "options": {
+   "A": "c’est une membrane translucide de 10 mm de diamètre",
+   "B": "tympan est constitué dans sa partie inférieure et vaste de la PARS FLACCIDA",
+   "C": "tympan est constitué dans sa partie inférieure et vaste de la PARS TENSA",
+   "D": "tympan est constitué dans sa partie supérieure et étroite de la PARS FLACCIDA",
+   "E": "tympan est constitué dans sa partie supérieure et étroite de la PARS TENSA"
+  },
+  "cle_pdf": [
+   "A",
+   "C",
+   "D"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-14",
+  "chapitre": "L’oreille",
+  "enonce": "Paroi Latérale de la Caisse du Tympan",
+  "options": {
+   "A": "C`est la frontière entre l’oreille externe et moyenne",
+   "B": "C`est la frontière entre l’oreille moyenne et interne",
+   "C": "La face lateral presente une depression appelée ombilic",
+   "D": "La face médial presente une depression appelée ombilic",
+   "E": "C’est une membrane translucide de 1 cm de diametre"
+  },
+  "cle_pdf": [
+   "A",
+   "C",
+   "E"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-15",
+  "chapitre": "L’oreille",
+  "enonce": "La paroi medial de la caisse du tympan",
+  "options": {
+   "A": "Elle donne sur l’oreille interne",
+   "B": "Presente une saillie posterieur appelée le promontoire",
+   "C": "Au-dessus et en arrière du promontoire : s’ouvre la fenêtre ovale",
+   "D": "Au-dessous et en arrière du promontoire : se trouve la fenêtre Ronde",
+   "E": "Toutes les réponses sont justes"
+  },
+  "cle_pdf": [
+   "A",
+   "C",
+   "D"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-16",
+  "chapitre": "L’oreille",
+  "enonce": "La caisse du tympan",
+  "options": {
+   "A": "est formé de l’épitympan, du mesotympan et de l’hypotympan",
+   "B": "Sa paroi inferieur répond à l’artère carotide interne",
+   "C": "Sa paroi anterieur présente est aussi appelé carotidienne",
+   "D": "Comporte 5 parois",
+   "E": "Toutes les réponses sont fausses"
+  },
+  "cle_pdf": [
+   "A",
+   "C"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-17",
+  "chapitre": "L’oreille",
+  "enonce": "Le Contenu de la caisse du tympan",
+  "options": {
+   "A": "est une cavité remplie de lymphe permettant le mouvement des osselets",
+   "B": "comporte 3 osselets",
+   "C": "Comprend des articulations des muscles et des ligaments uniquement",
+   "D": "Comprend la trompe d’Eustache",
+   "E": "Toutes les réponses sont fausses"
+  },
+  "cle_pdf": [
+   "B",
+   "D"
+  ],
+  "avis_relecteur": "Anatomiquement la trompe s'ouvre dans la caisse sans en être un contenu. Mais U-18, intitulée « contenu de la caisse », inclut la trompe : convention de cours possible."
+ },
+ {
+  "id": "U-18",
+  "chapitre": "L’oreille",
+  "enonce": "Le Contenu de la caisse du tympan",
+  "options": {
+   "A": "Le muscle de l’Etrier est antagoniste du muscle tenseur du tympan",
+   "B": "La trompe auditive est compose de 2 segments : 1/3 osseux et 2/3 cartilagineux",
+   "C": "La trompe auditive est compose de 2 segments : 2/3 osseux et 1/3 cartilagineux",
+   "D": "Toute l’oreille moyenne est tapissée de muqueuse et remplie d'air",
+   "E": "Les cellules mastoïdiennes sont des cavités creusées dans la mastoïde de l’os temporal"
+  },
+  "cle_pdf": [
+   "A",
+   "B",
+   "D",
+   "E"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-19",
+  "chapitre": "L’oreille",
+  "enonce": "La paroi medial de la caisse du tympan",
+  "options": {
+   "A": "presente la fenêtre ronde (cochléaire) qui est fermée par le tympan secondaire",
+   "B": "presente la fenêtre ovale (vestibulaire) qui est surmontée par le canal faciale (la deuxième portion du nerf VII",
+   "C": "elle présente une saillie posterieur",
+   "D": "est la paroi externe",
+   "E": "Toutes les réponses sont fausses"
+  },
+  "cle_pdf": [
+   "A",
+   "B"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-20",
+  "chapitre": "L’oreille",
+  "enonce": "Le tympan est formé par 2 segments",
+  "options": {
+   "A": ". Le segment supérieur correspond à la Pars Flaccida",
+   "B": "Le segment inférieur correspond à la Pars Tensa",
+   "C": "La couche fibreuse est absente dans la Pars Tensa",
+   "D": "La Pars Flaccida est formée par 3 couches : Cutané, muqueuse et fibreuse",
+   "E": "Toutes les réponses sont justes"
+  },
+  "cle_pdf": [
+   "A",
+   "B"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-22",
+  "chapitre": "L’oreille",
+  "enonce": "Le tragus:",
+  "options": {
+   "A": "Se situe assurément au niveau de la face latérale de l'oreille externe",
+   "B": "Se situe évidemment au-dessus du lobule",
+   "C": "Se situe à gauche du lobule",
+   "D": "Est situé médialement par rapport à l'Antitragus",
+   "E": "Circonscrit la gouttière scaphoïde"
+  },
+  "cle_pdf": [
+   "A",
+   "B"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-23",
+  "chapitre": "L’oreille",
+  "enonce": "Quelles sont les fonctions de l'oreille externe ?",
+  "options": {
+   "A": "Évidemment de recevoir le son",
+   "B": "Assurément de capter le son",
+   "C": "Possiblement Transmettre les vibrations",
+   "D": "Assurer l'équilibre",
+   "E": "Absolument de protéger contre les infections"
+  },
+  "cle_pdf": [
+   "A",
+   "B",
+   "E"
+  ],
+  "avis_relecteur": "L'oreille externe conduit les ondes sonores au tympan, donc C est défendable. Le cours semble réserver « transmettre » à l'oreille moyenne (U-31) et « capter, recevoir » à l'externe."
+ },
+ {
+  "id": "U-24",
+  "chapitre": "L’oreille",
+  "enonce": "Le pavillon :",
+  "options": {
+   "A": "Est assurement destiné à recevoir et capter le son",
+   "B": "Est absolument attaché par deux ligaments : antérieur et postérieur",
+   "C": "Est possiblement attaché par deux ligaments : latéral et médial",
+   "D": "Est exactement un fibrocartilage",
+   "E": "Est uniquement attaché par trois muscles peauciers : inférieur, antérieur et postérieur"
+  },
+  "cle_pdf": [
+   "A",
+   "B",
+   "D"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-25",
+  "chapitre": "L’oreille",
+  "enonce": "Le pavillon :",
+  "options": {
+   "A": "Est fixé au crâne en arrière a l’aide de l'articulation temporo-zygomatique",
+   "B": "Comprend exactement 2 faces",
+   "C": "Est uniquement attaché par 2 ligaments et 4 muscles peauciers",
+   "D": "Est evidemment entièrement recouvert de peau",
+   "E": "Constitue absolument un angle de 30° avec l'os"
+  },
+  "cle_pdf": [
+   "B",
+   "D",
+   "E"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-26",
+  "chapitre": "L’oreille",
+  "enonce": "L'oreille externe :",
+  "options": {
+   "A": "Est seulement constituée de 3 parties",
+   "B": "Comprend uniquement le pavillon",
+   "C": "Comprend evidemment l'auricule et le canal auditif externe",
+   "D": "Comprend possiblement la trompe auditive",
+   "E": "Est assurement recouverte de peau"
+  },
+  "cle_pdf": [
+   "C",
+   "E"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-27",
+  "chapitre": "L’oreille",
+  "enonce": "L’oreille :",
+  "options": {
+   "A": "N’est vraiment pas située dans l’os",
+   "B": "Comprend exactement deux parties : L’oreille externe et l’oreille interne",
+   "C": "A seulement fonction : l’audition",
+   "D": "A exactement deux fonctions : elle contribue à l’équilibre et à l’audition.",
+   "E": "Est evidemment un organe de sens."
+  },
+  "cle_pdf": [
+   "D",
+   "E"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-28",
+  "chapitre": "L’oreille",
+  "enonce": "La caisse du tympan :",
+  "options": {
+   "A": "Sa face médiale est assurément tapissée de muqueuse",
+   "B": "Sa face médiale est uniquement tapissée de peau",
+   "C": "Sa face latérale est certainement tapissée de muqueuse",
+   "D": "Sa face latérale est évidemment tapissée de peau",
+   "E": "Le tympan appartient absolument à l'oreille moyenne"
+  },
+  "cle_pdf": [
+   "A",
+   "D",
+   "E"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-29",
+  "chapitre": "L’oreille",
+  "enonce": "Le tympan :",
+  "options": {
+   "A": "contient certainement une partie translucide et une partie transparente",
+   "B": "sa partie inf. appelée Pars flaccida est composé de 2 couches uniquement",
+   "C": "la pars tensa est exactement composé de 3 couches",
+   "D": "la Pars flaccida est composé d'une couche cutanée et une couche fibreuse",
+   "E": "la pars flaccida est evidemment plus exposée aux pathologies infectieuses"
+  },
+  "cle_pdf": [
+   "C",
+   "E"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-30",
+  "chapitre": "L’oreille",
+  "enonce": "L'articulation incudo-stapédienne:",
+  "options": {
+   "A": "est exactement formé de l'enclume et de l'étrier",
+   "B": "est formé de l'étrier et du marteau uniquement",
+   "C": "est seulement formé du marteau et de l'enclume",
+   "D": "est souvent la plus proche du tympan",
+   "E": "est la seule articulation de l'oreille"
+  },
+  "cle_pdf": [
+   "A"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-31",
+  "chapitre": "L’oreille",
+  "enonce": "L’oreille Moyenne :",
+  "options": {
+   "A": "Capte et reçoit le son uniquement",
+   "B": "Transmet absolument le son",
+   "C": "Est possiblement constituée de la caisse du tympan, la Trompe auditive et du pavillon",
+   "D": "Se situe sans aucun doute entre l’oreille externe et l’oreille interne",
+   "E": "Sa face médiale présente une zone adhérente et une zone libre"
+  },
+  "cle_pdf": [
+   "B",
+   "D"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-32",
+  "chapitre": "L’oreille",
+  "enonce": "La paroi latérale du contenant de la cavité tympanique :",
+  "options": {
+   "A": "Est absolument une membrane translucide de 10 mm de diamètre",
+   "B": "La face médiale est tapissée de peau",
+   "C": "La face latérale est probablement tapissée de muqueuse",
+   "D": "C’est sûrement la frontière entre l’oreille interne et moyenne",
+   "E": "Aucune réponse n’est juste"
+  },
+  "cle_pdf": [
+   "A"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-34",
+  "chapitre": "L’oreille",
+  "enonce": "La trompe auditive :",
+  "options": {
+   "A": "Constitue seulement la cheminée de l’oreille moyenne avec 2 segments : ⅓ cartilagineux et 2/3 osseux",
+   "B": "La partie cartilagineuse de la trompe d’Eustache se situe sans aucun doute en dehors du rocher",
+   "C": "Est evidemment un canal ostéo-cartilagineux",
+   "D": "Fait a coup sur partie de l’oreille interne",
+   "E": "Est un couloir qui relie seulement la paroi postérieure de la caisse du tympan au rhino-pharynx"
+  },
+  "cle_pdf": [
+   "B",
+   "C"
+  ],
+  "avis_relecteur": null
+ }
+]

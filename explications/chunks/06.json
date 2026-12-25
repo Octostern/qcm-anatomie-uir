@@ -1,0 +1,822 @@
+[
+ {
+  "id": "U-196",
+  "chapitre": "Les glandes endocrines du cou",
+  "enonce": "La thyroïde :",
+  "options": {
+   "A": "pèse 10 g",
+   "B": "est fixée à la trachée par 2 ligaments",
+   "C": "est située dans la loge thyroïdienne qui fait partie de la loge viscérale du cou",
+   "D": "Elle est en rapport avec l’axe vasculaire du cou en arrière",
+   "E": "ses nerfs proviennent du sympathique cervical et du X"
+  },
+  "cle_pdf": [
+   "C",
+   "E"
+  ],
+  "avis_relecteur": "D : l'axe jugulo-carotidien est postéro-latéral aux lobes. « En arrière » peut être jugé faux (imprécis) ou vrai selon la formulation du cours."
+ },
+ {
+  "id": "U-197",
+  "chapitre": "Les glandes endocrines du cou",
+  "enonce": "La thyroïde :",
+  "options": {
+   "A": "est en rapport postérieur avec les glandes parathyroïdes",
+   "B": "est en rapport antérieur avec le larynx et la trachée",
+   "C": "les 2 nerfs récurrents sont proches de sa face postérieur",
+   "D": "est en rapport postérieur avec le rachis cervical, l’oesophage et les muscles sterno hyoidiens et sterno thyroidiens",
+   "E": "ses 2 lobes sont réniformes"
+  },
+  "cle_pdf": [
+   "A",
+   "C"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-199",
+  "chapitre": "Les glandes endocrines du cou",
+  "enonce": "Les glandes parathyroïdes :",
+  "options": {
+   "A": "sont situés dans la loge thyroïdienne",
+   "B": "sont au nombre de 2 et ont des capsules propres",
+   "C": "elles sont situées contre la face latéral des lobes de la thyroïde",
+   "D": "elles sont vascularisées par l’artère thyroïdienne moyenne",
+   "E": "elles sont vascularisées par les artères thyroïdiennes supérieure et inférieure"
+  },
+  "cle_pdf": [
+   "A",
+   "E"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-200",
+  "chapitre": "Les glandes endocrines du cou",
+  "enonce": "les glandes parathyroïdes :",
+  "options": {
+   "A": "elles se situent à la face postérieure de la thyroïde",
+   "B": "pèsent 50 mg",
+   "C": "ne possèdent pas de capsule",
+   "D": "classiquement elles sont au nombre de 4 mais leur nombre est variable selon les sujets",
+   "E": "sont vascularisés par l’artère thyroïdienne moyenne"
+  },
+  "cle_pdf": [
+   "A",
+   "B",
+   "D"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-201",
+  "chapitre": "Les glandes endocrines du cou",
+  "enonce": "la glande thyroïde:",
+  "options": {
+   "A": "le nerf récurrent est souvent lésé dans les thyroïdectomies",
+   "B": "se situe dans la loge thyroïdienne",
+   "C": "est richement vascularisé",
+   "D": "elle joue un rôle dans le métabolisme basal par la synthèse des hormones T3 et T4",
+   "E": "est directement vascularisé par la carotide interne"
+  },
+  "cle_pdf": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-203",
+  "chapitre": "Les glandes endocrines du cou",
+  "enonce": "La thyroïde :",
+  "options": {
+   "A": "a la forme d’un « H » majuscule",
+   "B": "A trois faces antéro-latérales, médiale et postérieure",
+   "C": "Du bord supérieur de l'isthme à gauche se détache",
+   "D": "Possède une loge propre : la loge thyroïdienne",
+   "E": "Toutes les réponses sont vraies"
+  },
+  "cle_pdf": [
+   "A",
+   "C",
+   "D"
+  ],
+  "avis_relecteur": "B : chaque lobe a bien trois faces (antéro-latérale, médiale, postérieure) ; faux seulement si le cours vise la glande entière. C est tronquée (lobe pyramidal sous-entendu)."
+ },
+ {
+  "id": "U-204",
+  "chapitre": "Les glandes endocrines du cou",
+  "enonce": "la loge thyroïdienne :",
+  "options": {
+   "A": "Englobe la glande thyroïde ainsi que les parathyroïdes",
+   "B": "Elle englobe la carotide externe",
+   "C": "Fait partie intégrante de la loge viscérale du cou",
+   "D": "Est en rapport en arrière avec les deux nerfs récurrents",
+   "E": "Est en rapport en avant avec la carotide externe"
+  },
+  "cle_pdf": [
+   "A",
+   "C",
+   "D"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-205",
+  "chapitre": "Les glandes endocrines du cou",
+  "enonce": "la thyroïde :",
+  "options": {
+   "A": "Présente deux lobes séparés par l'isthme thyroïdien",
+   "B": "Est une glande amphicrine",
+   "C": "Est en rapport en arriére avec les vaisseaux thyroïdien",
+   "D": "Elle est relié à l’axe laryngo trachéal par 3 ligaments",
+   "E": "Ces ligaments sont appelé ligaments de Gruber"
+  },
+  "cle_pdf": [
+   "A",
+   "C",
+   "D",
+   "E"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-206",
+  "chapitre": "Les glandes endocrines du cou",
+  "enonce": "à propos des ligaments de GrubeRéponses:",
+  "options": {
+   "A": "On retrouve Un ligament antérieur reliant l'isthme à la trachée",
+   "B": "On retrouve 2 ligaments latéraux reliant les lobes à la trachée",
+   "C": "On retrouve Un ligament postérieur reliant les lobes à la trachée",
+   "D": "Les ligaments de Gruber sont au nombre de trois",
+   "E": "Ils relient la thyroïde à l’oesophage"
+  },
+  "cle_pdf": [
+   "A",
+   "B",
+   "D"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-208",
+  "chapitre": "Les glandes endocrines du cou",
+  "enonce": "propos de la vascularisation de la glande thyroïdienne :",
+  "options": {
+   "A": "Lʼartère thyroïdienne moyenne est dʼorigine aortiquE-",
+   "B": "Toutes les veines sont satellites des artères.",
+   "C": "Lʼartère thyroïdienne supérieure est une branche du tronc thyro-bicervico- scapulairE-",
+   "D": "Les veines thyroïdiennes inférieures se jettent directement dans le tronc veineux brachiocéphalique gauchE-",
+   "E": "Aucune réponse juste"
+  },
+  "cle_pdf": [
+   "A",
+   "D"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-209",
+  "chapitre": "Les glandes endocrines du cou",
+  "enonce": "parmi les rapports de la glandes thyroïde hors de la loge viscéral :",
+  "options": {
+   "A": "rachis cervical",
+   "B": "la trachée",
+   "C": "le pharynx",
+   "D": "les glandes parathyroïdes",
+   "E": "les muscles prévertebraux"
+  },
+  "cle_pdf": [
+   "A",
+   "E"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-210",
+  "chapitre": "Les glandes endocrines du cou",
+  "enonce": "Parmi les rapports de la thyroïde en dehors de la loge thyroïdienne mais dans la loge viscérale :",
+  "options": {
+   "A": "les muscles prévertebraux",
+   "B": "Rachis cervical",
+   "C": "larynx",
+   "D": "aponévrose cervicale profonde",
+   "E": "l’œsophage"
+  },
+  "cle_pdf": [
+   "C",
+   "E"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-211",
+  "chapitre": "Les glandes endocrines du cou",
+  "enonce": "la vascularisation de la thyroïde :",
+  "options": {
+   "A": "sa vascularisation est de type terminale",
+   "B": "l’artère thyroïdienne supérieure est une branche collatérale de la carotide externe",
+   "C": "l’artère thyroïdienne supérieure vascularise le pôle supérieure de la thyroïde",
+   "D": "l’artère thyroïdienne moyenne est inconstante",
+   "E": "l’artère thyroïdienne moyenne provient directement de la crosse de l’aorte"
+  },
+  "cle_pdf": [
+   "B",
+   "C",
+   "D",
+   "E"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-213",
+  "chapitre": "Les glandes endocrines du cou",
+  "enonce": "les glandes parathyroïdes :",
+  "options": {
+   "A": "jouent un role dans le métabolisme basale",
+   "B": "elles sont vascularisées par les artères thyroïdiennes supérieure et inférieures",
+   "C": "elles se situent trés à proximité du nerf récurrent",
+   "D": "elles sont au nombre de 6",
+   "E": "Les parathyroïdes sont situées dans l’épanouissement des branches de division des artères thyroïdiennes supérieures et inférieures"
+  },
+  "cle_pdf": [
+   "B",
+   "C",
+   "E"
+  ],
+  "avis_relecteur": "E : formulation propre au cours. Les parathyroïdes sont à la face postérieure des lobes, près des branches artérielles ; « épanouissement des branches » invérifiable. B, C vrais."
+ },
+ {
+  "id": "U-214",
+  "chapitre": "Les glandes endocrines du cou",
+  "enonce": "la glande thyroïde:",
+  "options": {
+   "A": "elle joue un rôle dans le métabolisme basale et la thermorégulation",
+   "B": "situé à la partie haute haute du cou",
+   "C": "fixe à la trachée par 3 ligaments",
+   "D": "la thyroïde nʼest pas recouverte dʼune capsule propre",
+   "E": "aucune réponse nʼest juste"
+  },
+  "cle_pdf": [
+   "A",
+   "C"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-215",
+  "chapitre": "Les glandes endocrines du cou",
+  "enonce": "à propos de la glande thyroïde :",
+  "options": {
+   "A": "les pathologies thyroïdiennes sont rares",
+   "B": "les pathologies thyroïdiennes sont très fréquentes et leur chirurgie aussi",
+   "C": "ses rapports avec les parathyroïdes et les nerfs récurrents représentent un risque chirurgicale majeure",
+   "D": "elle mesure 6 cm sur 6 cm",
+   "E": "elle se situe dans la partie haute du cou"
+  },
+  "cle_pdf": [
+   "B",
+   "C",
+   "D"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-216",
+  "chapitre": "Les glandes endocrines du cou",
+  "enonce": "La glande thyroïde:",
+  "options": {
+   "A": "Est une glande amphicrine",
+   "B": "Participe à la croissance de l’individu",
+   "C": "Est paire et latérale",
+   "D": "Est impaire et médiane",
+   "E": "Se situe dans une loge propre"
+  },
+  "cle_pdf": [
+   "B",
+   "D",
+   "E"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-217",
+  "chapitre": "Les glandes endocrines du cou",
+  "enonce": "Par rapport à la situation de la glande thyroïde:",
+  "options": {
+   "A": "Elle est en forme de M majuscule",
+   "B": "Elle possède 1 lobe latérale et un isthme au centre",
+   "C": "Elle possède 2 lobes médians et un isthme latéral",
+   "D": "Elle possède 2 lobes latéraux et un isthme au centre",
+   "E": "Le lobe pyramidal est aussi appelé la pyramide de Lalouette"
+  },
+  "cle_pdf": [
+   "D",
+   "E"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-218",
+  "chapitre": "Les glandes endocrines du cou",
+  "enonce": "Par rapport à la situation de la langue thyroïde:",
+  "options": {
+   "A": "Elle est de couleur jaune",
+   "B": "Sa consistance est molle à ferme",
+   "C": "Elle pèse 40g",
+   "D": "Elle est entouré par une capsule propre",
+   "E": "Elle est peu vascularisée"
+  },
+  "cle_pdf": [
+   "D"
+  ],
+  "avis_relecteur": "B : la consistance de la thyroïde est décrite « molle » ou « ferme » selon les ouvrages ; dépend du cours. D vrai. « Langue » est une coquille pour glande."
+ },
+ {
+  "id": "U-219",
+  "chapitre": "Les glandes endocrines du cou",
+  "enonce": "Les rapports dans la loge thyroïdienne correspondent:",
+  "options": {
+   "A": "Aux glandes parathyroïdes",
+   "B": "Aux nerfs récurrents",
+   "C": "Aux vaisseaux thyroïdiens",
+   "D": "A la trachée",
+   "E": "Au larynx"
+  },
+  "cle_pdf": [
+   "A",
+   "C"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-220",
+  "chapitre": "Les glandes endocrines du cou",
+  "enonce": "Par rapport aux vaisseaux thyroïdiens",
+  "options": {
+   "A": "L’artère thyroïdienne moyenne est une collatérale de la carotide externe",
+   "B": "La veine thyroïdienne supérieure est satellite de l’artère thyroïdienne supérieure",
+   "C": "Les nerfs proviennent du V2 (nerf maxillaire supérieur)",
+   "D": "Les nerfs proviennent du sympathique cervical seulement",
+   "E": "Les lymphatiques se jettent dans la chaîne récurrentielle et la chaîne jugulaire interne"
+  },
+  "cle_pdf": [
+   "B",
+   "E"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-221",
+  "chapitre": "Les glandes endocrines du cou",
+  "enonce": "Combien pèse la glande parathyroïde :",
+  "options": {
+   "A": "90mg",
+   "B": "50 mg",
+   "C": "120 mg",
+   "D": "12 mg",
+   "E": "20 mg"
+  },
+  "cle_pdf": [
+   "B"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-222",
+  "chapitre": "Les glandes endocrines du cou",
+  "enonce": "Quels sont les éléments qui constituent l’axe vasculaire du cou :",
+  "options": {
+   "A": "Artère carotide",
+   "B": "Veine jugulaire",
+   "C": "Nerf vague",
+   "D": "Artère radiale",
+   "E": "Nerf trijumeau"
+  },
+  "cle_pdf": [
+   "A",
+   "B",
+   "C"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-223",
+  "chapitre": "Les glandes endocrines du cou",
+  "enonce": "Quels sont les éléments qui constituent l’axe viscéral du cou ?",
+  "options": {
+   "A": "Glande thyroïde",
+   "B": "Trachée",
+   "C": "Oesophage",
+   "D": "Larynx",
+   "E": "Estomac"
+  },
+  "cle_pdf": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-224",
+  "chapitre": "Les glandes endocrines du cou",
+  "enonce": "Combien pèse la glande parathyroïde :",
+  "options": {
+   "A": "90mg",
+   "B": "50 mg",
+   "C": "120 mg",
+   "D": "12 mg",
+   "E": "20 mg"
+  },
+  "cle_pdf": [
+   "B"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-225",
+  "chapitre": "Les glandes endocrines du cou",
+  "enonce": "Quels sont les éléments qui constituent l’axe vasculaire du cou :",
+  "options": {
+   "A": "Artère carotide",
+   "B": "Veine jugulaire",
+   "C": "Nerf vague",
+   "D": "Artère radiale",
+   "E": "Nerf trijumeau"
+  },
+  "cle_pdf": [
+   "A",
+   "B",
+   "C"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-226",
+  "chapitre": "Les glandes endocrines du cou",
+  "enonce": "Quels sont les éléments qui constituent l’axe viscéral du cou ?",
+  "options": {
+   "A": "Glande thyroïde",
+   "B": "Trachée",
+   "C": "Oesophage",
+   "D": "Larynx",
+   "E": "Estomac"
+  },
+  "cle_pdf": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-275",
+  "chapitre": "TP d’ostéo",
+  "enonce": "L’os maxillaire:",
+  "options": {
+   "A": "Est l’os le plus volumineux des os de la face",
+   "B": "Contient le plus petit des sinus: le sinus maxillaire",
+   "C": "Est le seul os qui porte les dents",
+   "D": "Il porte avec l’os mandibulaire les dents",
+   "E": "Il porte avec l’os zygomatique les dents"
+  },
+  "cle_pdf": [
+   "A",
+   "D"
+  ],
+  "avis_relecteur": "A : en anatomie générale la mandibule est le plus volumineux. Le cours (aussi U-291) vise probablement le massif facial supérieur, où c'est le maxillaire. Répondre vrai à l'examen."
+ },
+ {
+  "id": "U-276",
+  "chapitre": "TP d’ostéo",
+  "enonce": "Os ethmoïde:",
+  "options": {
+   "A": "Est un os pair",
+   "B": "Est un os profond et central du crâne participant à la constitution de la face",
+   "C": "Participe à la formation des parois des fosses nasales",
+   "D": "Participe à la formation des parois des cavités orbitaires",
+   "E": "Participe à la formation des parois de la cavité buccales"
+  },
+  "cle_pdf": [
+   "B",
+   "C",
+   "D"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-277",
+  "chapitre": "TP d’ostéo",
+  "enonce": "A propos de l'os zygomatique:",
+  "options": {
+   "A": "Est un os pair",
+   "B": "Constitue le 1/3 de la cavité orale par sa face inférieure",
+   "C": "Situés sur les côtés du massif facial",
+   "D": "Possède 3 sutures: frontale, maxillaire et temporale",
+   "E": "Possède 2 sutures: frontale et temporal"
+  },
+  "cle_pdf": [
+   "A",
+   "C",
+   "D"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-278",
+  "chapitre": "TP d’ostéo",
+  "enonce": "Le cornet inférieur:",
+  "options": {
+   "A": "Est un os pair",
+   "B": "Constitue la partie supérieure de la paroi latérale des fosses nasales",
+   "C": "Constitue la partie inférieure de la paroi latérale des fosses nasales",
+   "D": "C’est une lame osseuse recouverte par une muqueuse particulière érectile",
+   "E": "C’est une lame cartilagineuse recouverte par une muqueuse particulière érectile"
+  },
+  "cle_pdf": [
+   "A",
+   "C",
+   "D"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-279",
+  "chapitre": "TP d’ostéo",
+  "enonce": "Concernant l’ orbite osseuse:",
+  "options": {
+   "A": "Possède une base postérieure",
+   "B": "Donne insertion aux muscles oculomoteurs",
+   "C": "Possède un sommet antérieur",
+   "D": "Toutes les propositions sont justes",
+   "E": "C' est une pyramide quadrangulaire"
+  },
+  "cle_pdf": [
+   "B",
+   "E"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-280",
+  "chapitre": "TP d’ostéo",
+  "enonce": "Concernant l’os lacrymal:",
+  "options": {
+   "A": "C' est le petit os pair du massif facial",
+   "B": "Participe à la paroi latérale de l' orbite et médiale de la cavité nasale",
+   "C": "Présente 2 faces et 4 bords",
+   "D": "Toutes les propositions sont fausses",
+   "E": "Toutes les réponses sont justes"
+  },
+  "cle_pdf": [
+   "A",
+   "C"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-281",
+  "chapitre": "TP d’ostéo",
+  "enonce": "Les os qui forment le plancher de l' orbite oculaire sont:",
+  "options": {
+   "A": "L' os zygomatique",
+   "B": "L' os hyoïde",
+   "C": "Toutes les propositions sont justes",
+   "D": "L' os maxillaire",
+   "E": "Toutes les propositions sont fausses"
+  },
+  "cle_pdf": [
+   "A",
+   "D"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-282",
+  "chapitre": "TP d’ostéo",
+  "enonce": "Dans la cavité orale l' os palatin:",
+  "options": {
+   "A": "Ne participe pas à la formation du palais osseux qui sépare la cavité orale de la cavité nasale",
+   "B": "Constitue le tiers antérieur de la cavité orale par sa face supérieure",
+   "C": "Constitue la partie postérieure du plancher nasal",
+   "D": "Constitue le tiers postérieur de la cavité orale par sa face inférieure",
+   "E": "Ne constitue pas la partie postérieure du plancher nasal"
+  },
+  "cle_pdf": [
+   "C",
+   "D"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-284",
+  "chapitre": "TP d’ostéo",
+  "enonce": "Concernant L'os vomer:",
+  "options": {
+   "A": "Grand os pair",
+   "B": "Petit os impair",
+   "C": "Participe à la paroi médiale de la fosse nasale",
+   "D": "Présente un corps, 4 faces, 3 bords, 3 processus",
+   "E": "Aucune proposition juste"
+  },
+  "cle_pdf": [
+   "B",
+   "C"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-285",
+  "chapitre": "TP d’ostéo",
+  "enonce": "Le trou sous orbitaire se trouve dans la face:",
+  "options": {
+   "A": "Antéro-latéral",
+   "B": "Supérieure",
+   "C": "Postérieure",
+   "D": "Médiale",
+   "E": "Aucune proposition juste"
+  },
+  "cle_pdf": [
+   "A"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-286",
+  "chapitre": "TP d’ostéo",
+  "enonce": "les os de la face:",
+  "options": {
+   "A": "Ont la particularité d'être lourdes",
+   "B": "Sont tous impairs",
+   "C": "Les os crâniens ne participent qu’à la formation du crâne",
+   "D": "Le vomer est un os impair",
+   "E": "Ont la particularité d’être légers"
+  },
+  "cle_pdf": [
+   "D",
+   "E"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-287",
+  "chapitre": "TP d’ostéo",
+  "enonce": "concernant les os de la face:",
+  "options": {
+   "A": "L'os zygomatique et l'os vomer portent les dents",
+   "B": "L'os mandibulaire et l'os maxillaire sup portent les dents",
+   "C": "Les os qui interviennent à la constitution de la face sont: l'os zygomatique, l'os lacrymal et l'os occipital",
+   "D": "Les os crâniens qui interviennent à la constitution de la face sont: l'os sphénoïdal ,l'os ethmoïdal et l'os frontal",
+   "E": "Il y a 14 os dans la face: le massif facial+ le mandibule"
+  },
+  "cle_pdf": [
+   "B",
+   "D",
+   "E"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-288",
+  "chapitre": "TP d’ostéo",
+  "enonce": "les os de la face :",
+  "options": {
+   "A": "Sont au nombre de 8",
+   "B": "Sont légers",
+   "C": "Sont tous pairs et symétriques",
+   "D": "Délimitent 2 cavités",
+   "E": "Comprennent le massif facial et temporal"
+  },
+  "cle_pdf": [
+   "B"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-289",
+  "chapitre": "TP d’ostéo",
+  "enonce": "concernant l'os mandibulaire:",
+  "options": {
+   "A": "Os impair placé à la partie inférieure de la face",
+   "B": "Il présente 3 branches montantes ou Ramus et un corps",
+   "C": "Ses branches montantes ou Ramus présentent 4 bords : supérieur, inférieur , antérieure et postérieure",
+   "D": "Le bord inférieur du Ramus correspond à l'angle de la mandibule",
+   "E": "La face latérale du Ramus est centrée par le trou ou foramen mandibulaire"
+  },
+  "cle_pdf": [
+   "A",
+   "C",
+   "D"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-290",
+  "chapitre": "TP d’ostéo",
+  "enonce": "Quels sont les os frontières :",
+  "options": {
+   "A": "Os frontale",
+   "B": "Os sphénoïdal",
+   "C": "Os zygomatique",
+   "D": "Os ethmoïdal",
+   "E": "Os maxillaire"
+  },
+  "cle_pdf": [
+   "A",
+   "B",
+   "D"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-291",
+  "chapitre": "TP d’ostéo",
+  "enonce": "Le maxillaire :",
+  "options": {
+   "A": "Est le plus volumineux os de la face",
+   "B": "est le seul os qui porte les dents",
+   "C": "N’a pas de sinus",
+   "D": "A un sinus maxillaire",
+   "E": "Porte les dents avec la mandibule"
+  },
+  "cle_pdf": [
+   "A",
+   "D",
+   "E"
+  ],
+  "avis_relecteur": "A : la mandibule est classiquement plus volumineuse ; le maxillaire ne l'est que dans le massif facial supérieur. Convention répétée du cours (U-275). D et E vrais."
+ },
+ {
+  "id": "U-292",
+  "chapitre": "TP d’ostéo",
+  "enonce": "La cavité nasale a:",
+  "options": {
+   "A": "3 fosses nasales",
+   "B": "4 parois",
+   "C": "Que 2 orifices",
+   "D": "6 parois",
+   "E": "2 orifices principales"
+  },
+  "cle_pdf": [
+   "B",
+   "E"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-293",
+  "chapitre": "TP d’ostéo",
+  "enonce": "L’oreille est l’organe de:",
+  "options": {
+   "A": "La vue",
+   "B": "L’audition",
+   "C": "L’équilibre",
+   "D": "Le goût",
+   "E": "La respiration"
+  },
+  "cle_pdf": [
+   "B",
+   "C"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-294",
+  "chapitre": "TP d’ostéo",
+  "enonce": "L'os mandibulaire :",
+  "options": {
+   "A": "Le bord supérieur du corps est alvéolo-dentaire",
+   "B": "La protubérance mentonnière se trouve au niveau de la face médiale du corps",
+   "C": "Le bord supérieur des branches montantes présente d'arrière en avant le condyle,l'échancrure sigmoïde et le processus coronoïde",
+   "D": "Le muscle ptérygoïdien médial s'insère au niveau de la face médiale des deux branches montantes.",
+   "E": "L'insertion du muscle masséter se fait au niveau de la face médiale des deux branches montantes."
+  },
+  "cle_pdf": [
+   "A",
+   "C",
+   "D"
+  ],
+  "avis_relecteur": null
+ },
+ {
+  "id": "U-295",
+  "chapitre": "TP d’ostéo",
+  "enonce": "À propos de la paroi inférieure du cavité nasale:",
+  "options": {
+   "A": "1/3 ant par les processus palatin du maxillaire et 2/3 post par les 2 lames horizontales des deux palatins.",
+   "B": "2/3 ant par les processus palatin du maxillaire et 1/3 post par les 2 lames horizontales des deux palatins.",
+   "C": "2/3 ant par les processus orbitaires du maxillaire et 1/3 post par les 2 lames horizontales des deux palatins.",
+   "D": "2/3 ant par les processus palatin du maxillaire et 1/3 post par les 2 lames verticales des deux palatins.",
+   "E": "Toutes les propositions sont fausses."
+  },
+  "cle_pdf": [
+   "B"
+  ],
+  "avis_relecteur": null
+ }
+]

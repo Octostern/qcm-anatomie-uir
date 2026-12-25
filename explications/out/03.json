@@ -1,0 +1,1846 @@
+{
+ "U-75": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "la lèvre supérieure appartient à la paroi antérieure ; elle borde le vestibule en avant sans cloisonner la cavité orale."
+   },
+   "B": {
+    "v": true,
+    "t": "les arcades dentaires séparent le vestibule, en dehors, de la cavité orale proprement dite, en dedans."
+   },
+   "C": {
+    "v": false,
+    "t": "le palais forme la paroi supérieure ; il sépare la cavité orale des fosses nasales."
+   },
+   "D": {
+    "v": false,
+    "t": "la langue repose sur le plancher et occupe la cavité orale proprement dite, sans la diviser en deux parties."
+   },
+   "E": {
+    "v": false,
+    "t": "les amygdales palatines sont situées latéralement, dans la région de l'isthme du gosier ; elles ne cloisonnent pas la cavité."
+   }
+  },
+  "hl": {
+   "B": [
+    {
+     "t": "L'arcade dentaire"
+    }
+   ]
+  },
+  "retenir": "Les arcades dentaires divisent la cavité orale en vestibule et cavité orale proprement dite.",
+  "nota": "La cavité orale comprend deux étages concentriques : le vestibule, entre lèvres et joues d'un côté et arcades gingivo-dentaires de l'autre, et la cavité orale proprement dite, en dedans des arcades, limitée par le palais en haut et le plancher en bas.",
+  "doute": null
+ },
+ "U-76": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "la mastication est bien une fonction de la cavité orale, mais pas la seule : la réponse attendue les regroupe en D."
+   },
+   "B": {
+    "v": false,
+    "t": "la déglutition débute bien dans la cavité orale, mais elle n'en est qu'une des fonctions : la réponse attendue est D."
+   },
+   "C": {
+    "v": false,
+    "t": "la cavité orale participe bien à la phonation, mais ce n'est qu'une de ses fonctions : la réponse attendue est D."
+   },
+   "D": {
+    "v": true,
+    "t": "mastication, déglutition et phonation sont toutes des fonctions de la cavité orale."
+   },
+   "E": {
+    "v": false,
+    "t": "les glandes salivaires sont des organes annexes qui sécrètent la salive, non une fonction."
+   }
+  },
+  "hl": {},
+  "retenir": "La cavité orale assure la mastication, la déglutition et la phonation.",
+  "nota": "La cavité orale est le premier segment de l'appareil digestif. Les dents et la langue préparent le bol alimentaire, humecté par la salive, puis la langue le propulse vers le pharynx. Lèvres, langue et palais modulent aussi les sons.",
+  "doute": "A, B et C sont vraies en elles-mêmes ; seule D est cochée parce qu'elle les regroupe. « Toutes les réponses » est d'ailleurs impropre, car E n'est pas une fonction."
+ },
+ "U-77": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "les commissures labiales, où se réunissent les deux lèvres, ferment la fente orale à ses extrémités ; c'est la réponse retenue par le cours."
+   },
+   "B": {
+    "v": false,
+    "t": "les incisives centrales supérieures sont en arrière des lèvres ; elles ne limitent pas la fente orale."
+   },
+   "C": {
+    "v": false,
+    "t": "les incisives centrales inférieures sont en arrière des lèvres et n'appartiennent pas aux bords de la fente orale."
+   },
+   "D": {
+    "v": false,
+    "t": "les canines appartiennent aux arcades dentaires, situées en arrière du vestibule ; elles ne bordent pas la fente orale."
+   },
+   "E": {
+    "v": false,
+    "t": "le frein labial est un repli muqueux médian entre la lèvre et la gencive, à l'intérieur du vestibule."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "les commissures labiales"
+    }
+   ]
+  },
+  "retenir": "La fente orale est bordée par les deux lèvres, réunies aux commissures labiales.",
+  "nota": "La fente orale est l'orifice antérieur de la cavité orale. Elle est circonscrite par les bords libres des lèvres supérieure et inférieure, qui s'unissent latéralement aux commissures. Les dents et les freins labiaux sont situés en arrière, dans le vestibule.",
+  "doute": "La formulation est discutable : la fente orale est limitée par les bords libres des lèvres ; les commissures en sont les extrémités latérales plutôt qu'une limite antérieure."
+ },
+ "U-78": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "le sillon terminal, ou V lingual, marque en bas la limite entre la cavité orale et l'oropharynx."
+   },
+   "B": {
+    "v": false,
+    "t": "le sillon lingual médian parcourt le dos de la langue d'avant en arrière ; il ne limite pas l'isthme du gosier."
+   },
+   "C": {
+    "v": false,
+    "t": "les arcades palato-glosses limitent l'isthme du gosier latéralement, et non en bas."
+   },
+   "D": {
+    "v": false,
+    "t": "le muscle buccinateur forme l'armature de la joue, dans la paroi latérale de la cavité orale."
+   },
+   "E": {
+    "v": false,
+    "t": "les glandes sublinguales sont situées dans le plancher oral, sous la muqueuse, en avant de l'isthme."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "Le sillon terminal"
+    }
+   ]
+  },
+  "retenir": "Isthme du gosier : voile en haut, arcades palato-glosses sur les côtés, sillon terminal en bas.",
+  "nota": "L'isthme du gosier fait communiquer la cavité orale avec l'oropharynx. Il est limité en haut par le bord libre du voile et la luette, latéralement par les arcades palato-glosses, et en bas par la langue au niveau du sillon terminal.",
+  "doute": null
+ },
+ "U-79": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "la glande parotide est située en avant et au-dessous de l'oreille, en arrière de la branche mandibulaire, loin du plancher."
+   },
+   "B": {
+    "v": true,
+    "t": "les glandes sublinguales reposent sur le plancher, de chaque côté du frein de la langue, juste sous la muqueuse."
+   },
+   "C": {
+    "v": false,
+    "t": "la glande sous-maxillaire (submandibulaire) est située essentiellement sous le muscle mylo-hyoïdien, dans la loge sous-mandibulaire, et non directement sous la muqueuse."
+   },
+   "D": {
+    "v": false,
+    "t": "les glandes salivaires accessoires sont petites et disséminées dans toute la muqueuse orale, sans localisation paire précise au plancher."
+   },
+   "E": {
+    "v": false,
+    "t": "les amygdales palatines sont des organes lymphoïdes, non des glandes, situés entre les arcades palatines."
+   }
+  },
+  "hl": {
+   "B": [
+    {
+     "t": "Glandes sublinguales"
+    }
+   ]
+  },
+  "retenir": "La glande sublinguale est sous la muqueuse du plancher oral, de chaque côté.",
+  "nota": "Les trois paires de glandes salivaires principales ont des situations distinctes : la parotide près de l'oreille, la submandibulaire sous la mandibule, la sublinguale dans le plancher, où elle soulève la muqueuse en pli sublingual de part et d'autre du frein.",
+  "doute": null
+ },
+ "U-82": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "le nerf facial (VII) innerve les muscles peauciers de la face, non la motricité principale de la langue ; il transporte le goût des deux tiers antérieurs."
+   },
+   "B": {
+    "v": true,
+    "t": "le nerf hypoglosse (XII) est le nerf moteur des muscles de la langue."
+   },
+   "C": {
+    "v": false,
+    "t": "le nerf lingual, branche du V3, est sensitif : il assure la sensibilité des deux tiers antérieurs de la langue."
+   },
+   "D": {
+    "v": false,
+    "t": "le nerf glossopharyngien (IX) assure surtout la sensibilité et le goût du tiers postérieur de la langue."
+   },
+   "E": {
+    "v": false,
+    "t": "les nerfs du cou issus du plexus cervical n'assurent pas la motricité des muscles de la langue."
+   }
+  },
+  "hl": {
+   "B": [
+    {
+     "t": "Nerf hypoglosse (XII)"
+    }
+   ]
+  },
+  "retenir": "La motricité de la langue dépend du nerf hypoglosse (XII).",
+  "nota": "L'innervation de la langue se répartit entre plusieurs nerfs : le XII pour la motricité, le lingual (V3) pour la sensibilité des deux tiers antérieurs, la corde du tympan (VII) pour leur goût, et le IX pour la sensibilité et le goût du tiers postérieur.",
+  "doute": null
+ },
+ "U-84": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "le muscle buccinateur appartient à la joue, paroi latérale de la cavité orale, et non au plancher."
+   },
+   "B": {
+    "v": false,
+    "t": "la langue repose sur le plancher oral ; elle n'en est pas le constituant."
+   },
+   "C": {
+    "v": false,
+    "t": "la membrane hyo-glossienne fait partie du squelette fibreux de la langue, non de la charpente du plancher."
+   },
+   "D": {
+    "v": true,
+    "t": "selon le cours, le muscle génio-hyoïdien est le constituant retenu du plancher ; il est tendu de la mandibule à l'os hyoïde, au-dessus du mylo-hyoïdien."
+   },
+   "E": {
+    "v": false,
+    "t": "les amygdales palatines sont des organes lymphoïdes latéraux, sans rapport avec la constitution du plancher."
+   }
+  },
+  "hl": {
+   "D": [
+    {
+     "t": "génio-hyoïdien"
+    }
+   ]
+  },
+  "retenir": "Selon le cours : génio-hyoïdien ; en anatomie classique, le plancher repose surtout sur les mylo-hyoïdiens.",
+  "nota": "Le plancher oral est une sangle musculaire tendue entre la mandibule et l'os hyoïde. Les deux mylo-hyoïdiens en forment le diaphragme, doublé en haut par les génio-hyoïdiens et en bas par les ventres antérieurs des digastriques. La langue repose dessus.",
+  "doute": "En anatomie classique, le principal muscle du plancher oral est le mylo-hyoïdien (absent des propositions) ; le génio-hyoïdien ne fait que le renforcer par en haut."
+ },
+ "U-86": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "la paroi antérieure est formée par les lèvres ; l'isthme du gosier correspond à la paroi postérieure."
+   },
+   "B": {
+    "v": true,
+    "t": "l'isthme du gosier occupe la paroi postérieure et fait communiquer la cavité orale avec l'oropharynx."
+   },
+   "C": {
+    "v": true,
+    "t": "les parois latérales, constituées par les joues, sont tapissées sur leur face interne par la muqueuse orale."
+   },
+   "D": {
+    "v": false,
+    "t": "les joues forment les deux parois latérales seulement ; la paroi postérieure correspond à l'isthme du gosier."
+   },
+   "E": {
+    "v": false,
+    "t": "la paroi supérieure comprend aussi les lames horizontales des os palatins et, en arrière, le voile du palais."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "l'isthme du gosier",
+     "fix": "les lèvres"
+    }
+   ],
+   "B": [
+    {
+     "t": "l'isthme du gosier"
+    }
+   ],
+   "C": [
+    {
+     "t": "La muqueuse tapisse"
+    },
+    {
+     "t": "la face interne"
+    }
+   ],
+   "D": [
+    {
+     "t": "et font partie aussi de la paroi postérieure",
+     "fix": "mais pas la paroi postérieure"
+    }
+   ],
+   "E": [
+    {
+     "t": "seulement",
+     "fix": "en partie"
+    }
+   ]
+  },
+  "retenir": "Lèvres en avant, joues latéralement, isthme du gosier en arrière, palais en haut, plancher en bas.",
+  "nota": "La cavité orale est une cavité à parois bien définies. Le palais, paroi supérieure, est osseux dans ses deux tiers antérieurs (maxillaires et palatins) et musculo-membraneux en arrière. La muqueuse orale tapisse les parois et se continue avec celle du pharynx à l'isthme.",
+  "doute": null
+ },
+ "U-87": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "la face supérieure, ou dos de la langue, est bombée et répond à la voûte palatine et au voile."
+   },
+   "B": {
+    "v": false,
+    "t": "c'est la muqueuse de la face inférieure qui se continue avec celle du plancher, en formant le frein médian."
+   },
+   "C": {
+    "v": true,
+    "t": "le foramen caecum siège au sommet du V lingual ; c'est le vestige du conduit thyréo-glosse."
+   },
+   "D": {
+    "v": true,
+    "t": "la racine est la partie fixe, attachée notamment à l'os hyoïde et à la mandibule."
+   },
+   "E": {
+    "v": false,
+    "t": "la partie orale est la partie mobile ; la langue fixe correspond à la partie pharyngienne, en arrière du V lingual."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "convexe"
+    },
+    {
+     "t": "avec le palais"
+    }
+   ],
+   "B": [
+    {
+     "t": "face supérieure",
+     "fix": "face inférieure"
+    }
+   ],
+   "C": [
+    {
+     "t": "foramen caecum"
+    }
+   ],
+   "D": [
+    {
+     "t": "sur l’os hyoïde"
+    }
+   ],
+   "E": [
+    {
+     "t": "partie orale",
+     "fix": "partie pharyngienne"
+    }
+   ]
+  },
+  "retenir": "Dos convexe sous le palais, foramen caecum au sommet du V, racine fixée à l'os hyoïde.",
+  "nota": "Le sillon terminal divise la langue en une partie orale mobile (deux tiers antérieurs) et une partie pharyngienne fixe (tiers postérieur). La face inférieure, lisse, se continue avec le plancher par le frein. La racine amarre l'organe à l'os hyoïde et à la mandibule.",
+  "doute": "Le foramen caecum siège au sommet du V ; dire que ce sommet le « forme » est approximatif. Le fichier se contredit : C est cochée ici, la même phrase ne l'est pas en U-89 D."
+ },
+ "U-88": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "le plancher oral est délimité par la concavité de la mandibule, et non par l'os maxillaire."
+   },
+   "B": {
+    "v": true,
+    "t": "la langue repose sur la sangle musculaire du plancher, formée surtout par les mylo-hyoïdiens."
+   },
+   "C": {
+    "v": false,
+    "t": "il existe deux glandes sublinguales, une de chaque côté du frein de la langue."
+   },
+   "D": {
+    "v": false,
+    "t": "le ventre antérieur du digastrique renforce le mylo-hyoïdien par en bas ; en haut se trouve le génio-hyoïdien."
+   },
+   "E": {
+    "v": false,
+    "t": "cette proposition est fausse, puisque la proposition B est correcte."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "l’os maxillaire",
+     "fix": "la mandibule"
+    }
+   ],
+   "B": [
+    {
+     "t": "repose sur les muscles"
+    }
+   ],
+   "C": [
+    {
+     "t": "une seule glande sublinguale",
+     "fix": "deux glandes sublinguales"
+    }
+   ],
+   "D": [
+    {
+     "t": "en haut",
+     "fix": "en bas"
+    }
+   ]
+  },
+  "retenir": "Plancher : mylo-hyoïdien, génio-hyoïdien au-dessus, digastrique au-dessous ; la langue repose dessus.",
+  "nota": "Le plancher oral s'inscrit dans l'arc de la mandibule et s'attache en arrière à l'os hyoïde. Le mylo-hyoïdien en est la sangle principale, avec le génio-hyoïdien au-dessus et le ventre antérieur du digastrique au-dessous. Il porte la langue et les deux glandes sublinguales.",
+  "doute": null
+ },
+ "U-89": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "la face supérieure de la langue est convexe, et non concave."
+   },
+   "B": {
+    "v": true,
+    "t": "le V lingual, ou sillon terminal, se situe à l'union des deux tiers antérieurs et du tiers postérieur."
+   },
+   "C": {
+    "v": false,
+    "t": "la face supérieure répond au palais ; c'est la face inférieure qui répond au plancher."
+   },
+   "D": {
+    "v": false,
+    "t": "selon ce corrigé, proposition non retenue : le foramen caecum siège au sommet du V, qui à proprement parler ne le « forme » pas."
+   },
+   "E": {
+    "v": false,
+    "t": "le sommet ne forme pas la caroncule : la caroncule sublinguale est située sur le plancher, près du pied du frein."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "concave",
+     "fix": "convexe"
+    }
+   ],
+   "B": [
+    {
+     "t": "V Lingual"
+    },
+    {
+     "t": "1/3 postérieur"
+    }
+   ],
+   "C": [
+    {
+     "t": "le plancher",
+     "fix": "le palais"
+    }
+   ],
+   "D": [
+    {
+     "t": "forme",
+     "fix": "porte"
+    }
+   ],
+   "E": [
+    {
+     "t": "la caroncule"
+    }
+   ]
+  },
+  "retenir": "Le V lingual sépare les deux tiers antérieurs du tiers postérieur du dos de la langue.",
+  "nota": "Le dos de la langue est convexe et répond au palais. Le V lingual, ouvert en avant, porte en avant de lui les papilles caliciformes ; à sa pointe postérieure se trouve le foramen caecum. La caroncule, elle, appartient à la région sublinguale.",
+  "doute": "Contradiction dans le fichier : la phrase D est refusée ici alors qu'elle est cochée en U-87 C. Le foramen caecum siège bien au sommet du V lingual ; seul le verbe « forme » est discutable."
+ },
+ "U-90": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "c'est l'inverse : le sommet de la langue est antérieur et sa base postérieure."
+   },
+   "B": {
+    "v": false,
+    "t": "le dos de la langue répond au palais ; c'est la face inférieure qui répond au plancher."
+   },
+   "C": {
+    "v": false,
+    "t": "la face inférieure répond au plancher oral ; le palais répond au dos de la langue."
+   },
+   "D": {
+    "v": true,
+    "t": "le frein de la langue est un repli muqueux médian tendu de la face inférieure au plancher."
+   },
+   "E": {
+    "v": true,
+    "t": "selon le cours, la caroncule désigne le pied du frein, là où s'abouchent les conduits submandibulaires."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "sommet postérieur",
+     "fix": "sommet antérieur"
+    },
+    {
+     "t": "base antérieure",
+     "fix": "base postérieure"
+    }
+   ],
+   "B": [
+    {
+     "t": "le plancher oral",
+     "fix": "le palais"
+    }
+   ],
+   "C": [
+    {
+     "t": "le palais",
+     "fix": "le plancher oral"
+    }
+   ],
+   "D": [
+    {
+     "t": "le frein de la langue"
+    }
+   ],
+   "E": [
+    {
+     "t": "pied du frein lingual"
+    },
+    {
+     "t": "caroncule"
+    }
+   ]
+  },
+  "retenir": "Sommet en avant, base en arrière ; dos vers le palais, face inférieure avec le frein vers le plancher.",
+  "nota": "La langue a une face supérieure en regard du palais et une face inférieure en regard du plancher, reliée à lui par le frein. De part et d'autre du pied du frein, la caroncule sublinguale porte l'orifice du conduit submandibulaire.",
+  "doute": "La caroncule sublinguale est en anatomie le tubercule situé de chaque côté du pied du frein (abouchement du conduit submandibulaire), et non le pied lui-même ; E dépend de la formulation du cours."
+ },
+ "U-91": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "les lèvres supérieure et inférieure, qui forment la paroi antérieure, s'unissent latéralement aux commissures."
+   },
+   "B": {
+    "v": true,
+    "t": "la paroi inférieure de la cavité orale comprend le plancher oral, sur lequel repose la langue."
+   },
+   "C": {
+    "v": false,
+    "t": "la langue appartient à la paroi inférieure ; la paroi antérieure est formée par les lèvres."
+   },
+   "D": {
+    "v": true,
+    "t": "le muscle buccinateur constitue la charpente musculaire de chaque joue."
+   },
+   "E": {
+    "v": true,
+    "t": "la face externe des lèvres comporte une partie blanche, cutanée, et une partie rouge, le vermillon."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "les commissures labiales"
+    }
+   ],
+   "B": [
+    {
+     "t": "paroi inférieure"
+    }
+   ],
+   "C": [
+    {
+     "t": "paroi antérieure",
+     "fix": "paroi inférieure"
+    }
+   ],
+   "D": [
+    {
+     "t": "un muscle buccinateur"
+    }
+   ],
+   "E": [
+    {
+     "t": "une blanche"
+    },
+    {
+     "t": "l'autre rouge"
+    }
+   ]
+  },
+  "retenir": "Lèvres réunies aux commissures, joues armées par le buccinateur, langue et plancher en bas.",
+  "nota": "La paroi antérieure correspond aux lèvres, avec une face cutanée blanche, un bord rouge et une face muqueuse. Les parois latérales sont les joues, charpentées par le buccinateur. La paroi inférieure réunit la langue et le plancher.",
+  "doute": null
+ },
+ "U-92": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "on lui décrit six parois : antérieure, postérieure, supérieure, inférieure et deux latérales."
+   },
+   "B": {
+    "v": false,
+    "t": "le vermillon est la partie rouge de la lèvre, et non la partie blanche, qui est cutanée."
+   },
+   "C": {
+    "v": true,
+    "t": "l'isthme du gosier forme la paroi postérieure, ouverte sur l'oropharynx."
+   },
+   "D": {
+    "v": false,
+    "t": "la paroi supérieure ne se limite pas aux processus palatins : elle comprend aussi les lames horizontales des palatins et le voile."
+   },
+   "E": {
+    "v": false,
+    "t": "cette proposition est fausse, car B et D sont inexactes."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "6 parois"
+    }
+   ],
+   "B": [
+    {
+     "t": "=vermillon",
+     "fix": "(rouge = vermillon)"
+    }
+   ],
+   "C": [
+    {
+     "t": "l’isthme du gosier"
+    }
+   ],
+   "D": [
+    {
+     "t": "forme seulement",
+     "fix": "comprend notamment"
+    }
+   ]
+  },
+  "retenir": "Six parois ; vermillon = partie rouge de la lèvre ; isthme du gosier en arrière.",
+  "nota": "Les six parois de la cavité orale sont les lèvres, l'isthme du gosier, le palais, le plancher avec la langue et les deux joues. Le palais dur associe maxillaires et palatins et se prolonge en arrière par le voile. La lèvre oppose peau blanche et vermillon rouge.",
+  "doute": null
+ },
+ "U-93": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "les arcades dentaires, la langue et la salive y assurent la mastication."
+   },
+   "B": {
+    "v": false,
+    "t": "la cavité orale est la partie initiale de l'appareil digestif ; l'appareil respiratoire débute aux fosses nasales."
+   },
+   "C": {
+    "v": false,
+    "t": "elle permet la gustation grâce aux bourgeons du goût, portés surtout par les papilles de la langue."
+   },
+   "D": {
+    "v": true,
+    "t": "le vestibule oral est la partie de la cavité orale située en dehors des arcades dentaires."
+   },
+   "E": {
+    "v": false,
+    "t": "deux propositions sont correctes, A et D."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "la mastication"
+    }
+   ],
+   "B": [
+    {
+     "t": "respiratoire",
+     "fix": "digestif"
+    }
+   ],
+   "C": [
+    {
+     "t": "ne permet pas",
+     "fix": "permet"
+    }
+   ],
+   "D": [
+    {
+     "t": "Le vestibule oral"
+    }
+   ]
+  },
+  "retenir": "La cavité orale, début du tube digestif, comprend le vestibule et assure mastication et gustation.",
+  "nota": "La cavité orale est divisée par les arcades dentaires en vestibule et cavité orale proprement dite. Premier segment du tube digestif, elle intervient dans la mastication, l'insalivation, la gustation, la déglutition et la phonation, et peut accessoirement laisser passer l'air.",
+  "doute": null
+ },
+ "U-94": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "l'os hyoïde, la membrane hyo-glossienne et le septum lingual forment la charpente ostéo-fibreuse de la langue."
+   },
+   "B": {
+    "v": false,
+    "t": "c'est l'inverse : la langue compte 8 muscles pairs et 1 muscle impair, le longitudinal supérieur."
+   },
+   "C": {
+    "v": false,
+    "t": "le génio-glosse est bien un muscle majeur, mais selon le cours le stylo-glosse ne fait pas partie des deux principaux."
+   },
+   "D": {
+    "v": true,
+    "t": "en arrière du V lingual, le tissu lymphoïde soulève la muqueuse et constitue l'amygdale linguale."
+   },
+   "E": {
+    "v": false,
+    "t": "deux propositions sont correctes, A et D."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "l’os hyoïde"
+    },
+    {
+     "t": "le septum lingual"
+    }
+   ],
+   "B": [
+    {
+     "t": "1 muscle pair",
+     "fix": "1 muscle impair"
+    },
+    {
+     "t": "8 muscles impairs",
+     "fix": "8 muscles pairs"
+    }
+   ],
+   "C": [
+    {
+     "t": "stylo glosse"
+    }
+   ],
+   "D": [
+    {
+     "t": "tissus lymphoïde"
+    },
+    {
+     "t": "amygdale lingual"
+    }
+   ]
+  },
+  "retenir": "Charpente : hyoïde, membrane hyo-glossienne, septum ; 17 muscles ; amygdale linguale au tiers postérieur.",
+  "nota": "La langue est un organe musculaire fixé sur un squelette ostéo-fibreux. Ses 17 muscles se répartissent en 8 pairs et 1 impair, et le génio-glosse est le plus volumineux. Sa muqueuse diffère en avant (papilles) et en arrière du V lingual (follicules lymphoïdes).",
+  "doute": "La notion des « 2 principaux muscles » (C) n'est pas fixée en anatomie classique et dépend du cours ; vérifier quel muscle il associe au génio-glosse (souvent l'hyo-glosse)."
+ },
+ "U-95": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "les muscles peauciers sont superficiels, à insertion cutanée, et assurent la mimique."
+   },
+   "B": {
+    "v": true,
+    "t": "tous les muscles peauciers de la face sont innervés par le nerf facial (VII)."
+   },
+   "C": {
+    "v": false,
+    "t": "le nerf oculomoteur externe (VI) innerve seulement le muscle droit latéral de l'œil ; les peauciers dépendent du VII."
+   },
+   "D": {
+    "v": true,
+    "t": "ils se disposent autour des orifices de la face, qu'ils ferment ou dilatent."
+   },
+   "E": {
+    "v": false,
+    "t": "toutes ne sont pas justes, puisque C est fausse."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "superficiel"
+    },
+    {
+     "t": "de la mimique"
+    }
+   ],
+   "B": [
+    {
+     "t": "le nerf facial (VII)"
+    }
+   ],
+   "C": [
+    {
+     "t": "oculomoteur externe",
+     "fix": "facial (VII)"
+    }
+   ],
+   "D": [
+    {
+     "t": "Péri-orificiels"
+    }
+   ]
+  },
+  "retenir": "Muscles peauciers : superficiels, péri-orificiels, mimique, innervés par le VII.",
+  "nota": "Les muscles peauciers ont au moins une insertion dans la peau, qu'ils mobilisent pour exprimer les émotions. Ils se groupent autour des orifices (paupières, narines, bouche, oreille) comme constricteurs ou dilatateurs, et partagent la même innervation motrice, le nerf facial.",
+  "doute": null
+ },
+ "U-96": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "sa contraction rapproche les paupières et ferme la fente palpébrale, protégeant le globe oculaire."
+   },
+   "B": {
+    "v": false,
+    "t": "le muscle occipito-frontal élève les sourcils et plisse le front ; il ne ferme pas les paupières."
+   },
+   "C": {
+    "v": false,
+    "t": "le muscle corrugateur rapproche les sourcils et détermine des rides verticales, sans fermer l'œil."
+   },
+   "D": {
+    "v": false,
+    "t": "le muscle auriculaire antérieur mobilise faiblement le pavillon de l'oreille, sans action sur l'œil."
+   },
+   "E": {
+    "v": false,
+    "t": "cette proposition est fausse, puisque la réponse A convient."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "orbiculaire de l'œil"
+    }
+   ]
+  },
+  "retenir": "L'orbiculaire de l'œil ferme les paupières et protège l'œil.",
+  "nota": "L'orbiculaire de l'œil est le constricteur de la fente palpébrale, avec une partie palpébrale pour la fermeture douce et le clignement, et une partie orbitaire pour la fermeture forcée. Innervé par le VII, sa paralysie empêche l'occlusion de l'œil.",
+  "doute": null
+ },
+ "U-97": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "le muscle orbiculaire de l'œil ferme les paupières ; il ne soulève pas les sourcils."
+   },
+   "B": {
+    "v": true,
+    "t": "le ventre frontal de l'occipito-frontal élève les sourcils et plisse le front transversalement."
+   },
+   "C": {
+    "v": false,
+    "t": "le muscle corrugateur rapproche les sourcils et produit des rides verticales, non horizontales."
+   },
+   "D": {
+    "v": false,
+    "t": "le muscle procérus abaisse la peau entre les sourcils et plisse la racine du nez."
+   },
+   "E": {
+    "v": false,
+    "t": "cette proposition est fausse, puisque la réponse B convient."
+   }
+  },
+  "hl": {
+   "B": [
+    {
+     "t": "occipito-frontal"
+    }
+   ]
+  },
+  "retenir": "Occipito-frontal : sourcils levés et rides horizontales ; corrugateur : rides verticales.",
+  "nota": "La mimique de la région frontale oppose des muscles aux effets contraires : le ventre frontal de l'occipito-frontal élève les sourcils (étonnement), tandis que l'orbiculaire de l'œil, le corrugateur et le procérus les abaissent ou les rapprochent. Les rides sont perpendiculaires aux fibres.",
+  "doute": null
+ },
+ "U-98": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "ils ne protègent pas contre le bruit ; cette protection relève des muscles de l'oreille moyenne (stapédien, tenseur du tympan)."
+   },
+   "B": {
+    "v": true,
+    "t": "leur action théorique est de mobiliser et d'orienter l'auricule, action très faible chez l'homme."
+   },
+   "C": {
+    "v": false,
+    "t": "ils n'ont pas de rôle notable dans l'audition humaine, où ils sont rudimentaires."
+   },
+   "D": {
+    "v": false,
+    "t": "chez l'homme ces muscles sont rudimentaires, donc peu développés."
+   },
+   "E": {
+    "v": true,
+    "t": "chez l'animal, ils sont bien développés et permettent d'orienter les pavillons vers la source sonore."
+   }
+  },
+  "hl": {
+   "B": [
+    {
+     "t": "Orienter l'auricule"
+    }
+   ],
+   "D": [
+    {
+     "t": "très développée",
+     "fix": "peu développé"
+    }
+   ],
+   "E": [
+    {
+     "t": "très développée chez l’animal"
+    }
+   ]
+  },
+  "retenir": "Muscles auriculaires : orientent le pavillon ; développés chez l'animal, rudimentaires chez l'homme.",
+  "nota": "Les muscles auriculaires antérieur, supérieur et postérieur sont des peauciers innervés par le facial. Ils servent chez de nombreux mammifères à diriger le pavillon vers les sons, fonction presque perdue chez l'homme. Ils sont distincts des muscles de l'oreille moyenne.",
+  "doute": null
+ },
+ "U-99": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "selon le cours, le procérus plisse la peau du nez, à sa racine, et traduit cette expression."
+   },
+   "B": {
+    "v": false,
+    "t": "selon le cours, le muscle nasal n'est pas celui du dégoût ; il agit surtout sur les narines, qu'il comprime ou dilate."
+   },
+   "C": {
+    "v": false,
+    "t": "l'abaisseur du septum nasal abaisse la cloison et la pointe du nez ; il ne plisse pas sa peau."
+   },
+   "D": {
+    "v": false,
+    "t": "l'occipito-frontal plisse le front et élève les sourcils, non la peau du nez."
+   },
+   "E": {
+    "v": false,
+    "t": "selon le cours, cette proposition est fausse puisque la réponse A est retenue."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "procerus"
+    }
+   ]
+  },
+  "retenir": "Selon le cours, le procérus plisse la peau du nez (dégoût).",
+  "nota": "La pyramide nasale porte le procérus, le nasal et l'abaisseur du septum. Le procérus, tendu du dos du nez à la peau située entre les sourcils, crée des rides transversales à la racine du nez ; les deux autres modifient surtout l'ouverture des narines.",
+  "doute": "En anatomie classique, le plissement de dégoût est surtout dû au releveur de la lèvre supérieure et de l'aile du nez ; le procérus est plutôt associé à un air menaçant ou sévère."
+ },
+ "U-100": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "les zygomatiques produisent, selon le cours, le sourire appuyé, forcé, et non le demi-sourire."
+   },
+   "B": {
+    "v": true,
+    "t": "en tirant la commissure et la lèvre supérieure en haut et en dehors, ils donnent le sourire franc."
+   },
+   "C": {
+    "v": true,
+    "t": "ils descendent de l'os zygomatique vers la lèvre supérieure et la commissure : ce sont des muscles supra-oraux."
+   },
+   "D": {
+    "v": false,
+    "t": "situés au-dessus de la fente orale, ils appartiennent au groupe supra-oral et non infra-oral."
+   },
+   "E": {
+    "v": false,
+    "t": "les muscles latéraux sont le buccinateur et le risorius ; les zygomatiques sont supra-oraux."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "demi-sourire",
+     "fix": "sourire appuyé"
+    }
+   ],
+   "B": [
+    {
+     "t": "sourire appuyé forcée"
+    }
+   ],
+   "C": [
+    {
+     "t": "muscles supraoraux"
+    }
+   ],
+   "D": [
+    {
+     "t": "infra-oraux",
+     "fix": "supra-oraux"
+    }
+   ],
+   "E": [
+    {
+     "t": "latéraux oraux",
+     "fix": "supra-oraux"
+    }
+   ]
+  },
+  "retenir": "Grand et petit zygomatiques : muscles supra-oraux du sourire appuyé.",
+  "nota": "Les muscles de la fente orale se classent autour de l'orbiculaire en supra-oraux, infra-oraux et latéraux. Les zygomatiques, tendus de l'os zygomatique à la région labiale supérieure, sont des élévateurs : leur contraction relève la commissure et la lèvre.",
+  "doute": null
+ },
+ "U-101": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "la paralysie hémifaciale vient d'une atteinte du nerf facial ; la contraction répétée des peauciers produit des rides."
+   },
+   "B": {
+    "v": true,
+    "t": "la peau se plisse perpendiculairement aux fibres ; à force de répétition, les rides deviennent permanentes."
+   },
+   "C": {
+    "v": false,
+    "t": "selon le cours, la chirurgie n'est pas le traitement retenu ; on retient la toxine botulique, par paralysie musculaire ciblée."
+   },
+   "D": {
+    "v": true,
+    "t": "la toxine botulique bloque la libération d'acétylcholine à la jonction neuromusculaire, ce qui atténue les rides."
+   },
+   "E": {
+    "v": true,
+    "t": "paralyser sélectivement et temporairement les muscles responsables efface les rides d'expression correspondantes."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "d’une paralysie hémifaciale",
+     "fix": "des rides"
+    }
+   ],
+   "B": [
+    {
+     "t": "des rides"
+    }
+   ],
+   "D": [
+    {
+     "t": "la toxine botulique"
+    }
+   ],
+   "E": [
+    {
+     "t": "paralysie sectorielle"
+    }
+   ]
+  },
+  "retenir": "Contractions répétées des peauciers = rides ; traitement : toxine botulique (paralysie sectorielle).",
+  "nota": "Les muscles peauciers s'insèrent dans la peau : leurs contractions répétées y marquent des plis perpendiculaires à leurs fibres. L'injection locale de toxine botulique paralyse temporairement un secteur choisi. La paralysie faciale, elle, traduit une lésion du nerf VII.",
+  "doute": "B, D, E sont vraies, mais les rides peuvent aussi se traiter chirurgicalement (lifting), donc C est défendable ; le cours semble ne retenir que la toxine botulique."
+ },
+ "U-102": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "les muscles profonds de la face correspondent aux muscles masticateurs."
+   },
+   "B": {
+    "v": false,
+    "t": "les muscles de la fente orale sont des muscles peauciers, donc superficiels."
+   },
+   "C": {
+    "v": false,
+    "t": "l'abaisseur du septum nasal est un muscle peaucier de la pyramide nasale, non un muscle profond."
+   },
+   "D": {
+    "v": true,
+    "t": "les muscles masticateurs s'insèrent sur la mandibule et mobilisent l'articulation temporo-mandibulaire."
+   },
+   "E": {
+    "v": true,
+    "t": "en mobilisant la mandibule, ils assurent la mastication et contribuent à l'articulation de la parole."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "les muscles masticateurs"
+    }
+   ],
+   "B": [
+    {
+     "t": "de la fente orale",
+     "fix": "de la mastication"
+    }
+   ],
+   "C": [
+    {
+     "t": "des muscles abaisseurs du septum nasal",
+     "fix": "des muscles masticateurs"
+    }
+   ],
+   "D": [
+    {
+     "t": "articulation temporo-mandibulaire"
+    }
+   ],
+   "E": [
+    {
+     "t": "mastication et à la parole"
+    }
+   ]
+  },
+  "retenir": "Muscles profonds = masticateurs : ils mobilisent l'ATM.",
+  "nota": "La face comporte deux plans musculaires : les peauciers, superficiels, innervés par le VII et destinés à la mimique, et les masticateurs, profonds, innervés par le V3. Ces derniers vont du crâne à la mandibule et commandent les mouvements de l'articulation temporo-mandibulaire.",
+  "doute": null
+ },
+ "U-103": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "comme tous les masticateurs, le masséter appartient au plan musculaire profond de la face."
+   },
+   "B": {
+    "v": true,
+    "t": "c'est l'un des quatre muscles masticateurs, innervé par le V3."
+   },
+   "C": {
+    "v": true,
+    "t": "il descend obliquement en bas et en arrière, de l'arcade zygomatique à la face latérale de l'angle mandibulaire."
+   },
+   "D": {
+    "v": true,
+    "t": "c'est un puissant élévateur de la mandibule."
+   },
+   "E": {
+    "v": false,
+    "t": "l'expression du visage relève des muscles peauciers ; le masséter agit sur la mandibule pour la mastication."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "muscles profonds"
+    }
+   ],
+   "B": [
+    {
+     "t": "muscles masticateurs"
+    }
+   ],
+   "C": [
+    {
+     "t": "depuis le zygoma"
+    },
+    {
+     "t": "angle mandibulaire"
+    }
+   ],
+   "D": [
+    {
+     "t": "élever la mandibule"
+    }
+   ],
+   "E": [
+    {
+     "t": "l’expression du visage",
+     "fix": "la mastication"
+    }
+   ]
+  },
+  "retenir": "Masséter : arcade zygomatique vers l'angle mandibulaire, élévateur de la mandibule, V3.",
+  "nota": "Le masséter est un muscle quadrilatère épais plaqué sur la face latérale de la branche mandibulaire. Il se palpe lorsqu'on serre les dents. Contrairement aux peauciers, il ne s'insère pas sur la peau mais d'os à os, et dépend du nerf mandibulaire (V3).",
+  "doute": null
+ },
+ "U-104": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "le muscle temporal est un masticateur, élévateur et rétropulseur de la mandibule."
+   },
+   "B": {
+    "v": true,
+    "t": "le masséter est un masticateur élévateur de la mandibule."
+   },
+   "C": {
+    "v": true,
+    "t": "le ptérygoïdien médial est un masticateur élévateur, situé à la face médiale de la branche mandibulaire."
+   },
+   "D": {
+    "v": false,
+    "t": "le muscle nasal est un muscle peaucier de la pyramide nasale, innervé par le facial."
+   },
+   "E": {
+    "v": false,
+    "t": "l'orbiculaire de la bouche est un muscle peaucier de la fente orale, non un masticateur."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "muscle temporal"
+    }
+   ],
+   "B": [
+    {
+     "t": "muscle masséter"
+    }
+   ],
+   "C": [
+    {
+     "t": "ptérygoïdien médial"
+    }
+   ],
+   "D": [
+    {
+     "t": "muscle nasal"
+    }
+   ],
+   "E": [
+    {
+     "t": "orbiculaire de la bouche"
+    }
+   ]
+  },
+  "retenir": "Masticateurs : temporal, masséter, ptérygoïdiens médial et latéral (V3).",
+  "nota": "Les quatre muscles masticateurs s'insèrent sur la mandibule et sont innervés par le nerf mandibulaire (V3). Temporal, masséter et ptérygoïdien médial sont surtout élévateurs ; le ptérygoïdien latéral intervient dans l'abaissement, la propulsion et la diduction.",
+  "doute": null
+ },
+ "U-105": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "les muscles auriculaires sont des peauciers disposés autour du pavillon."
+   },
+   "B": {
+    "v": true,
+    "t": "le procérus, le nasal et l'abaisseur du septum sont des muscles peauciers."
+   },
+   "C": {
+    "v": false,
+    "t": "les masticateurs sont des muscles profonds, tendus d'os à os et innervés par le V3 : ce ne sont pas des peauciers."
+   },
+   "D": {
+    "v": true,
+    "t": "l'orbiculaire de l'œil, le corrugateur et l'occipito-frontal forment le groupe peaucier péri-palpébral."
+   },
+   "E": {
+    "v": true,
+    "t": "l'orbiculaire de la bouche et les muscles qui convergent vers lui sont des peauciers."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "l'oreille externe"
+    }
+   ],
+   "B": [
+    {
+     "t": "la pyramide nasale"
+    }
+   ],
+   "C": [
+    {
+     "t": "masticateurs"
+    }
+   ],
+   "D": [
+    {
+     "t": "la fente palpébrale"
+    }
+   ],
+   "E": [
+    {
+     "t": "la fente orale"
+    }
+   ]
+  },
+  "retenir": "Peauciers : oreille, nez, paupières, bouche ; les masticateurs n'en font pas partie.",
+  "nota": "Les muscles peauciers de la face se regroupent selon les orifices qu'ils entourent : oreille externe, narines, fente palpébrale et fente orale. Tous dépendent du nerf facial. Les masticateurs forment un groupe distinct par leur profondeur, leurs insertions osseuses et leur innervation par le V3.",
+  "doute": null
+ },
+ "U-106": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "c'est un muscle peaucier, donc superficiel, et non un muscle profond."
+   },
+   "B": {
+    "v": true,
+    "t": "sa contraction répétée plisse la peau à l'angle latéral de l'œil, formant les rides de la patte d'oie."
+   },
+   "C": {
+    "v": false,
+    "t": "c'est un muscle pair : il en existe un autour de chaque fente palpébrale."
+   },
+   "D": {
+    "v": true,
+    "t": "il est le muscle constricteur de la fente palpébrale."
+   },
+   "E": {
+    "v": false,
+    "t": "les muscles péri-orificiels entourent les orifices de la face, et non des cavités internes."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "profonds delaface",
+     "fix": "peauciers de la face"
+    }
+   ],
+   "B": [
+    {
+     "t": "lesridesdelapatted'oie"
+    }
+   ],
+   "C": [
+    {
+     "t": "impair",
+     "fix": "pair"
+    }
+   ],
+   "D": [
+    {
+     "t": "La Fente Palpébrale"
+    }
+   ],
+   "E": [
+    {
+     "t": "cavités internes",
+     "fix": "orifices"
+    }
+   ]
+  },
+  "retenir": "Orbiculaire de l'œil : peaucier pair, ferme les paupières, responsable de la patte d'oie.",
+  "nota": "L'orbiculaire de l'œil est un muscle mince et annulaire étalé dans les paupières et sur le pourtour de l'orbite. Peaucier innervé par le VII, il ferme l'œil, participe au drainage des larmes et marque la peau près de l'angle latéral.",
+  "doute": null
+ },
+ "U-107": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "il détermine les rides horizontales du front ; les rides verticales sont dues au corrugateur."
+   },
+   "B": {
+    "v": true,
+    "t": "son ventre frontal élève les sourcils et plisse transversalement la peau du front."
+   },
+   "C": {
+    "v": false,
+    "t": "il possède deux ventres : un frontal en avant et un occipital en arrière, réunis par l'aponévrose épicrânienne."
+   },
+   "D": {
+    "v": false,
+    "t": "c'est un muscle peaucier, comme les autres muscles de la mimique."
+   },
+   "E": {
+    "v": true,
+    "t": "il est digastrique, avec un ventre frontal antérieur et un ventre occipital postérieur."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "verticales",
+     "fix": "horizontales"
+    }
+   ],
+   "B": [
+    {
+     "t": "rides horizontales"
+    }
+   ],
+   "C": [
+    {
+     "t": "uniquement",
+     "fix": "et un postérieur occipital"
+    }
+   ],
+   "D": [
+    {
+     "t": "le seul muscle non peauciers",
+     "fix": "un muscle peaucier"
+    }
+   ],
+   "E": [
+    {
+     "t": "ventre antérieur frontal"
+    },
+    {
+     "t": "ventre postérieur occipital"
+    }
+   ]
+  },
+  "retenir": "Occipito-frontal : deux ventres, frontal et occipital ; rides horizontales du front.",
+  "nota": "L'occipito-frontal est un muscle peaucier plat du scalp. Ses ventres occipital et frontal sont unis par l'aponévrose épicrânienne (galéa). Innervé par le facial, il mobilise le cuir chevelu, élève les sourcils et traduit l'étonnement par des plis horizontaux.",
+  "doute": null
+ },
+ "U-108": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "le corrugateur agit sur le sourcil : il n'abaisse ni n'éverse la lèvre inférieure."
+   },
+   "B": {
+    "v": true,
+    "t": "il tire la tête du sourcil en dedans et en bas, créant des plis verticaux entre les sourcils."
+   },
+   "C": {
+    "v": false,
+    "t": "c'est un muscle pair, un pour chaque sourcil."
+   },
+   "D": {
+    "v": true,
+    "t": "en fronçant les sourcils, il donne au visage une expression sévère ou soucieuse."
+   },
+   "E": {
+    "v": false,
+    "t": "c'est un muscle du sourcil, rattaché à la région palpébrale, et non à la fente orale."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "Estlemuscledelamoue",
+     "fix": "Est le muscle sévère"
+    },
+    {
+     "t": "abaisse et éverse la lèvre inférieure",
+     "fix": "rapproche les sourcils"
+    }
+   ],
+   "B": [
+    {
+     "t": "Rapproche les sourcils"
+    },
+    {
+     "t": "rides verticales"
+    }
+   ],
+   "C": [
+    {
+     "t": "impair",
+     "fix": "pair"
+    }
+   ],
+   "D": [
+    {
+     "t": "l’air sévère"
+    }
+   ],
+   "E": [
+    {
+     "t": "fente orale",
+     "fix": "fente palpébrale"
+    }
+   ]
+  },
+  "retenir": "Corrugateur : pair, fronce les sourcils, rides verticales, air sévère.",
+  "nota": "Le corrugateur du sourcil est un petit muscle pair situé sous l'orbiculaire de l'œil et le ventre frontal. Il va de la partie médiale de l'arcade sourcilière à la peau du sourcil. Innervé par le VII, il exprime la sévérité ou la préoccupation.",
+  "doute": null
+ },
+ "U-109": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "l'auriculaire antérieur est l'un des trois muscles auriculaires externes."
+   },
+   "B": {
+    "v": false,
+    "t": "il n'existe pas de muscle auriculaire inférieur ; les trois sont antérieur, supérieur et postérieur."
+   },
+   "C": {
+    "v": true,
+    "t": "l'auriculaire postérieur va de la mastoïde au pavillon."
+   },
+   "D": {
+    "v": true,
+    "t": "l'auriculaire supérieur descend de l'aponévrose épicrânienne vers le pavillon."
+   },
+   "E": {
+    "v": false,
+    "t": "ces muscles sont rudimentaires chez l'humain, alors que de nombreux animaux orientent activement leurs oreilles."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "auriculaire antérieur"
+    }
+   ],
+   "B": [
+    {
+     "t": "inférieur"
+    }
+   ],
+   "C": [
+    {
+     "t": "auriculaire postérieur"
+    }
+   ],
+   "D": [
+    {
+     "t": "auriculaire supérieur"
+    }
+   ],
+   "E": [
+    {
+     "t": "Aussi développé",
+     "fix": "Bien moins développés"
+    }
+   ]
+  },
+  "retenir": "Trois muscles auriculaires : antérieur, supérieur, postérieur ; pas d'inférieur.",
+  "nota": "Les muscles de l'oreille externe sont trois petits peauciers innervés par le facial, rayonnant vers le pavillon depuis l'avant, le haut et l'arrière. Leur action est minime chez l'homme, contrairement aux mammifères qui orientent leurs pavillons vers les sons.",
+  "doute": null
+ },
+ "U-110": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "le procérus recouvre la racine et le dos du nez."
+   },
+   "B": {
+    "v": false,
+    "t": "les muscles auriculaires appartiennent à l'oreille externe, non à la pyramide nasale."
+   },
+   "C": {
+    "v": false,
+    "t": "le corrugateur est un muscle du sourcil, dans la région péri-palpébrale."
+   },
+   "D": {
+    "v": true,
+    "t": "le muscle nasal, avec ses parties transverse et alaire, agit sur les narines."
+   },
+   "E": {
+    "v": true,
+    "t": "il s'insère sur la cloison et abaisse la pointe du nez."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "Muscle Procerus"
+    }
+   ],
+   "B": [
+    {
+     "t": "Auriculaire Interne"
+    }
+   ],
+   "C": [
+    {
+     "t": "Corrugateur"
+    }
+   ],
+   "D": [
+    {
+     "t": "Muscle Nasal"
+    }
+   ],
+   "E": [
+    {
+     "t": "abaisseur du septum nasal"
+    }
+   ]
+  },
+  "retenir": "Muscles du nez : procérus, nasal, abaisseur du septum.",
+  "nota": "La pyramide nasale porte trois muscles peauciers innervés par le facial : le procérus à la racine, le nasal sur les côtés et l'aile, et l'abaisseur du septum sous les narines. Ils plissent la peau du nez et modifient le calibre des orifices narinaires.",
+  "doute": null
+ },
+ "U-111": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "selon le cours, on le retient comme un muscle unique et impair, et non comme divisé en 2 sous-muscles."
+   },
+   "B": {
+    "v": true,
+    "t": "c'est un muscle impair et médian, qui entoure la fente orale."
+   },
+   "C": {
+    "v": true,
+    "t": "selon le cours, il reçoit à la fois les branches temporo-faciale et cervico-faciale du VII, ce qui le singularise."
+   },
+   "D": {
+    "v": true,
+    "t": "c'est le muscle constricteur, central, de la fente orale."
+   },
+   "E": {
+    "v": false,
+    "t": "c'est bien un muscle peaucier, innervé par le facial et adhérent à la peau des lèvres."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "2 Sous-muscles"
+    }
+   ],
+   "B": [
+    {
+     "t": "Impaire"
+    }
+   ],
+   "C": [
+    {
+     "t": "les deux branches du 7"
+    }
+   ],
+   "D": [
+    {
+     "t": "La Fente Orale"
+    }
+   ],
+   "E": [
+    {
+     "t": "N'est pas",
+     "fix": "Est"
+    }
+   ]
+  },
+  "retenir": "Orbiculaire de la bouche : impair, peaucier, fente orale, reçoit les deux branches du VII.",
+  "nota": "L'orbiculaire de la bouche occupe l'épaisseur des lèvres, autour de la fente orale. Les autres muscles de cette région convergent vers lui. Situé à la jonction des territoires des deux branches terminales du facial, il ferme et avance les lèvres.",
+  "doute": "L'orbiculaire reçoit les deux branches du VII, mais « le seul » est contestable (le buccinateur aussi). Par ailleurs, l'anatomie classique lui décrit bien deux parties (marginale et labiale), ce qui rend A discutable."
+ },
+ "U-112": {
+  "expl": {
+   "A": {
+    "v": true,
+    "t": "selon le cours, le groupe supra-oral compte 4 muscles."
+   },
+   "B": {
+    "v": false,
+    "t": "le groupe supra-oral agit sur la lèvre supérieure ; un muscle de la lèvre inférieure n'en fait pas partie."
+   },
+   "C": {
+    "v": false,
+    "t": "ce sont des muscles pairs, présents de chaque côté, même s'ils sont bien innervés par le facial."
+   },
+   "D": {
+    "v": true,
+    "t": "selon le cours, ils se disposent autour du muscle central, l'orbiculaire de la bouche, vers lequel ils convergent."
+   },
+   "E": {
+    "v": true,
+    "t": "comme tous les muscles de la mimique, ils s'insèrent dans la peau et dépendent du VII."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "Au Nombrede 4"
+    }
+   ],
+   "B": [
+    {
+     "t": "lèvreinf",
+     "fix": "lèvre supérieure"
+    }
+   ],
+   "C": [
+    {
+     "t": "impairs",
+     "fix": "pairs"
+    }
+   ],
+   "D": [
+    {
+     "t": "autourdumusclecentral"
+    }
+   ],
+   "E": [
+    {
+     "t": "muscles peauciers"
+    }
+   ]
+  },
+  "retenir": "Supra-oraux : peauciers pairs, convergeant vers l'orbiculaire ; 4 selon le cours.",
+  "nota": "Les muscles supra-oraux descendent de l'étage moyen de la face vers la lèvre supérieure et la commissure, autour de l'orbiculaire de la bouche. Releveurs et zygomatiques élèvent la lèvre et la commissure. Ils sont pairs, peauciers et innervés par le facial.",
+  "doute": "A dépend du décompte du cours (souvent 5 muscles supra-oraux, parfois 4). D « forment des orbites » est obscur : les muscles rayonnent autour de l'orbiculaire."
+ },
+ "U-113": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "le risorius est un muscle latéral oral, non supra-oral ; selon le cours, il n'est pas retenu ici comme muscle du sourire."
+   },
+   "B": {
+    "v": true,
+    "t": "le releveur de l'angle de la bouche (muscle canin) découvre la canine, mimique de menace."
+   },
+   "C": {
+    "v": false,
+    "t": "selon le cours, le muscle impair est l'orbiculaire de la bouche, qui n'est pas classé parmi les supra-oraux."
+   },
+   "D": {
+    "v": true,
+    "t": "les supra-oraux existent de chaque côté de la face."
+   },
+   "E": {
+    "v": false,
+    "t": "cette proposition est fausse, puisque B et D sont justes."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "Musclerisorius",
+     "fix": "Le grand zygomatique"
+    }
+   ],
+   "B": [
+    {
+     "t": "releveurdel’angledelabouche"
+    },
+    {
+     "t": "muscledemenace"
+    }
+   ],
+   "C": [
+    {
+     "t": "Comportent",
+     "fix": "Ne comportent pas"
+    }
+   ],
+   "D": [
+    {
+     "t": "muscles pairs"
+    }
+   ]
+  },
+  "retenir": "Supra-oraux : pairs ; le releveur de l'angle de la bouche est le muscle de la menace.",
+  "nota": "Le groupe supra-oral comprend des élévateurs pairs de la lèvre supérieure et de la commissure. Le risorius, horizontal, appartient au groupe latéral avec le buccinateur, et l'orbiculaire, impair, occupe le centre de la région orale.",
+  "doute": "Le risorius est souvent appelé muscle du sourire ; A est probablement refusée parce qu'il appartient aux muscles latéraux et non aux supra-oraux."
+ },
+ "U-114": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "le mentonnier est un muscle infra-oral ; les latéraux sont le buccinateur et le risorius."
+   },
+   "B": {
+    "v": true,
+    "t": "le buccinateur et le risorius sont les deux muscles latéraux, qui agissent sur la commissure."
+   },
+   "C": {
+    "v": true,
+    "t": "comme muscles peauciers, ils se terminent à la peau et à la muqueuse de la région commissurale."
+   },
+   "D": {
+    "v": true,
+    "t": "il existe un buccinateur et un risorius de chaque côté."
+   },
+   "E": {
+    "v": false,
+    "t": "ce sont des muscles peauciers innervés par le VII, et non des muscles profonds de la face."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "Mentonnier",
+     "fix": "Risorius"
+    }
+   ],
+   "B": [
+    {
+     "t": "Buccinateur Risorius"
+    }
+   ],
+   "C": [
+    {
+     "t": "Insertion Cutanée"
+    }
+   ],
+   "D": [
+    {
+     "t": "muscles pair"
+    }
+   ],
+   "E": [
+    {
+     "t": "profond",
+     "fix": "peauciers"
+    }
+   ]
+  },
+  "retenir": "Latéraux oraux : buccinateur et risorius, peauciers pairs à insertion cutanée.",
+  "nota": "Les muscles latéraux de la région orale tirent la commissure en dehors. Le buccinateur forme l'armature de la joue et plaque celle-ci contre les arcades dentaires ; le risorius, plus superficiel et grêle, étire la commissure. Tous deux dépendent du facial.",
+  "doute": null
+ },
+ "U-115": {
+  "expl": {
+   "A": {
+    "v": false,
+    "t": "les muscles infra-oraux sont au nombre de 3, et non 4."
+   },
+   "B": {
+    "v": false,
+    "t": "situés sous la bouche, ils appartiennent aux muscles de la fente orale."
+   },
+   "C": {
+    "v": true,
+    "t": "selon le cours, le mentonnier est un muscle protecteur ; il relève la peau du menton et la lèvre inférieure."
+   },
+   "D": {
+    "v": true,
+    "t": "ce sont l'abaisseur de l'angle de la bouche, l'abaisseur de la lèvre inférieure et le mentonnier."
+   },
+   "E": {
+    "v": false,
+    "t": "les zygomatiques sont des muscles supra-oraux."
+   }
+  },
+  "hl": {
+   "A": [
+    {
+     "t": "4",
+     "fix": "3"
+    }
+   ],
+   "B": [
+    {
+     "t": "palpébrale",
+     "fix": "orale"
+    }
+   ],
+   "C": [
+    {
+     "t": "muscle protecteur"
+    }
+   ],
+   "D": [
+    {
+     "t": "au nombre de 3"
+    }
+   ],
+   "E": [
+    {
+     "t": "Comportent",
+     "fix": "Ne comportent pas"
+    }
+   ]
+  },
+  "retenir": "Trois infra-oraux : abaisseur de l'angle, abaisseur de la lèvre inférieure, mentonnier.",
+  "nota": "Les muscles infra-oraux montent de la mandibule vers la lèvre inférieure et la commissure. L'abaisseur de l'angle de la bouche donne l'expression de tristesse, l'abaisseur de la lèvre inférieure l'éverse, et le mentonnier fronce le menton. Tous sont innervés par le facial.",
+  "doute": "D est vraie (3 muscles). C, « mentonnier muscle protecteur », n'est pas de l'anatomie classique (il relève le menton, expression du doute) ; cela dépend du cours."
+ }
+}
