@@ -26,14 +26,24 @@ def explanations():
     return merged, files
 
 
-def warning(v):
+def key_in_use(q, v):
+    """The key the app shows and grades by: a key judged wrong is replaced, a damaged question has none."""
+    kind = v and v['verdict']
+    if kind == 'question_abimee':
+        return []
+    if kind == 'cle_fausse' and v.get('cle_proposee'):
+        return sorted(v['cle_proposee'])
+    return q['correctes']
+
+
+def warning(q, v):
     kind = v and v['verdict']
     if kind == 'cle_fausse':
-        return f"Clé du PDF probablement fausse. Clé proposée\u00a0: {''.join(v['cle_proposee'])}. {v['raison']}"
+        return f"Clé du PDF\u00a0: {''.join(q['correctes'])}. Corrigée ici en {''.join(key_in_use(q, v))}. {v['raison']}"
     if kind == 'cle_douteuse':
         return f"Clé douteuse. {v['raison']}"
     if kind == 'question_abimee':
-        return f"Question abîmée dans le PDF. {v['raison']}"
+        return f"Clé du PDF\u00a0: {''.join(q['correctes'])}. {v['raison']}"
     return None
 
 
@@ -41,19 +51,26 @@ ALL_TRUE = re.compile(r'\btou(s|te|tes|t)\b.*\b(réponse|proposition)s?\b.*\b(ju
 
 
 def question(q, verdicts, expl):
-    d = {k: q[k] for k in ('id', 'n', 'enonce', 'options', 'correctes', 'page')}
+    d = {k: q[k] for k in ('id', 'n', 'enonce', 'options', 'page')}
+    v = verdicts.get(q['id'])
+    key = d['correctes'] = key_in_use(q, v)
+    d['pdf'] = q['correctes']  # the key as printed
+    if v and v['verdict'] == 'question_abimee':
+        d['abimee'] = True
     d['cours'] = str(q['chapitre'])
-    if tout := next((L for L in q['correctes'] if ALL_TRUE.search(q['options'][L])), None):
+    if tout := next((L for L in key if ALL_TRUE.search(q['options'][L])), None):
         d['tout'] = tout  # "all answers are right" is keyed: the propositions before it are shown as true
-    if w := warning(verdicts.get(q['id'])):
+    if w := warning(q, v):
         d['warn'] = w
     if e := expl.get(q['id']):
-        d.update({k: e[k] for k in ('retenir', 'nota', 'doute') if e.get(k)})
-        if q['correctes']:  # without a PDF answer, no proposition can be called true or false
+        # an explanation written for another key would teach the wrong answer: keep only its doubt
+        fits = not key or all(x['v'] == (L in key) for L, x in e['expl'].items())
+        d.update({k: e[k] for k in (('retenir', 'nota', 'doute') if fits else ('doute',)) if e.get(k)})
+        if key and fits:  # without a key, no proposition can be called true or false
             d['expl'] = {L: x['t'] for L, x in e['expl'].items()}
             d['hl'] = e.get('hl') or {}
             if tout := d.get('tout'):  # before it, the reasons and corrections argue that a true proposition is false
-                d['expl'] = {L: t for L, t in d['expl'].items() if L >= tout or L in q['correctes']}
+                d['expl'] = {L: t for L, t in d['expl'].items() if L >= tout or L in key}
                 d['hl'] = {L: [m for m in marks if L >= tout or 'fix' not in m] for L, marks in d['hl'].items()}
                 if 'fauss' in d.get('doute', ''):
                     del d['doute']

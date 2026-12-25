@@ -1171,6 +1171,10 @@
    ],
    "E": [
     {
+     "t": "uniquement",
+     "fix": "notamment"
+    },
+    {
      "t": "inférieur",
      "fix": "supérieur"
     }
@@ -1216,6 +1220,10 @@
     }
    ],
    "C": [
+    {
+     "t": "uniquement",
+     "fix": "notamment"
+    },
     {
      "t": "4 muscles",
      "fix": "3 muscles"

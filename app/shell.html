@@ -142,6 +142,8 @@ try { if (navigator.storage && navigator.storage.persist) navigator.storage.pers
 if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) navigator.serviceWorker.register('sw.js').catch(() => {});
 let why = false; try { why = localStorage.getItem(WHY) === '1'; } catch(e) {}
 const Q = Object.fromEntries(D.questions.map(q => [q.id, q]));
+/* a key may have changed since an answer was stored */
+for (const [id, a] of Object.entries(S.ans)) if (Q[id]) a.ok = grade(Q[id], a.sel);
 const ofCours = c => D.questions.filter(q => q.cours === c);
 const coursT = c => D.chapitres.find(x => x.num === c);
 const esc = s => String(s).replace(/[&<>"]/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
@@ -192,7 +194,7 @@ function home(){
 }
 
 function foot(){
-  document.getElementById('foot').innerHTML = `<p>Source : « QCM : Anatomie IV », fait par les étudiants de 2AMG-UIR, promo 22/27. Les réponses sont celles du document, non officielles. Les avis ⚠&#xFE0E; et les explications sont rédigés par IA à partir de ces réponses.</p><p>Ta progression reste dans ce navigateur.</p><button class="link" id="sauv">Sauvegarde</button><button class="link" id="wipe">Tout réinitialiser</button>`;
+  document.getElementById('foot').innerHTML = `<p>Source : « QCM : Anatomie IV », fait par les étudiants de 2AMG-UIR, promo 22/27. Les réponses sont celles du document, sauf ${D.questions.filter(q=>q.correctes.length&&q.correctes.join()!==q.pdf.join()).length} clés corrigées et signalées par ⚠&#xFE0E;. Les avis ⚠&#xFE0E; et les explications sont rédigés par IA à partir de ces réponses.</p><p>Ta progression reste dans ce navigateur.</p><button class="link" id="sauv">Sauvegarde</button><button class="link" id="wipe">Tout réinitialiser</button>`;
   document.getElementById('sauv').onclick = panel;
   document.getElementById('wipe').onclick = () => { if (confirm('Effacer toute ta progression ?')) { S={ans:{}}; save(); home(); } };
 }
@@ -300,7 +302,7 @@ function question(){
   <p class="small" style="margin:0">PDF p. ${q.page}</p>`;
   const nokey = !q.correctes.length;
   h += !a ? `<div class="slot"><p class="small">Coche les réponses justes.</p></div>`
-     : nokey ? `<div class="slot" role="status"><p class="verdict">Pas de réponse dans le PDF.</p></div>`
+     : nokey ? `<div class="slot" role="status"><p class="verdict">${q.abimee?'Question abîmée dans le PDF.':'Pas de réponse dans le PDF.'}</p></div>`
      : `<div class="slot" role="status"><p class="verdict ${a.ok?'ok':'ko'}">${a.ok?'Juste':'Faux'}</p>${a.ok?'':`<p class="small coche">Tu avais coché ${a.sel.join(', ')}. Réponse : ${q.correctes.join(', ')}.</p>`}</div>`;
   h += `<p class="stem"><b>${esc(q.enonce)}</b></p><div>`;
   for (const L of Object.keys(q.options)){
