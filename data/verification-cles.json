@@ -1,0 +1,1027 @@
+{
+ "methode": "Première lecture à l’aveugle (sans la clé) des 295 questions, puis seconde lecture indépendante des 92 désaccords. Avis rédigés par IA à partir des connaissances d’anatomie classiques et des autres questions du fichier, sans le polycopié du cours. La clé du PDF n’est jamais modifiée.",
+ "verdicts": {
+  "U-2": {
+   "verdict": "cle_fausse",
+   "confiance": 2,
+   "raison": "L'oreille externe est la partie la plus latérale (D vrai), pas la plus postérieure : mastoïde et canaux semi-circulaires vont aussi en arrière. Aucune autre question n'appuie B.",
+   "lettres": [
+    "B"
+   ],
+   "cle_proposee": [
+    "A",
+    "D"
+   ]
+  },
+  "U-4": {
+   "verdict": "cle_correcte",
+   "confiance": 3,
+   "raison": "La face latérale a quatre saillies (hélix, anthélix, tragus, antitragus), confirmé par U-6 A. « Deux saillies » est donc faux.",
+   "lettres": []
+  },
+  "U-8": {
+   "verdict": "cle_douteuse",
+   "confiance": 2,
+   "raison": "Poils et glandes sébacées et cérumineuses sont bien les annexes citées par le cours ; « uniquement » pris à la lettre est excessif. Tout dépend de ce mot.",
+   "lettres": [
+    "E"
+   ],
+   "cle_proposee": [
+    "B",
+    "C"
+   ]
+  },
+  "U-10": {
+   "verdict": "question_abimee",
+   "confiance": 3,
+   "raison": "Clé inversée : elle coche exactement les fausses. Vrai : A (glandes), C (de la conque au tympan). Faux : B (environ 25 mm), D (os aussi), E (os = 2/3 médiaux, cf. U-9).",
+   "lettres": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "cle_proposee": [
+    "A",
+    "C"
+   ]
+  },
+  "U-17": {
+   "verdict": "cle_douteuse",
+   "confiance": 2,
+   "raison": "Anatomiquement la trompe s'ouvre dans la caisse sans en être un contenu. Mais U-18, intitulée « contenu de la caisse », inclut la trompe : convention de cours possible.",
+   "lettres": [
+    "D"
+   ],
+   "cle_proposee": [
+    "B"
+   ]
+  },
+  "U-21": {
+   "verdict": "cle_fausse",
+   "confiance": 2,
+   "raison": "Le pavillon et le conduit cartilagineux sont hors du rocher ; seuls conduit osseux, oreilles moyenne et interne sont dans le temporal. U-1 A juge faux « entièrement dans le rocher ».",
+   "lettres": [
+    "E"
+   ],
+   "cle_proposee": [
+    "B"
+   ]
+  },
+  "U-23": {
+   "verdict": "cle_douteuse",
+   "confiance": 2,
+   "raison": "L'oreille externe conduit les ondes sonores au tympan, donc C est défendable. Le cours semble réserver « transmettre » à l'oreille moyenne (U-31) et « capter, recevoir » à l'externe.",
+   "lettres": [
+    "C"
+   ],
+   "cle_proposee": [
+    "A",
+    "B",
+    "C",
+    "E"
+   ]
+  },
+  "U-28": {
+   "verdict": "cle_correcte",
+   "confiance": 2,
+   "raison": "« Face latérale » désigne ici la face externe du tympan, côté conduit, recouverte de peau (U-32 confirme) ; sa face côté caisse est muqueuse. Formulation ambiguë.",
+   "lettres": []
+  },
+  "U-33": {
+   "verdict": "cle_fausse",
+   "confiance": 3,
+   "raison": "E signifie que la couche fibreuse est présente dans la pars tensa : vrai (trois couches : cutanée, fibreuse, muqueuse). U-20 C et U-29 C le confirment. Piège de la double négation.",
+   "lettres": [
+    "E"
+   ],
+   "cle_proposee": [
+    "A",
+    "D",
+    "E"
+   ]
+  },
+  "U-39": {
+   "verdict": "cle_douteuse",
+   "confiance": 2,
+   "raison": "Sclère et cornée forment ensemble la tunique externe. La cornée est seulement la plus antérieure. « La plus externe » ne permet pas d'exclure formellement D.",
+   "lettres": [
+    "D"
+   ],
+   "cle_proposee": [
+    "D",
+    "E"
+   ]
+  },
+  "U-40": {
+   "verdict": "cle_correcte",
+   "confiance": 2,
+   "raison": "La conjonctive bulbaire tapisse la face antérieure du globe jusqu'au limbe, sans couvrir la cornée. La protection contre les infections est réelle mais C est la réponse attendue au « rôle principal ».",
+   "lettres": []
+  },
+  "U-43": {
+   "verdict": "cle_correcte",
+   "confiance": 2,
+   "raison": "Le vitré est un milieu transparent, mais réfracte peu ; son rôle principal est de maintenir la forme du globe et la rétine appliquée.",
+   "lettres": []
+  },
+  "U-45": {
+   "verdict": "cle_fausse",
+   "confiance": 3,
+   "raison": "L'oblique supérieur abaisse, abducte et fait l'intorsion. L'élévation avec adduction est l'action du droit supérieur.",
+   "lettres": [
+    "A",
+    "C"
+   ],
+   "cle_proposee": [
+    "C"
+   ]
+  },
+  "U-55": {
+   "verdict": "cle_fausse",
+   "confiance": 3,
+   "raison": "La face nasale du maxillaire est un constituant majeur de la paroi latérale, avec ethmoïde, lacrymal, palatin (aussi cornet inférieur et ptérygoïde). Le zygomatique n'y participe pas.",
+   "lettres": [
+    "A"
+   ],
+   "cle_proposee": [
+    "A",
+    "B",
+    "C",
+    "E"
+   ]
+  },
+  "U-58": {
+   "verdict": "cle_douteuse",
+   "confiance": 2,
+   "raison": "Les méats servent surtout au drainage des sinus, réponse absente. Augmenter la surface (A) relève plutôt des cornets. Question mal posée ; A et E se discutent.",
+   "lettres": [
+    "A"
+   ]
+  },
+  "U-61": {
+   "verdict": "cle_fausse",
+   "confiance": 3,
+   "raison": "Chaque fosse nasale a un orifice antérieur (narine) et un postérieur (choane) : quatre au total, deux par fosse. Trois ne correspond à aucun compte.",
+   "lettres": [
+    "C",
+    "D"
+   ],
+   "cle_proposee": [
+    "D"
+   ]
+  },
+  "U-62": {
+   "verdict": "cle_douteuse",
+   "confiance": 2,
+   "raison": "A et C disent presque la même chose : le tissu érectile réchauffe et régule la température de l'air par son débit sanguin. Seul le choix d'une réponse unique favorise C.",
+   "lettres": [
+    "A"
+   ],
+   "cle_proposee": [
+    "A",
+    "C"
+   ]
+  },
+  "U-65": {
+   "verdict": "cle_correcte",
+   "confiance": 3,
+   "raison": "En français, « sensorielle » désigne les sens spéciaux, ici l'olfaction (nerf I). La sensibilité générale, dite « sensitive », relève de V1 et V2.",
+   "lettres": []
+  },
+  "U-66": {
+   "verdict": "cle_douteuse",
+   "confiance": 2,
+   "raison": "La vasomotricité est autonome (sympathique et parasympathique), mais les fibres empruntent des branches de V2 via le ganglion ptérygopalatin. « Branche nerveuse » peut viser V2.",
+   "lettres": [
+    "C",
+    "E"
+   ],
+   "cle_proposee": [
+    "E"
+   ]
+  },
+  "U-68": {
+   "verdict": "cle_fausse",
+   "confiance": 3,
+   "raison": "Le cornet moyen sépare le méat supérieur (au-dessus) du méat moyen (au-dessous). Le méat inférieur est sous le cornet inférieur.",
+   "lettres": [
+    "C"
+   ],
+   "cle_proposee": [
+    "A",
+    "B"
+   ]
+  },
+  "U-71": {
+   "verdict": "cle_douteuse",
+   "confiance": 2,
+   "raison": "La description classique française admet des cellules antérieures, moyennes et postérieures (C vrai) ; la moderne n'en retient que deux groupes (E). Dépend du polycopié.",
+   "lettres": [
+    "C",
+    "E"
+   ],
+   "cle_proposee": [
+    "C"
+   ]
+  },
+  "U-74": {
+   "verdict": "cle_fausse",
+   "confiance": 2,
+   "raison": "L'épithélium respiratoire est pseudostratifié cilié à cellules caliciformes : D et E sont vrais comme C. Le chapitre admet plusieurs réponses justes.",
+   "lettres": [
+    "D",
+    "E"
+   ],
+   "cle_proposee": [
+    "C",
+    "D",
+    "E"
+   ]
+  },
+  "U-76": {
+   "verdict": "cle_correcte",
+   "confiance": 3,
+   "raison": "A, B, C sont vraies et D les regroupe. Même convention qu'U-119 : seule l'option « toutes » est cochée.",
+   "lettres": []
+  },
+  "U-77": {
+   "verdict": "cle_correcte",
+   "confiance": 2,
+   "raison": "Les commissures sont la seule limite réelle proposée (latérale en fait ; « antérieurement » est mal formulé). Incisives, canines et frein ne limitent pas la fente.",
+   "lettres": []
+  },
+  "U-83": {
+   "verdict": "cle_fausse",
+   "confiance": 3,
+   "raison": "B est vrai, mais C aussi : le nerf lingual, sensitif des 2/3 antérieurs, est une branche du V3 (lui-même branche du V).",
+   "lettres": [
+    "C"
+   ],
+   "cle_proposee": [
+    "B",
+    "C"
+   ]
+  },
+  "U-85": {
+   "verdict": "cle_fausse",
+   "confiance": 2,
+   "raison": "C vraie : tiers postérieur mamelonné (amygdale linguale), confirmé par U-94 D. B est inexacte : les papilles portent les corpuscules du goût, elles ne les sont pas.",
+   "lettres": [
+    "B",
+    "C"
+   ],
+   "cle_proposee": [
+    "C"
+   ]
+  },
+  "U-87": {
+   "verdict": "cle_douteuse",
+   "confiance": 2,
+   "raison": "Le foramen caecum siège au sommet du V ; « forme » est approximatif. Le fichier se contredit : C cochée ici, même phrase non cochée en U-89 D.",
+   "lettres": [
+    "C"
+   ],
+   "cle_proposee": [
+    "A",
+    "C",
+    "D"
+   ]
+  },
+  "U-90": {
+   "verdict": "cle_douteuse",
+   "confiance": 2,
+   "raison": "La caroncule sublinguale est le tubercule de chaque côté du pied du frein (abouchement du conduit sub-mandibulaire), pas le pied lui-même. Dépend de la formulation du cours.",
+   "lettres": [
+    "E"
+   ]
+  },
+  "U-91": {
+   "verdict": "cle_correcte",
+   "confiance": 2,
+   "raison": "E vise la paroi antérieure : les lèvres ont une partie cutanée (blanche) et une partie rouge. U-92 B n'est fausse que parce qu'elle appelle la blanche « vermillon ».",
+   "lettres": []
+  },
+  "U-99": {
+   "verdict": "cle_correcte",
+   "confiance": 2,
+   "raison": "Le procérus plisse transversalement la peau de la racine du nez ; c'est la meilleure option. L'attribution au « dégoût » varie selon les auteurs (releveur naso-labial aussi).",
+   "lettres": []
+  },
+  "U-101": {
+   "verdict": "cle_douteuse",
+   "confiance": 2,
+   "raison": "B, D, E sont vraies. Les rides peuvent aussi se traiter chirurgicalement (lifting), donc C est défendable ; le cours semble ne retenir que la toxine botulique.",
+   "lettres": [
+    "C"
+   ]
+  },
+  "U-111": {
+   "verdict": "cle_douteuse",
+   "confiance": 2,
+   "raison": "L'orbiculaire reçoit les deux branches du VII (temporo-faciale et cervico-faciale), mais « le seul » est contestable : le buccinateur aussi. Dépend de la phrase du cours.",
+   "lettres": [
+    "C"
+   ]
+  },
+  "U-112": {
+   "verdict": "cle_douteuse",
+   "confiance": 2,
+   "raison": "A dépend du décompte du cours (souvent 5 releveurs, parfois 4). D « forment des orbites » est obscur : les muscles rayonnent autour de l'orbiculaire. E est vraie.",
+   "lettres": [
+    "A",
+    "D"
+   ]
+  },
+  "U-113": {
+   "verdict": "cle_correcte",
+   "confiance": 2,
+   "raison": "B : le releveur de l'angle (canin) est classiquement le muscle de la menace. D vraie. Risorius est latéral (U-114) ; aucun supra-oral impair.",
+   "lettres": []
+  },
+  "U-115": {
+   "verdict": "cle_douteuse",
+   "confiance": 1,
+   "raison": "D vraie (3 muscles). C, « mentonnier muscle protecteur », n'est pas de l'anatomie classique (il relève le menton, expression du doute) ; dépend du cours.",
+   "lettres": [
+    "C"
+   ]
+  },
+  "U-116": {
+   "verdict": "cle_fausse",
+   "confiance": 3,
+   "raison": "Parotides, sub-mandibulaires et sublinguales sont paires et symétriques : C vraie. « Impairs » est faux.",
+   "lettres": [
+    "B",
+    "C"
+   ],
+   "cle_proposee": [
+    "C"
+   ]
+  },
+  "U-117": {
+   "verdict": "cle_fausse",
+   "confiance": 3,
+   "raison": "« Sous-maxillaire » est l'ancien nom exact de la glande sub-mandibulaire : E est vraie comme B, C, D (doublon avec C).",
+   "lettres": [
+    "E"
+   ],
+   "cle_proposee": [
+    "B",
+    "C",
+    "D",
+    "E"
+   ]
+  },
+  "U-118": {
+   "verdict": "cle_douteuse",
+   "confiance": 2,
+   "raison": "Physiologiquement la sécrétion accompagne aussi digestion et déglutition (A, C). La clé suit probablement la phrase du cours : principales = mastication, accessoires = humidification permanente.",
+   "lettres": [
+    "A",
+    "C"
+   ]
+  },
+  "U-119": {
+   "verdict": "cle_correcte",
+   "confiance": 3,
+   "raison": "A à D sont vraies et E les regroupe ; le fichier ne coche alors que E (même convention qu'U-76).",
+   "lettres": []
+  },
+  "U-120": {
+   "verdict": "cle_correcte",
+   "confiance": 2,
+   "raison": "La parotide est décrite comme prismatique ou pyramidale, triangulaire à la coupe ; formulation courante de cours. A et D vraies.",
+   "lettres": []
+  },
+  "U-123": {
+   "verdict": "cle_fausse",
+   "confiance": 3,
+   "raison": "D vraie : la sublinguale est contre la face médiale du corps mandibulaire, au-dessus du mylo-hyoïdien. C reste discutable (un conduit majeur et plusieurs mineurs).",
+   "lettres": [
+    "D",
+    "C"
+   ],
+   "cle_proposee": [
+    "A",
+    "D"
+   ]
+  },
+  "U-126": {
+   "verdict": "cle_douteuse",
+   "confiance": 2,
+   "raison": "Le rideau stylien strict comprend les muscles styliens (stylo-pharyngien E), souvent complétés par le digastrique. Le SCM appartient à la paroi postérieure ; la clé vise peut-être toute cette paroi.",
+   "lettres": [
+    "B"
+   ],
+   "cle_proposee": [
+    "C",
+    "E"
+   ]
+  },
+  "U-128": {
+   "verdict": "cle_fausse",
+   "confiance": 3,
+   "raison": "A vraie : le VII se divise dans la parotide en temporo-faciale et cervico-faciale (D, cochée, le redit). B est correcte : passage rétro-stylien avant de traverser le rideau.",
+   "lettres": [
+    "A"
+   ],
+   "cle_proposee": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ]
+  },
+  "U-130": {
+   "verdict": "cle_fausse",
+   "confiance": 2,
+   "raison": "La biopsie des glandes salivaires accessoires du syndrome sec se fait à la lèvre (inférieure), pas à la joue. Les glandes jugales existent mais ne sont pas le site.",
+   "lettres": [
+    "A"
+   ],
+   "cle_proposee": [
+    "C"
+   ]
+  },
+  "U-132": {
+   "verdict": "cle_correcte",
+   "confiance": 2,
+   "raison": "B vraie. C : prolongement antérieur avec le conduit sub-mandibulaire ; « mandibulaire » est une coquille, cohérente avec U-122 E non cochée pour la sublinguale.",
+   "lettres": []
+  },
+  "U-134": {
+   "verdict": "cle_correcte",
+   "confiance": 2,
+   "raison": "Les glandes accessoires sont surtout labiales, jugales et palatines : joues et lèvres sont justes.",
+   "lettres": []
+  },
+  "U-137": {
+   "verdict": "cle_correcte",
+   "confiance": 2,
+   "raison": "Le platysma est mince et plat mais possède bien un corps charnu : C est fausse. A, D, E vraies.",
+   "lettres": []
+  },
+  "U-146": {
+   "verdict": "cle_douteuse",
+   "confiance": 2,
+   "raison": "Les scalènes sont latéraux profonds ; « antéro-latéraux profonds » (A) est anatomiquement acceptable. Dépend du classement du cours (latéraux contre antérieurs). B et C vraies.",
+   "lettres": [
+    "A"
+   ],
+   "cle_proposee": [
+    "A",
+    "B",
+    "C"
+   ]
+  },
+  "U-149": {
+   "verdict": "cle_douteuse",
+   "confiance": 2,
+   "raison": "Le sterno-thyroïdien naît du manubrium et du 1er cartilage costal : « exclusivement » (B) est faux au sens strict, juste face à la clavicule. D vraie.",
+   "lettres": [
+    "B"
+   ]
+  },
+  "U-150": {
+   "verdict": "cle_correcte",
+   "confiance": 2,
+   "raison": "Convention du cours : origine mastoïdienne (ventre antérieur terminal sur la mandibule), tendon intermédiaire amarré à l'hyoïde par une boucle, dit « réfléchi ». Formulation de D approximative.",
+   "lettres": []
+  },
+  "U-152": {
+   "verdict": "cle_correcte",
+   "confiance": 3,
+   "raison": "Enseigné comme innervé par le XII (fibres C1 empruntant le XII) ; fusiforme. D vraie.",
+   "lettres": []
+  },
+  "U-157": {
+   "verdict": "cle_fausse",
+   "confiance": 3,
+   "raison": "B vrai : la carotide externe se termine en temporale superficielle et maxillaire. A vrai aussi (occipitale collatérale).",
+   "lettres": [
+    "B"
+   ],
+   "cle_proposee": [
+    "A",
+    "B"
+   ]
+  },
+  "U-165": {
+   "verdict": "cle_fausse",
+   "confiance": 3,
+   "raison": "La carotide commune droite naît du tronc brachio-céphalique (B), pas de l'arc aortique (C). Le fichier le dit en U-164 et U-159.",
+   "lettres": [
+    "B",
+    "C"
+   ],
+   "cle_proposee": [
+    "B"
+   ]
+  },
+  "U-166": {
+   "verdict": "cle_fausse",
+   "confiance": 3,
+   "raison": "E vrai : la carotide interne participe au polygone de Willis (cf. U-156). B « toutes paires » suit la convention du cours (U-160), malgré le tronc brachio-céphalique impair.",
+   "lettres": [
+    "E"
+   ],
+   "cle_proposee": [
+    "A",
+    "B",
+    "C",
+    "E"
+   ]
+  },
+  "U-168": {
+   "verdict": "cle_douteuse",
+   "confiance": 1,
+   "raison": "A « organe noble » : terme vague, invérifiable. D : le glomus est un chémorécepteur ; la pression dépend surtout du sinus carotidien, mais un effet réflexe existe. Selon le cours.",
+   "lettres": [
+    "A",
+    "D"
+   ]
+  },
+  "U-172": {
+   "verdict": "cle_douteuse",
+   "confiance": 1,
+   "raison": "D « inter-parotidienne » : probable doublon mal tapé de C (intra-parotidienne). E : le drainage de la veine occipitale superficielle dans la jugulaire externe est variable selon les auteurs.",
+   "lettres": [
+    "D",
+    "E"
+   ]
+  },
+  "U-173": {
+   "verdict": "cle_douteuse",
+   "confiance": 1,
+   "raison": "B : anatomie classique, la jugulaire antérieure naît de veines sus-hyoïdiennes (sous-mentales). Mais le cours affirme deux fois « de la veine faciale » (U-174).",
+   "lettres": [
+    "B"
+   ]
+  },
+  "U-174": {
+   "verdict": "cle_douteuse",
+   "confiance": 1,
+   "raison": "B : classiquement origine sus-hyoïdienne (veines sous-mentales), avec anastomoses faciales. Le cours dit « de la veine faciale » (aussi U-173). E vrai.",
+   "lettres": [
+    "B"
+   ]
+  },
+  "U-179": {
+   "verdict": "cle_correcte",
+   "confiance": 3,
+   "raison": "D « toutes les réponses sont justes » signifie que A, B et C sont vraies. Simple différence de notation avec le premier lecteur.",
+   "lettres": []
+  },
+  "U-188": {
+   "verdict": "cle_correcte",
+   "confiance": 2,
+   "raison": "Le cours attribue région temporale et oreille externe au groupe mastoïdien (U-187), et l'hémiface latérale au parotidien (U-176). D seul, même si les parotidiens drainent aussi la tempe.",
+   "lettres": []
+  },
+  "U-196": {
+   "verdict": "cle_douteuse",
+   "confiance": 1,
+   "raison": "D : l'axe jugulo-carotidien est postéro-latéral aux lobes. « En arrière » peut être jugé faux (imprécis) ou vrai selon la formulation du cours.",
+   "lettres": [
+    "D"
+   ]
+  },
+  "U-198": {
+   "verdict": "cle_fausse",
+   "confiance": 3,
+   "raison": "E vrai : la thyroïde est dans la gaine (loge) viscérale du cou, comme l'affirment U-196 C et U-204 C. A, B, C vrais.",
+   "lettres": [
+    "E"
+   ],
+   "cle_proposee": [
+    "A",
+    "B",
+    "C",
+    "E"
+   ]
+  },
+  "U-201": {
+   "verdict": "cle_correcte",
+   "confiance": 2,
+   "raison": "A : le risque récurrentiel est classique dans la thyroïdectomie ; « souvent » exagère (lésion peu fréquente), mais le cours l'entend comme risque majeur (U-215). Retenir : risque, pas fréquence.",
+   "lettres": []
+  },
+  "U-202": {
+   "verdict": "cle_fausse",
+   "confiance": 3,
+   "raison": "A faux : thyroïde en regard de C5-T1, pas C2. E vrai : la veine thyroïdienne moyenne est inconstante. C reste faux (isthme, non « lobe médian »). B, D vrais.",
+   "lettres": [
+    "A",
+    "E"
+   ],
+   "cle_proposee": [
+    "B",
+    "D",
+    "E"
+   ]
+  },
+  "U-203": {
+   "verdict": "cle_douteuse",
+   "confiance": 2,
+   "raison": "B : chaque lobe a bien trois faces (antéro-latérale, médiale, postérieure) ; faux seulement si le cours vise la glande entière. C est tronquée (lobe pyramidal sous-entendu).",
+   "lettres": [
+    "B"
+   ]
+  },
+  "U-205": {
+   "verdict": "cle_correcte",
+   "confiance": 2,
+   "raison": "A : « séparés par l'isthme » est maladroit mais désigne deux lobes reliés par l'isthme. C : l'artère thyroïdienne inférieure et ses branches abordent la face postérieure des lobes.",
+   "lettres": []
+  },
+  "U-207": {
+   "verdict": "cle_fausse",
+   "confiance": 2,
+   "raison": "A et B s'excluent (rouge contre jaune chamois). Description classique : petites lentilles jaune chamois (brunâtres). A faux ; B vrai.",
+   "lettres": [
+    "A"
+   ],
+   "cle_proposee": [
+    "B"
+   ]
+  },
+  "U-208": {
+   "verdict": "cle_correcte",
+   "confiance": 2,
+   "raison": "A suit la convention du cours : artère thyroïdienne moyenne (Neubauer) d'origine aortique (U-211 E). En réalité inconstante, souvent issue du tronc brachio-céphalique. D vrai.",
+   "lettres": []
+  },
+  "U-211": {
+   "verdict": "cle_correcte",
+   "confiance": 2,
+   "raison": "E suit la convention du cours (aussi U-208 A). Attention : classiquement l'artère thyroïdienne moyenne, inconstante, naît de l'aorte ou du tronc brachio-céphalique.",
+   "lettres": []
+  },
+  "U-212": {
+   "verdict": "cle_fausse",
+   "confiance": 3,
+   "raison": "B faux : la thyroïdienne inférieure vient de la sous-clavière (tronc thyro-cervical), comme A. E vrai : drainage récurrentiel et jugulaire interne (U-220 E). A, C, D vrais.",
+   "lettres": [
+    "B",
+    "E"
+   ],
+   "cle_proposee": [
+    "A",
+    "C",
+    "D",
+    "E"
+   ]
+  },
+  "U-213": {
+   "verdict": "cle_douteuse",
+   "confiance": 1,
+   "raison": "E : formulation propre au cours. Les parathyroïdes sont à la face postérieure des lobes, près des branches artérielles ; « épanouissement des branches » invérifiable. B, C vrais.",
+   "lettres": [
+    "E"
+   ],
+   "cle_proposee": [
+    "B",
+    "C",
+    "E"
+   ]
+  },
+  "U-218": {
+   "verdict": "cle_douteuse",
+   "confiance": 2,
+   "raison": "B : la consistance de la thyroïde est décrite « molle » ou « ferme » selon les ouvrages ; dépend du cours. D vrai. « Langue » est une coquille pour glande.",
+   "lettres": [
+    "B"
+   ]
+  },
+  "U-219": {
+   "verdict": "cle_correcte",
+   "confiance": 2,
+   "raison": "Le cours place les récurrents hors de la loge, en rapport postérieur avec elle (U-204 D). B faux dans cette convention ; A et C vrais.",
+   "lettres": []
+  },
+  "U-227": {
+   "verdict": "cle_fausse",
+   "confiance": 2,
+   "raison": "D vrai : les muscles extrinsèques n'ont qu'une insertion laryngée ; le cours (U-230 C, U-240 A) réserve l'insertion totale aux intrinsèques. Phrase toutefois tronquée.",
+   "lettres": [
+    "D"
+   ],
+   "cle_proposee": [
+    "B",
+    "D",
+    "E"
+   ]
+  },
+  "U-228": {
+   "verdict": "cle_fausse",
+   "confiance": 3,
+   "raison": "E vrai : l'épiglotte bascule et ferme l'orifice supérieur à la déglutition. Le même énoncé est coché vrai en U-229 B ; U-262 B concorde.",
+   "lettres": [
+    "E"
+   ],
+   "cle_proposee": [
+    "B",
+    "C",
+    "E"
+   ]
+  },
+  "U-229": {
+   "verdict": "cle_fausse",
+   "confiance": 3,
+   "raison": "E vrai : processus vocal antérieur, musculaire postéro-latéral (cohérent avec U-235 B, U-248 C cochés faux). D bien faux : l'épiglotte, comptée ici, dépasse le thyroïde.",
+   "lettres": [
+    "E"
+   ],
+   "cle_proposee": [
+    "B",
+    "E"
+   ]
+  },
+  "U-232": {
+   "verdict": "question_abimee",
+   "confiance": 2,
+   "raison": "C : « crico-thyroïdien postérieur » n'existe pas. À retenir : laryngé supérieur → crico-thyroïdien ; laryngé inférieur → crico-aryténoïdien postérieur. D vrai.",
+   "lettres": [
+    "C"
+   ]
+  },
+  "U-233": {
+   "verdict": "cle_correcte",
+   "confiance": 2,
+   "raison": "D faux : classiquement trois étages (sus-glottique, glottique, sous-glottique), la glotte étant elle-même un étage. Le cours répond pareil en U-245 A.",
+   "lettres": []
+  },
+  "U-236": {
+   "verdict": "cle_fausse",
+   "confiance": 3,
+   "raison": "B vrai : l'articulation crico-thyroïdienne permet la bascule thyroïde/cricoïde, mécanisme même de la tension (C). Le fichier l'admet en U-241 A.",
+   "lettres": [
+    "B"
+   ],
+   "cle_proposee": [
+    "B",
+    "C"
+   ]
+  },
+  "U-238": {
+   "verdict": "cle_douteuse",
+   "confiance": 2,
+   "raison": "B faux acceptable (aussi 3 cartilages impairs). D discutable : la membrane fibro-élastique comprend membrane quadrangulaire et cône élastique ; les ligaments vestibulaires et vocaux n'en sont que des épaississements. Dépend du cours.",
+   "lettres": [
+    "D"
+   ]
+  },
+  "U-243": {
+   "verdict": "cle_fausse",
+   "confiance": 3,
+   "raison": "A vrai sans doute possible : thyroïde et cricoïde impairs et médians. B : l'aryténoïdien transverse est impair, bien que le cours dise « tous pairs » (U-249 A).",
+   "lettres": [
+    "A",
+    "B"
+   ],
+   "cle_proposee": [
+    "A",
+    "D"
+   ]
+  },
+  "U-245": {
+   "verdict": "cle_correcte",
+   "confiance": 2,
+   "raison": "A faux : trois étages classiques, « pont » mis pour « plan » glottique ; même réponse en U-233 D. C vrai : la sous-glotte se continue par la trachée.",
+   "lettres": []
+  },
+  "U-246": {
+   "verdict": "cle_douteuse",
+   "confiance": 2,
+   "raison": "B : l'ary-épiglottique resserre l'orifice supérieur du larynx, pas strictement la glotte ; certains cours le classent pourtant parmi les constricteurs. D vrai.",
+   "lettres": [
+    "B"
+   ]
+  },
+  "U-249": {
+   "verdict": "cle_douteuse",
+   "confiance": 2,
+   "raison": "A : anatomiquement l'aryténoïdien transverse est impair, donc faux ; mais le cours affirme « tous pairs » (aussi U-243 B). Savoir l'exception, répondre selon le professeur.",
+   "lettres": [
+    "A"
+   ],
+   "cle_proposee": [
+    "C",
+    "D"
+   ]
+  },
+  "U-255": {
+   "verdict": "cle_fausse",
+   "confiance": 3,
+   "raison": "D vrai : le fascia pharyngo-basilaire s'attache en haut à la base du crâne. B faux : squelette fibreux du pharynx, pas du larynx (probable faute de frappe).",
+   "lettres": [
+    "B",
+    "D"
+   ],
+   "cle_proposee": [
+    "A",
+    "D"
+   ]
+  },
+  "U-260": {
+   "verdict": "cle_fausse",
+   "confiance": 3,
+   "raison": "D vrai : fixé en haut à la base du crâne. B faux : il forme le squelette fibreux du pharynx, pas du larynx (probable faute de frappe).",
+   "lettres": [
+    "B",
+    "D"
+   ],
+   "cle_proposee": [
+    "A",
+    "D"
+   ]
+  },
+  "U-263": {
+   "verdict": "cle_douteuse",
+   "confiance": 1,
+   "raison": "B dépend de la définition d'« endopharynx » par le cours : revêtement muqueux et sous-muqueux (B vrai) ou autre découpage. C et D cohérents.",
+   "lettres": [
+    "B"
+   ]
+  },
+  "U-264": {
+   "verdict": "cle_fausse",
+   "confiance": 2,
+   "raison": "B vrai : le fascia pharyngo-basilaire constitue la charpente fibreuse du pharynx, ce que le fichier admet (U-255, U-260, au mot « larynx » près). C vrai.",
+   "lettres": [
+    "B"
+   ],
+   "cle_proposee": [
+    "B",
+    "C"
+   ]
+  },
+  "U-267": {
+   "verdict": "cle_douteuse",
+   "confiance": 1,
+   "raison": "E tronqué : « charpente » désigne classiquement le fascia pharyngo-basilaire (fibreux), mais la paroi est surtout musculaire. A vrai ; B, C, D faux.",
+   "lettres": [
+    "E"
+   ]
+  },
+  "U-275": {
+   "verdict": "cle_douteuse",
+   "confiance": 2,
+   "raison": "A : en anatomie générale la mandibule est le plus volumineux. Le cours (aussi U-291) vise probablement le massif facial supérieur, où c'est le maxillaire. Répondre vrai à l'examen.",
+   "lettres": [
+    "A"
+   ]
+  },
+  "U-283": {
+   "verdict": "cle_fausse",
+   "confiance": 2,
+   "raison": "D faux : avec 14 os (B), les impairs sont mandibule et vomer ; l'ethmoïde est un os du crâne (U-287 D). E (4 faces, 3 bords, 3 processus) varie selon les auteurs, classiquement 4 processus.",
+   "lettres": [
+    "D"
+   ],
+   "cle_proposee": [
+    "B",
+    "E"
+   ]
+  },
+  "U-291": {
+   "verdict": "cle_douteuse",
+   "confiance": 2,
+   "raison": "A : la mandibule est classiquement plus volumineuse ; le maxillaire ne l'est que dans le massif facial supérieur. Convention répétée du cours (U-275). D et E vrais.",
+   "lettres": [
+    "A"
+   ]
+  }
+ },
+ "contradictions": [
+  {
+   "ids": [
+    "U-9",
+    "U-10"
+   ],
+   "raison": "U-9 : partie osseuse = 2/3 médiaux (E vrai, 1/3 faux). U-10 E coche vrai « partie osseuse = 1/3 médial »."
+  },
+  {
+   "ids": [
+    "U-8",
+    "U-10"
+   ],
+   "raison": "U-8 E coche vrai la présence de glandes sébacées et cérumineuses ; U-10 A, qui l'affirme aussi, n'est pas coché."
+  },
+  {
+   "ids": [
+    "U-1",
+    "U-21"
+   ],
+   "raison": "U-1 A : « entièrement située dans le rocher » est faux ; U-21 E : « absolument située dans le rocher » est vrai."
+  },
+  {
+   "ids": [
+    "U-35",
+    "U-45"
+   ],
+   "raison": "U-35 donne au droit supérieur élévation et abduction, U-45 donne élévation et adduction à l'oblique supérieur. Les deux sont faux : droit supérieur = élévation + adduction, oblique inférieur = élévation + abduction."
+  },
+  {
+   "ids": [
+    "U-87",
+    "U-89"
+   ],
+   "raison": "« Le sommet du V lingual forme le foramen caecum » : coché en U-87 C, non coché en U-89 D."
+  },
+  {
+   "ids": [
+    "U-84",
+    "U-152"
+   ],
+   "raison": "U-84 D fait du génio-hyoïdien le principal constituant du plancher oral ; U-152 C (il forme le plancher) n'est pas cochée. En anatomie, c'est surtout le mylo-hyoïdien."
+  },
+  {
+   "ids": [
+    "U-164",
+    "U-165"
+   ],
+   "raison": "Même question, origine de la carotide commune droite : tronc brachio-céphalique puis arc aortique."
+  },
+  {
+   "ids": [
+    "U-156",
+    "U-165"
+   ],
+   "raison": "U-156 A nie que la carotide commune droite naisse de l'arc aortique ; U-165 l'affirme."
+  },
+  {
+   "ids": [
+    "U-156",
+    "U-166"
+   ],
+   "raison": "Carotide interne et polygone de Willis : vrai en U-156 C, faux en U-166 E."
+  },
+  {
+   "ids": [
+    "U-158",
+    "U-162"
+   ],
+   "raison": "Collatérales de la carotide interne : « aucune » vrai en U-162, « n'a aucune collatérale » faux en U-158 B."
+  },
+  {
+   "ids": [
+    "U-196",
+    "U-198"
+   ],
+   "raison": "Thyroïde dans la loge ou gaine viscérale : vrai en U-196 C (et U-204 C), faux en U-198 E."
+  },
+  {
+   "ids": [
+    "U-212",
+    "U-220"
+   ],
+   "raison": "Lymphatiques vers chaînes récurrentielle et jugulaire interne : faux en U-212 E, vrai en U-220 E."
+  },
+  {
+   "ids": [
+    "U-202",
+    "U-214",
+    "U-215"
+   ],
+   "raison": "U-202 situe la thyroïde en C2 ; U-214 B et U-215 E nient qu'elle soit en haut du cou."
+  },
+  {
+   "ids": [
+    "U-283",
+    "U-287"
+   ],
+   "raison": "Ethmoïde : os impair de la face en U-283 D, os crânien participant à la face en U-287 D."
+  },
+  {
+   "ids": [
+    "U-228",
+    "U-229",
+    "U-262"
+   ],
+   "raison": "« L'épiglotte ferme l'orifice supérieur à la déglutition » : faux en U-228 E, vrai en U-229 B (et U-262 B)."
+  },
+  {
+   "ids": [
+    "U-236",
+    "U-241"
+   ],
+   "raison": "Bascule à l'articulation crico-thyroïdienne : refusée en U-236 B, acceptée en U-241 A (cricoïde par rapport au thyroïde)."
+  },
+  {
+   "ids": [
+    "U-264",
+    "U-255",
+    "U-260"
+   ],
+   "raison": "Charpente fibreuse du pharynx niée en U-264 B, alors que U-255 B et U-260 B font du fascia pharyngo-basilaire un squelette fibreux (écrit « larynx »)."
+  }
+ ],
+ "sans_cle": [
+  "U-80",
+  "U-81",
+  "U-142"
+ ]
+}
